@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: PayPay-inspired wallet landing page (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App name, numbers and campaigns are fictional. -->
+<style>
+  :root { --brand:#FF0033; --action:#3895FF; --hl:#F24F4F; --ink:#242323; --sub:#606060; --surface:#F7F7F7; --soft:#F9F9F9; --yellow:#FECF72;
+    --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,"Noto Sans CJK JP",sans-serif; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:#fff;width:390px;height:844px;overflow:hidden;line-break:strict}
+  header{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+  .mark{font-weight:900;font-size:20px;color:var(--brand)}
+  .hero{background:linear-gradient(160deg,#ffe3e8,#fff 70%);padding:28px 20px 24px}
+  .hero h1{font-size:31px;font-weight:700;line-height:1.45}
+  .hero h1 em{font-style:normal;color:var(--brand)}
+  .dl{margin-top:12px;font-size:16px;font-weight:700}.dl b{color:var(--brand)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 20px}
+  .tile{border-radius:10px;height:118px;padding:12px;font-weight:700;font-size:15px;line-height:1.4;position:relative;box-shadow:0 0 2px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.1)}
+  .tile small{display:block;font-size:11px;font-weight:400;color:var(--sub);margin-top:4px}
+  .tile .e{position:absolute;right:10px;bottom:8px;font-size:34px}
+  .sec{background:var(--surface);padding:24px 20px}
+  .stat{color:var(--hl);font-size:20px;font-weight:700;line-height:1.5}
+  .stat sup{font-size:11px;color:var(--sub);font-weight:400}
+  h2{font-size:35px;font-weight:700;line-height:1.6;margin-top:6px}
+  p{font-size:16px;line-height:1.6;margin-top:8px}
+  .btn{margin-top:18px;height:64px;border-radius:6px;background:var(--action);color:#fff;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .btn2{margin-top:10px;height:64px;border-radius:6px;border:2px solid var(--action);color:var(--action);background:#fff;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .note{font-size:11px;color:var(--sub);margin-top:10px}
+</style>
+</head>
+<body>
+  <header><span class="mark">Tsumugi Wallet</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#242323" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></header>
+  <div class="hero"><h1>スマホひとつで<br>かんたんに<br>お支払いは<em>Tsumugi</em>で</h1>
+    <div class="dl">いますぐアプリをダウンロード <b>＞＞</b></div></div>
+  <div class="grid">
+    <div class="tile" style="background:#FFF4F6">お店で使うと<br>最大10%戻ってくる<small>12/31まで</small><span class="e">🎁</span></div>
+    <div class="tile" style="background:#FFF8E6;border:3px solid var(--yellow)">コンビニで<br>半額クーポン<small>先着順</small><span class="e">🍙</span></div>
+  </div>
+  <div class="sec">
+    <div class="stat">登録ユーザー 500万人を突破！<sup>※1</sup></div>
+    <h2>登録は無料<br>最短1分</h2>
+    <p>お支払い方法も選べます。銀行口座やカードからかんたんにチャージ。</p>
+    <div class="btn">使えるお店を探す</div>
+    <div class="btn2">はじめ方を見る</div>
+    <div class="note">※1 架空のサンプル数値です。</div>
+  </div>
+</body>
+</html>

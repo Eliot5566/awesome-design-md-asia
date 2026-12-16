@@ -31,6 +31,6 @@ Open an issue with the brand, the market, and the public pages that show its pro
 
 ```bash
 pip install playwright && playwright install chromium
-npm i --prefix /tmp/fonts pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter
+npm i --prefix /tmp/fonts pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter @fontsource/plus-jakarta-sans
 python scripts/render_previews.py --font-dir /tmp/fonts/node_modules
 ```

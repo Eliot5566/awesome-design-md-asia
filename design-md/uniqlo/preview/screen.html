@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: UNIQLO-inspired sale listing (fictional store)</title>
+<!-- Sample screen built by following ../DESIGN.md. Store name, products and prices are fictional; photos are emoji on gray. -->
+<style>
+  :root{--red:#FF0000;--ink:#000;--sub:#6A6A6A;--surface:#F4F4F4;--border:#DADADA;--strong:#808080;
+    --font:Helvetica,Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:#fff;width:390px;height:844px;overflow:hidden;line-break:strict}
+  .notice{background:#000;color:#fff;font-size:13px;line-height:1.5;padding:8px 16px;display:flex;justify-content:space-between;gap:10px}
+  header{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+  .logo{font-size:16px;font-weight:400;letter-spacing:.2em}
+  .icons{display:flex;gap:16px}
+  .tabs{display:flex;gap:22px;padding:0 16px;border-bottom:1px solid var(--border)}
+  .tabs span{height:44px;display:flex;align-items:center;font-size:14px;color:var(--sub)}
+  .tabs .on{color:var(--ink);box-shadow:inset 0 -2px 0 #000}
+  h1{font-size:22px;font-weight:400;line-height:1.4;padding:20px 16px 4px}
+  h2{font-size:20px;font-weight:300;line-height:1.4;padding:8px 16px 12px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0 16px}
+  .img{aspect-ratio:3/4;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:64px}
+  .meta{font-size:12px;color:var(--sub);margin-top:8px}
+  .name{font-size:13px;line-height:1.5}
+  .price{font-size:16px;color:var(--red);margin-top:2px}
+  .sale{font-size:13px;color:var(--red)}
+  .rate{font-size:12px;margin:2px 0 12px}
+  .pill{margin:8px 16px;height:52px;border:1px solid var(--strong);border-radius:9999px;display:flex;align-items:center;justify-content:center;font-size:14px}
+</style>
+</head>
+<body>
+  <div class="notice"><span>✕</span><span>冬季保暖穿搭推薦！發熱衣、輕暖外套期間限定優惠中</span><span>›</span></div>
+  <header><div class="logo">NUNO WEAR</div><div class="icons">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.6"><path d="M3 4h2l2 11h11l2-8H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div></header>
+  <div class="tabs"><span class="on">女裝 特價商品</span><span>男裝 特價商品</span><span>童裝</span></div>
+  <h1>女裝 特價商品</h1>
+  <h2>精選商品推薦</h2>
+  <div class="grid">
+    <div><div class="img">🧥</div><div class="meta">女裝, XS-3XL</div><div class="name">輕暖連帽外套 102938</div><div class="price">NT$1,290</div><div class="sale">特價商品</div><div class="rate">★ 4.7 (12)</div></div>
+    <div><div class="img">👖</div><div class="meta">女裝, XS-3XL</div><div class="name">保暖彈性長褲 104455</div><div class="price">NT$790</div><div class="sale">特價商品</div><div class="rate">★ 4.5 (16)</div></div>
+  </div>
+  <div class="pill">查看所有商品分類</div>
+</body>
+</html>

@@ -6,7 +6,7 @@ DESIGN.md files that teach AI coding agents what popular Asian apps look like, f
 
 Drop one into your project, tell your agent to follow it, and the screens it builds will look like a Taiwanese shopping app, a Korean fintech flow or a Southeast Asian food delivery app instead of a generic Western SaaS dashboard.
 
-![Sample screens built from six DESIGN.md files](docs/hero.png)
+![Sample screens built from ten DESIGN.md files](docs/hero.png)
 
 *Sample screens built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
@@ -30,8 +30,12 @@ Every file here is:
 | [Mercari](design-md/mercari/) | Japan | Secondhand marketplace | Three-column photo grid, price pills on images, one red for actions |
 | [Toss](design-md/toss/) | Korea | Fintech | One thing per screen, huge bold amounts, one blue button |
 | [Grab](design-md/grab/) | Southeast Asia | Food delivery, super app | Food photos first, green promo ribbons, warm gray page |
+| [PayPay](design-md/paypay/) | Japan | Payments | Red for the brand, blue for every button, big bold Japanese headlines |
+| [MUJI](design-md/muji/) | Japan | Lifestyle retail | Beige and white, square corners, no shadows, quiet gray text |
+| [UNIQLO](design-md/uniqlo/) | Japan, Taiwan | Apparel e-commerce | Light-weight headings, 3:4 photos on gray, red only for sale prices |
+| [Traveloka](design-md/traveloka/) | Southeast Asia | Travel booking | Service icon grid, coupon cards, one blue for booking |
 
-Next up: PayPay, MUJI, UNIQLO, KakaoTalk, Shopee, Gojek, Traveloka. [Vote or request a brand](../../issues).
+Next up: KakaoTalk, Shopee, Gojek, Rakuten, Naver, Agoda. [Vote or request a brand](../../issues).
 
 ## Typography rules
 

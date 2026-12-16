@@ -6,7 +6,7 @@
 
 把檔案放進專案，請代理照著做，它做出來的畫面就會像台灣的購物 App、韓國的金融流程或東南亞的外送 App，而不是一套歐美 SaaS 後台。
 
-![依照六份 DESIGN.md 做出的範例畫面](docs/hero.png)
+![依照十份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *每張都是依照對應 DESIGN.md 做出的範例畫面。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
@@ -30,8 +30,12 @@
 | [Mercari](design-md/mercari/) | 日本 | 二手市集 | 三欄商品照片格、價格標在照片上、一個紅色負責所有動作 |
 | [Toss](design-md/toss/) | 韓國 | 金融 | 一個畫面一件事、超大粗體金額、一顆藍色按鈕 |
 | [Grab](design-md/grab/) | 東南亞 | 外送、超級 App | 食物照片優先、綠色促銷緞帶、暖灰底色 |
+| [PayPay](design-md/paypay/) | 日本 | 行動支付 | 紅色代表品牌、按鈕一律藍色、大字粗體日文標題 |
+| [MUJI](design-md/muji/) | 日本 | 生活雜貨 | 米色與白色、直角、沒有陰影、安靜的灰色文字 |
+| [UNIQLO](design-md/uniqlo/) | 日本、台灣 | 服飾電商 | 細字標題、灰底 3:4 商品照、紅色只給特價 |
+| [Traveloka](design-md/traveloka/) | 東南亞 | 旅遊訂房 | 服務圖示格、優惠券卡片、一個訂購用的藍色 |
 
-接下來：PayPay、MUJI、UNIQLO、KakaoTalk、蝦皮、Gojek、Traveloka。[投票或提出想要的品牌](../../issues)。
+接下來：KakaoTalk、蝦皮、Gojek、樂天、Naver、Agoda。[投票或提出想要的品牌](../../issues)。
 
 ## 排版規則
 

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Traveloka-inspired travel home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App name, coupons and amounts are fictional. -->
+<style>
+  :root{--primary:#0194F3;--link:#0071CE;--deep:#024590;--tint:#D1F0FF;--orange:#FD5D1C;--green:#05A569;--ink:#03121A;--sub:#4F5254;--muted:#707577;--border:#E8EAEB;--page:#F2F3F3;--surface:#F7F9FA;
+    --font:"Plus Jakarta Sans","Noto Sans",Inter,Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:var(--page);width:390px;height:844px;overflow:hidden;position:relative;font-weight:500}
+  .strip{background:#FFF1CE;font-size:12px;padding:8px 16px;display:flex;justify-content:space-between;align-items:center}
+  .strip b{background:var(--orange);color:#fff;border-radius:9999px;padding:4px 10px;font-size:12px}
+  header{background:var(--primary);padding:12px 16px 16px;color:#fff}
+  .top{display:flex;align-items:center;gap:10px}
+  .search{flex:1;height:40px;background:#fff;border-radius:6px;display:flex;align-items:center;gap:8px;padding:0 12px;color:var(--muted);font-size:14px}
+  .auth{display:flex;gap:8px;margin-top:12px}
+  .auth span{flex:1;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px}
+  .auth .o{border:1px solid rgba(255,255,255,.8)} .auth .f{background:#fff;color:var(--ink)}
+  .svc{background:#fff;margin:12px 16px;border-radius:10px;padding:14px 8px;display:grid;grid-template-columns:repeat(4,1fr);row-gap:14px;text-align:center;font-size:12px}
+  .svc i{width:44px;height:44px;border-radius:50%;background:var(--tint);display:flex;align-items:center;justify-content:center;margin:0 auto 6px;font-style:normal;font-size:20px}
+  h2{font-size:24px;font-weight:700;line-height:1.17;margin:8px 16px 4px}
+  .lead{font-size:12px;color:var(--sub);margin:0 16px 10px}
+  .row{display:flex;gap:10px;padding-left:16px}
+  .cp{width:250px;flex:none;background:#fff;border-radius:10px;padding:12px;box-shadow:0 2px 5px rgba(3,18,26,.15)}
+  .tag{display:inline-block;background:var(--tint);color:var(--deep);font-size:10px;font-weight:600;padding:3px 6px;border-radius:4px 4px 4px 0}
+  .cp h3{font-size:16px;font-weight:700;margin-top:8px;line-height:1.25}
+  .cp p{font-size:12px;color:var(--sub);margin-top:4px}
+  .cp .bot{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+  .code{font-size:12px;font-weight:600;color:var(--link)}
+  .claim{background:var(--primary);color:#fff;border-radius:6px;padding:6px 14px;font-size:14px;font-weight:600}
+  nav{position:absolute;left:0;right:0;bottom:0;height:60px;background:#fff;border-top:1px solid var(--border);display:flex}
+  nav div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:600;color:var(--muted)}
+  nav .on{color:var(--primary)}
+</style>
+</head>
+<body>
+  <div class="strip"><span>Hemat hingga 10% di aplikasi dengan kode <b style="background:none;color:var(--ink);padding:0">LIBURAN</b></span><b>Unduh</b></div>
+  <header><div class="top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    <div class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#707577" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Mau ke mana?</div></div>
+    <div class="auth"><span class="o">Masuk</span><span class="f">Daftar</span></div></header>
+  <div class="svc">
+    <div><i>🏨</i>Hotel</div><div><i>✈️</i>Pesawat</div><div><i>🚆</i>Kereta</div><div><i>🚌</i>Bus</div>
+    <div><i>🎡</i>Atraksi</div><div><i>🚗</i>Sewa Mobil</div><div><i>🛡️</i>Asuransi</div><div><i>📶</i>eSIM</div>
+  </div>
+  <h2>Kupon Pengguna Baru</h2>
+  <div class="lead">Khusus pemesanan pertamamu di aplikasi.</div>
+  <div class="row">
+    <div class="cp"><span class="tag">Khusus aplikasi</span><h3>Diskon hingga Rp300 rb</h3><p>Pemesanan pesawat pertama</p><div class="bot"><span class="code">TERBANGYUK</span><span class="claim">Klaim</span></div></div>
+    <div class="cp"><span class="tag">Hotel</span><h3>Hemat 8% hotel</h3><p>Min. transaksi Rp500 rb</p><div class="bot"><span class="code">INAPYUK</span><span class="claim">Klaim</span></div></div>
+  </div>
+  <nav><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="#0194F3"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Beranda</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#707577" stroke-width="1.8"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Disimpan</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#707577" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8"/></svg>Pesanan</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#707577" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Akun</div></nav>
+</body>
+</html>

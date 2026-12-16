@@ -5,7 +5,7 @@ Usage:
     python scripts/render_previews.py [--font-dir DIR] [brand ...]
 
 --font-dir points at a node_modules folder that contains the free fonts used by
-the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter).
+the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter @fontsource/plus-jakarta-sans).
 Without it, the system fonts are used.
 """
 
@@ -32,6 +32,7 @@ def font_css(font_dir: Path) -> str:
         ("LINE Seed TW", "line-seed-tw", "chinese-traditional"),
         ("LINE Seed JP", "line-seed-jp", "japanese"),
         ("Inter", "inter", "latin"),
+        ("Plus Jakarta Sans", "plus-jakarta-sans", "latin"),
     ]
     for family, pkg, subset in fontsource:
         for weight in (400, 500, 600, 700, 800):

@@ -25,3 +25,19 @@ These prompts describe the sample screens in `design-md/*/preview/`. To make a f
 ## Grab (Indonesian)
 
 > Build a single mobile HTML page for a fictional food delivery app in Bahasa Indonesia: a greeting, a delivery address field with a search button, and a row of restaurant cards with promo labels, cuisines, rating, time and distance. Use emoji for food photos. Follow DESIGN.md.
+
+## PayPay (Japanese)
+
+> Build a single mobile HTML landing page for a fictional QR payment app: a hero headline, a download line, two campaign tiles, a statistic with a footnote, and a section with one primary and one secondary button. Follow DESIGN.md.
+
+## MUJI (Japanese)
+
+> Build a single mobile HTML page for a fictional lifestyle goods shop: a header, a notice box, a beige "特集" band with four product cards and prices, and two buttons. Use emoji for product images. Follow DESIGN.md.
+
+## UNIQLO (Traditional Chinese)
+
+> Build a single mobile HTML sale listing for a fictional apparel store: notice bar, header icons, category tabs, page and section titles, two product tiles with size range, name with item number, sale price, sale label and rating, and a pill button. Use emoji for product photos. Follow DESIGN.md.
+
+## Traveloka (Indonesian)
+
+> Build a single mobile HTML home page for a fictional travel booking app in Bahasa Indonesia: promo strip, header with search and sign-in buttons, a grid of eight service icons, a coupon section with two cards and a bottom tab bar. Follow DESIGN.md.

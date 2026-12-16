@@ -5,7 +5,7 @@ Usage:
     python scripts/render_previews.py [--font-dir DIR] [brand ...]
 
 --font-dir points at a node_modules folder that contains the free fonts used by
-the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp).
+the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter).
 Without it, the system fonts are used.
 """
 
@@ -28,8 +28,13 @@ def font_css(font_dir: Path) -> str:
         f = pretendard / f"Pretendard-{name}.woff2"
         if f.exists():
             rules.append(f"@font-face{{font-family:Pretendard;font-weight:{weight};src:url('{f.as_uri()}')}}")
-    for family, pkg, subset in [("LINE Seed TW", "line-seed-tw", "chinese-traditional"), ("LINE Seed JP", "line-seed-jp", "japanese")]:
-        for weight in (400, 700):
+    fontsource = [
+        ("LINE Seed TW", "line-seed-tw", "chinese-traditional"),
+        ("LINE Seed JP", "line-seed-jp", "japanese"),
+        ("Inter", "inter", "latin"),
+    ]
+    for family, pkg, subset in fontsource:
+        for weight in (400, 500, 600, 700, 800):
             f = font_dir / f"@fontsource/{pkg}/files/{pkg}-{subset}-{weight}-normal.woff2"
             if f.exists():
                 rules.append(f"@font-face{{font-family:'{family}';font-weight:{weight};src:url('{f.as_uri()}')}}")

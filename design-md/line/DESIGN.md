@@ -245,9 +245,9 @@ White on #06C755 measures about 2.3:1, below WCAG AA even for large text. LINE u
 
 ### CJK Font Stacks
 
-- Japanese: LINE Seed JP for headings; `"Hiragino Sans", "Noto Sans JP"` for UI. Follow [cjk/ja.md](../../cjk/ja.md).
-- Traditional Chinese: LINE Seed TW for headings; `"PingFang TC", "Noto Sans TC", "Microsoft JhengHei"` for UI. Follow [cjk/zh-tw.md](../../cjk/zh-tw.md). LINE's Taiwan store uses `NT$72` price formatting and full-width brackets in titles (`（聯名）`).
-- Korean: LINE Seed Sans KR for headings; `"Apple SD Gothic Neo", "Noto Sans KR"` for UI with `word-break: keep-all`. Follow [cjk/ko.md](../../cjk/ko.md).
+- Japanese: LINE Seed JP for headings; `"Hiragino Sans", "Noto Sans JP"` for UI. Follow [typography/ja.md](../../typography/ja.md).
+- Traditional Chinese: LINE Seed TW for headings; `"PingFang TC", "Noto Sans TC", "Microsoft JhengHei"` for UI. Follow [typography/zh-tw.md](../../typography/zh-tw.md). LINE's Taiwan store uses `NT$72` price formatting and full-width brackets in titles (`（聯名）`).
+- Korean: LINE Seed Sans KR for headings; `"Apple SD Gothic Neo", "Noto Sans KR"` for UI with `word-break: keep-all`. Follow [typography/ko.md](../../typography/ko.md).
 
 ### Line Breaking & Punctuation
 

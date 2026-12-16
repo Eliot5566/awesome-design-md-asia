@@ -287,8 +287,8 @@ White on #3182F6 measures about 3.7:1, enough for the large 17px/600 button labe
 
 ### CJK Font Stacks
 
-- Korean (primary market): Pretendard first, then system Korean faces. Always `word-break: keep-all`. Negative tracking as in the tokens. Follow [cjk/ko.md](../../cjk/ko.md).
-- If you localize into Japanese or Traditional Chinese, drop the negative tracking to 0 and raise body line height to 1.7. Follow [cjk/ja.md](../../cjk/ja.md) or [cjk/zh-tw.md](../../cjk/zh-tw.md).
+- Korean (primary market): Pretendard first, then system Korean faces. Always `word-break: keep-all`. Negative tracking as in the tokens. Follow [typography/ko.md](../../typography/ko.md).
+- If you localize into Japanese or Traditional Chinese, drop the negative tracking to 0 and raise body line height to 1.7. Follow [typography/ja.md](../../typography/ja.md) or [typography/zh-tw.md](../../typography/zh-tw.md).
 
 ### Line Breaking & Punctuation
 

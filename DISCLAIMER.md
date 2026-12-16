@@ -1,6 +1,6 @@
 # Disclaimer
 
-This repository contains independent, unofficial analyses of the visual design of publicly available websites and apps. It is not affiliated with, sponsored by, or endorsed by any of the companies whose products are discussed, including LY Corporation (LINE), Mercari, Inc. and Viva Republica (Toss).
+This repository contains independent, unofficial analyses of the visual design of publicly available websites and apps. It is not affiliated with, sponsored by, or endorsed by any of the companies whose products are discussed, including LY Corporation (LINE), Mercari, Inc., Viva Republica (Toss), Dcard Taiwan Ltd., momo.com Inc. and Grab Holdings.
 
 - All product names, brand names and trademarks belong to their respective owners and are used here only to identify the products being described.
 - The files describe design characteristics that anyone can observe on public pages: colors, type sizes, spacing and layout conventions. They are written by the contributors of this repository and do not copy any company's design guidelines.

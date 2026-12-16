@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: momo-inspired shopping home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. Store name, brands, products and prices are fictional; product art is plain emoji. -->
+<style>
+  :root {
+    --primary: #D62872; --sale-red: #EA3323; --tint: #FCE9E9; --ink: #404040; --sub: #666666; --muted: #999999;
+    --canvas: #FFFFFF; --band: #F2F2F2; --surface: #F3F4F6; --soft: #FAFAFA; --hair: #EDEDED;
+    --nav: "Microsoft JhengHei", -apple-system, "Segoe UI", Roboto, Arial, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+    --ui: -apple-system, "Segoe UI", Roboto, Arial, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--ui); background: var(--canvas); color: var(--ink); width: 390px; height: 844px; overflow: hidden; position: relative; }
+  .head { display: flex; align-items: center; gap: 10px; padding: 10px 12px; }
+  .search { flex: 1; height: 36px; border: 1px solid var(--primary); border-radius: 9999px; padding: 0 6px 0 16px; display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 16px; }
+  .trend { background: var(--primary); color: #fff; font-size: 11px; font-weight: 700; border-radius: 3px; padding: 1px 4px; }
+  .tabs { display: flex; gap: 18px; padding: 0 12px; font-family: var(--nav); font-size: 17px; font-weight: 600; white-space: nowrap; border-bottom: 1px solid var(--hair); }
+  .tabs span { padding: 6px 0; }
+  .tabs .on { color: var(--primary); box-shadow: inset 0 -3px 0 var(--primary); }
+  .band { height: 8px; background: var(--band); }
+  .tiles { display: flex; gap: 8px; padding: 12px; }
+  .tile { flex: 1; background: var(--surface); border-radius: 8px; overflow: hidden; text-align: center; padding-bottom: 8px; }
+  .tile .h { background: var(--sale-red); color: #fff; font-size: 13px; font-weight: 700; padding: 4px 0; }
+  .tile .h.m { background: var(--primary); }
+  .tile .art { font-size: 40px; padding: 8px 0 4px; }
+  .tile .p { color: var(--primary); font-size: 13px; font-weight: 500; }
+  .cats { display: flex; justify-content: space-between; padding: 4px 16px 12px; }
+  .cat { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; }
+  .cat i { width: 52px; height: 52px; border-radius: 50%; background: var(--soft); border: 1px solid var(--hair); display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 22px; }
+  .sec { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 12px 8px; }
+  .sec h2 { font-family: var(--nav); font-size: 17px; font-weight: 600; }
+  .sec a { font-size: 13px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 12px; }
+  .card { border-radius: 8px; overflow: hidden; border: 1px solid var(--hair); }
+  .card .img { height: 140px; background: var(--soft); display: flex; align-items: center; justify-content: center; font-size: 60px; }
+  .card .n { font-size: 15px; line-height: 20px; padding: 8px 8px 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .pr { padding: 4px 8px 10px; display: flex; align-items: baseline; gap: 6px; }
+  .card .s { color: var(--primary); font-size: 21px; font-weight: 700; }
+  .card .o { color: var(--muted); font-size: 13px; text-decoration: line-through; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; background: #fff; border-top: 1px solid var(--hair); display: flex; }
+  .bar div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 12px; color: var(--sub); }
+  .bar .on { color: var(--primary); }
+</style>
+</head>
+<body>
+  <div class="head">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    <div class="search">保溫杯<span class="trend">新趨勢</span></div>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#404040" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+  </div>
+  <div class="tabs"><span class="on">首頁</span><span>限時搶購</span><span>直播</span><span>好物精選</span><span>家電</span></div>
+  <div class="tiles">
+    <div class="tile"><div class="h">今日限定</div><div class="art">🎧</div><div class="p">最高折$300</div></div>
+    <div class="tile"><div class="h m">品牌週</div><div class="art">👟</div><div class="p">最高回饋20%</div></div>
+    <div class="tile"><div class="h">限時秒殺</div><div class="art">🍳</div><div class="p">下殺5折起</div></div>
+  </div>
+  <div class="cats">
+    <div class="cat"><i>🎟️</i>領券</div><div class="cat"><i>⚡</i>秒殺</div><div class="cat"><i>📅</i>簽到</div><div class="cat"><i>🚚</i>免運</div><div class="cat"><i>🎁</i>好禮</div>
+  </div>
+  <div class="band"></div>
+  <div class="sec"><h2>本週熱銷</h2><a>看更多 &gt;</a></div>
+  <div class="grid">
+    <div class="card"><div class="img">🥤</div><div class="n">【暖暖生活】不鏽鋼真空保溫杯 500ml 四色任選</div><div class="pr"><span class="s">$399</span><span class="o">$690</span></div></div>
+    <div class="card"><div class="img">🎧</div><div class="n">【聲學工坊】無線降噪耳機 長續航版</div><div class="pr"><span class="s">$1,990</span><span class="o">$3,280</span></div></div>
+  </div>
+  <div class="bar">
+    <div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="#D62872"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>首頁</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M15 9l-2 5-5 2 2-5z"/></svg>逛逛</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>追蹤清單</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="1.8"><path d="M3 4h2l2 11h11l2-8H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>購物車</div>
+    <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>會員中心</div>
+  </div>
+</body>
+</html>

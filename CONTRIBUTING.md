@@ -24,13 +24,13 @@ Open an issue with the brand, the market, and the public pages that show its pro
 - **No assets:** no logos, characters, mascots, illustrations, icons, screenshots or font files. Name proprietary fonts and give a free substitute.
 - **Naming:** `name: <Brand>-design-analysis`, and start the body with the unofficial-analysis notice.
 - **Honesty:** mark anything that was not measured as a recommendation, and list it under `Known Gaps`.
-- **CJK:** link to the matching file in `cjk/` and only override its rules with a reason.
+- **CJK:** link to the matching file in `typography/` and only override its rules with a reason.
 - **Previews:** sample screens use fictional app names and content, and never reproduce sign-in, payment or account pages of a real service.
 
 ## Rendering previews
 
 ```bash
 pip install playwright && playwright install chromium
-npm i --prefix /tmp/fonts pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp
+npm i --prefix /tmp/fonts pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter
 python scripts/render_previews.py --font-dir /tmp/fonts/node_modules
 ```

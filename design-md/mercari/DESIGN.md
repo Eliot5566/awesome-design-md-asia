@@ -278,12 +278,12 @@ The web product uses no custom typeface. The stack puts Helvetica Neue and Arial
 
 - Two weights only: 400 and 600. Bold 700 appears rarely.
 - Prices are always semibold. The currency symbol is set 2px smaller than the number so the number reads first.
-- Line height is about 1.4 throughout, a little tight for Japanese body text but appropriate for short UI strings. For long descriptions (item detail), raise it to 1.6 to 1.7 per [cjk/ja.md](../../cjk/ja.md).
+- Line height is about 1.4 throughout, a little tight for Japanese body text but appropriate for short UI strings. For long descriptions (item detail), raise it to 1.6 to 1.7 per [typography/ja.md](../../typography/ja.md).
 
 ### CJK Font Stacks
 
 - Japanese (primary market): as in the tokens. Set `lang="ja"`.
-- Traditional Chinese: Mercari now serves Taiwan; for zh-TW screens replace the Japanese faces with `"PingFang TC", "Noto Sans TC", "Microsoft JhengHei"` and follow [cjk/zh-tw.md](../../cjk/zh-tw.md).
+- Traditional Chinese: Mercari now serves Taiwan; for zh-TW screens replace the Japanese faces with `"PingFang TC", "Noto Sans TC", "Microsoft JhengHei"` and follow [typography/zh-tw.md](../../typography/zh-tw.md).
 
 ### Line Breaking & Punctuation
 

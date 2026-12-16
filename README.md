@@ -1,40 +1,56 @@
-# Awesome Asia DESIGN.md
+# Awesome DESIGN.md Asia
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-DESIGN.md files that teach AI coding agents what popular Asian apps look like, including the part most design files skip: how to set Chinese, Japanese and Korean text properly.
+DESIGN.md files that teach AI coding agents what popular Asian apps look like, from Tokyo to Taipei to Jakarta, including the part most design files skip: how to set Chinese, Japanese, Korean, Thai and Vietnamese text properly.
 
-Drop one into your project, tell your agent to follow it, and the screens it builds will look like a LINE-style sticker store, a Mercari-style marketplace or a Toss-style payment flow instead of a generic Western SaaS dashboard.
+Drop one into your project, tell your agent to follow it, and the screens it builds will look like a Taiwanese shopping app, a Korean fintech flow or a Southeast Asian food delivery app instead of a generic Western SaaS dashboard.
 
-![Sample screens built from the LINE, Mercari and Toss files](docs/hero.png)
+![Sample screens built from six DESIGN.md files](docs/hero.png)
 
 *Sample screens built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
 ## Why this exists
 
-[awesome-design-md](https://github.com/VoltAgent/awesome-design-md) collects DESIGN.md files for well-known brands, but almost all of them are Western web products. Asian consumer apps look different: denser lists, one strong brand color, bottom tab bars, price badges on photos, and copy in CJK scripts with their own rules for line breaking, punctuation and spacing. An agent that only knows Western patterns gets those wrong.
+[awesome-design-md](https://github.com/VoltAgent/awesome-design-md) collects DESIGN.md files for well-known brands, but almost all of them are Western web products. Asian consumer apps look different: denser lists, one strong brand color, bottom tab bars, prices printed on photos, promo ribbons, and text in scripts with their own rules for line breaking, punctuation and spacing. An agent that only knows Western patterns gets those wrong.
 
 Every file here is:
 
-- **Measured, not guessed.** Colors, type sizes and radii come from computed styles on each brand's public website, with the pages and date listed in a `Sources & Measurement` section.
-- **CJK-aware.** Each file links to shared rules for [Traditional Chinese](cjk/zh-tw.md), [Japanese](cjk/ja.md) and [Korean](cjk/ko.md): font stacks, line height, tracking, punctuation and number formats.
+- **Measured, not guessed.** Colors, type sizes and radii come from computed styles on each brand's public website. The pages and date are listed in a `Sources & Measurement` section, and anything not measured is marked as a recommendation.
+- **Script-aware.** Each file links to shared [typography rules](#typography-rules) for its market's language.
 - **Lint-clean.** Every file passes `npx @google/design.md lint` with zero errors, checked in CI.
 
 ## Collection
 
 | Brand | Market | Category | One-line look |
 | --- | --- | --- | --- |
-| [LINE](design-md/line/) | JP, TW, TH | Messaging, sticker store | White lists, charcoal nav bar, one bright green for prices and actions |
-| [Mercari](design-md/mercari/) | JP | Secondhand marketplace | Three-column photo grid, price pills on images, one red for actions |
-| [Toss](design-md/toss/) | KR | Fintech | One thing per screen, huge bold amounts, one blue button |
+| [Dcard](design-md/dcard/) | Taiwan | Community | White post blocks on gray, translucent-black text, one sky blue |
+| [momo](design-md/momo/) | Taiwan | E-commerce | Magenta search pill and prices, dense promo tiles, 21px sale prices |
+| [LINE](design-md/line/) | Japan, Taiwan, Thailand | Messaging, sticker store | White lists, charcoal nav bar, one bright green for prices and actions |
+| [Mercari](design-md/mercari/) | Japan | Secondhand marketplace | Three-column photo grid, price pills on images, one red for actions |
+| [Toss](design-md/toss/) | Korea | Fintech | One thing per screen, huge bold amounts, one blue button |
+| [Grab](design-md/grab/) | Southeast Asia | Food delivery, super app | Food photos first, green promo ribbons, warm gray page |
 
-Next up: PayPay, MUJI, UNIQLO, KakaoTalk, Dcard, Shopee, Grab. [Vote or request a brand](../../issues).
+Next up: PayPay, MUJI, UNIQLO, KakaoTalk, Shopee, Gojek, Traveloka. [Vote or request a brand](../../issues).
+
+## Typography rules
+
+Shared rules that every brand file points to: font stacks, line height, letter spacing, line breaking, punctuation, and number, currency and date formats.
+
+| File | Language |
+| --- | --- |
+| [typography/zh-tw.md](typography/zh-tw.md) | Traditional Chinese (Taiwan) |
+| [typography/ja.md](typography/ja.md) | Japanese |
+| [typography/ko.md](typography/ko.md) | Korean |
+| [typography/th.md](typography/th.md) | Thai |
+| [typography/vi.md](typography/vi.md) | Vietnamese |
+| [typography/id.md](typography/id.md) | Indonesian and Malay |
 
 ## How to use
 
 1. Copy `design-md/<brand>/DESIGN.md` into the root of your project.
 2. Tell your agent: "Follow DESIGN.md for all UI work."
-3. For CJK interfaces, also copy the matching file from `cjk/` and mention it.
+3. If the UI is in an Asian language, also copy the matching file from `typography/` and mention it.
 
 Works with any agent that reads project files: Claude Code, Codex, Cursor, Gemini CLI, Google Stitch.
 
@@ -48,7 +64,7 @@ npx @google/design.md export --format css-tailwind design-md/toss/DESIGN.md
 
 - These are unofficial design analyses. They are not affiliated with or endorsed by any company named here. See [DISCLAIMER.md](DISCLAIMER.md).
 - No logos, characters, illustrations, screenshots or proprietary fonts are included. Where a brand uses a proprietary font, the file names a free substitute.
-- Where a brand publishes a design system under terms that only allow browsing, that material is not used as a source.
+- Where a brand publishes a design system under terms that only allow browsing, or limit use to its own platform, that material is not used as a source.
 
 ## Contributing
 

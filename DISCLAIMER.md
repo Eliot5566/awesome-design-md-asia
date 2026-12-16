@@ -1,0 +1,10 @@
+# Disclaimer
+
+This repository contains independent, unofficial analyses of the visual design of publicly available websites and apps. It is not affiliated with, sponsored by, or endorsed by any of the companies whose products are discussed, including LY Corporation (LINE), Mercari, Inc. and Viva Republica (Toss).
+
+- All product names, brand names and trademarks belong to their respective owners and are used here only to identify the products being described.
+- The files describe design characteristics that anyone can observe on public pages: colors, type sizes, spacing and layout conventions. They are written by the contributors of this repository and do not copy any company's design guidelines.
+- The repository does not include logos, characters, illustrations, icons, screenshots, font files or any other brand assets.
+- Sample screens in `preview/` folders use fictional app names and content. They must not be used to impersonate a real service, and pages that copy a real company's sign-in, payment or account screens are out of scope.
+
+If you represent a company named here and want a file corrected or removed, open an issue or contact the maintainer. Removal requests from rights holders are handled promptly, without dispute.

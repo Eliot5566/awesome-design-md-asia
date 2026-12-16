@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: LINE-inspired sticker store list (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. Store name, creators, products and prices are fictional; artwork is plain emoji, not LINE characters. -->
+<style>
+  :root {
+    --primary: #06C755; --price: #00CA57; --new: #FF334B; --ink: #000000; --body: #313131;
+    --muted: #616161; --tab-inactive: #87898C; --canvas: #FFFFFF; --surface: #EFEFEF; --hairline: #F2F2F2; --nav: #313131;
+    --ui: -apple-system, "Helvetica Neue", Arial, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+    --display: "LINE Seed TW", "Noto Sans TC", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--ui); background: var(--canvas); color: var(--body); width: 390px; height: 844px; overflow: hidden; line-break: strict; }
+  .promo { height: 48px; background: linear-gradient(90deg, #EAF9F0, #DFF4FF); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 700; font-size: 15px; color: var(--body); }
+  .nav { height: 44px; background: var(--nav); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; }
+  .nav h1 { font-size: 18px; font-weight: 700; }
+  .nav .l { display: flex; gap: 14px; }
+  .tabs { display: flex; border-bottom: 1px solid var(--hairline); }
+  .tabs div { flex: 1; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: var(--tab-inactive); }
+  .tabs div.on { color: var(--body); box-shadow: inset 0 -3px 0 var(--body); }
+  .row { height: 110px; display: flex; align-items: center; padding: 0 12px 0 16px; border-bottom: 1px solid var(--hairline); position: relative; }
+  .thumb { width: 76px; height: 76px; flex: none; display: flex; align-items: center; justify-content: center; font-size: 44px; position: relative; }
+  .play { position: absolute; right: 0; bottom: 2px; width: 18px; height: 18px; border-radius: 50%; background: rgba(0,0,0,.08); display: flex; align-items: center; justify-content: center; }
+  .new { position: absolute; left: 0; top: 0; width: 0; height: 0; border-top: 26px solid var(--new); border-right: 26px solid transparent; }
+  .new span { position: absolute; top: -25px; left: 3px; color: #fff; font-size: 10px; font-weight: 700; }
+  .txt { flex: 1; min-width: 0; padding-left: 14px; }
+  .creator { font-size: 13px; color: var(--body); line-height: 1.25; }
+  .title { font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.25; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .price { font-size: 15px; font-weight: 700; color: var(--price); margin-top: 6px; }
+  .chev { flex: none; margin-left: 8px; }
+  .buy { position: absolute; left: 16px; right: 16px; bottom: 20px; height: 48px; border-radius: 8px; background: var(--primary); color: #fff; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+  <div class="promo">＼ 冬季限定 ／ 原創貼圖募集中</div>
+  <div class="nav">
+    <div class="l">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 11l8-7 8 7v9H4z"/></svg>
+    </div>
+    <h1>原創貼圖</h1>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+  </div>
+  <div class="tabs"><div class="on">熱門</div><div>新增</div><div>類別</div></div>
+
+  <div class="row"><div class="thumb">🐱<span class="new"><span>N</span></span><span class="play"><svg width="8" height="8" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#555"/></svg></span></div>
+    <div class="txt"><div class="creator">Mochi Studio</div><div class="title">午睡貓的日常 動態貼圖</div><div class="price">NT$72</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="row"><div class="thumb">🐻</div>
+    <div class="txt"><div class="creator">小熊工作室</div><div class="title">熊熊上班族：今天也辛苦了</div><div class="price">NT$30</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="row"><div class="thumb">🐰<span class="new"><span>N</span></span></div>
+    <div class="txt"><div class="creator">Peach Lab</div><div class="title">兔兔的溫暖問候（冬季版）</div><div class="price">NT$45</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="row"><div class="thumb">🐧<span class="play"><svg width="8" height="8" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="#555"/></svg></span></div>
+    <div class="txt"><div class="creator">南極通訊社</div><div class="title">企鵝說好的 大字回覆</div><div class="price">NT$72</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="row"><div class="thumb">🦊</div>
+    <div class="txt"><div class="creator">Kitsune Works</div><div class="title">狐狸的台語日常 x 長輩圖</div><div class="price">NT$30</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="row"><div class="thumb">🐶</div>
+    <div class="txt"><div class="creator">柴柴研究所</div><div class="title">柴犬的超大字貼圖 3</div><div class="price">NT$45</div></div>
+    <svg class="chev" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="#C8C8C8" stroke-width="2"><path d="M2 2l6 6-6 6"/></svg></div>
+
+  <div class="buy">查看全部原創貼圖</div>
+</body>
+</html>

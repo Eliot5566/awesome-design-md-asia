@@ -41,3 +41,19 @@ These prompts describe the sample screens in `design-md/*/preview/`. To make a f
 ## Traveloka (Indonesian)
 
 > Build a single mobile HTML home page for a fictional travel booking app in Bahasa Indonesia: promo strip, header with search and sign-in buttons, a grid of eight service icons, a coupon section with two cards and a bottom tab bar. Follow DESIGN.md.
+
+## KakaoTalk (Korean)
+
+> Build a single mobile HTML page for a fictional gift shop inside a messaging app: a question asking what to send to a friend, ranking tabs, price-band filters, a two-column grid of four ranked gifts with labels, sale percent, price in won, delivery tag and wish count, and two buttons at the bottom ("gift to myself" and "send a gift"). Use emoji for product photos. Follow DESIGN.md.
+
+## Rakuten Ichiba (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese shopping mall app: a search bar, a "人気商品ランキング" section with genre tabs, and four ranked products with photo, rank, long product name, price in yen, shop name and point or review info, then a "もっと見る" button. Use emoji for product photos. Follow DESIGN.md.
+
+## Agoda (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional hotel booking app in Traditional Chinese: a hero headline, a search panel with product tabs, destination, dates and guests fields and a search button, then a row of two hotel cards with deal tags, location, free-cancellation line and nightly price in NT$. Use emoji for photos. Follow DESIGN.md.
+
+## Gojek (Indonesian)
+
+> Build a single mobile HTML landing page for a fictional super app in Bahasa Indonesia: a header with a join button, a hero with a headline and download button, a "Layanan kami" section with two service cards (transport, food), carousel dots and two statistics. Use emoji for illustrations. Follow DESIGN.md.

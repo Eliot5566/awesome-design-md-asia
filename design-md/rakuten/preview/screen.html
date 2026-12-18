@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Rakuten Ichiba-inspired ranking screen (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, shops, products and prices are fictional. Roboto stands in for the proprietary numeral font. -->
+<style>
+  :root {
+    --primary: #BF0000; --ink: #333333; --sub: #666666; --muted: #717171; --link: #0078B5;
+    --border: #EBEBEB; --fill: #F7F7F7; --canvas: #FFFFFF;
+    --jp: Meiryo, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+    --num: Roboto, "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--jp); background: var(--canvas); color: var(--ink); width: 390px; height: 844px; overflow: hidden; font-size: 12px; line-height: 1.3; }
+  .head { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .search { display: flex; height: 40px; }
+  .search .f { flex: 1; background: var(--fill); border: 1px solid var(--border); border-right: 0; border-radius: 4px 0 0 4px; display: flex; align-items: center; padding: 0 10px; font-size: 14px; color: var(--sub); }
+  .search .b { width: 40px; background: var(--primary); border-radius: 0 4px 4px 0; display: flex; align-items: center; justify-content: center; }
+  h2 { font-size: 20px; font-weight: 700; padding: 14px 12px 8px; display: flex; justify-content: space-between; align-items: baseline; }
+  h2 a { font-size: 14px; font-weight: 400; color: var(--link); text-decoration: none; }
+  .tabs { display: flex; gap: 18px; padding: 0 12px; border-bottom: 1px solid var(--border); font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; }
+  .tabs span { padding: 10px 0 9px; }
+  .tabs .on { color: var(--ink); font-weight: 700; border-bottom: 2px solid var(--primary); padding-bottom: 7px; }
+  .list { padding: 4px 12px; }
+  .item { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .ph { width: 96px; height: 96px; flex: none; border: 1px solid rgba(0,0,0,0.08); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 52px; position: relative; }
+  .seal { position: absolute; right: -4px; bottom: -4px; width: 38px; height: 38px; border-radius: 50%; background: var(--primary); color: #fff; font-size: 9px; font-weight: 700; line-height: 1.1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .seal b { font-family: var(--num); font-size: 12px; }
+  .rank { font-family: var(--num); font-size: 20px; font-weight: 700; line-height: 1; }
+  .rank small { font-family: var(--jp); font-size: 12px; font-weight: 700; margin-left: 2px; }
+  .name { margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .price { margin-top: 6px; color: var(--primary); }
+  .price b { font-family: var(--num); font-size: 16px; font-weight: 500; line-height: 1; font-feature-settings: "tnum"; }
+  .price small { font-size: 12px; font-weight: 700; }
+  .meta { margin-top: 4px; color: var(--muted); }
+  .meta .pt { color: var(--primary); font-weight: 700; }
+  .more { margin: 12px; height: 48px; border: 1px solid var(--border); border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div class="search">
+      <div class="f">キーワードから探す</div>
+      <div class="b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
+    </div>
+  </div>
+  <h2>人気商品ランキング <a href="#">総合ランキングを見る</a></h2>
+  <div class="tabs"><span>リアルタイム</span><span class="on">総合</span><span>食品</span><span>インテリア</span><span>キッチン</span><span>メンズ</span></div>
+  <div class="list">
+    <div class="item">
+      <div class="ph">🍎<span class="seal"><b>20%</b>還元</span></div>
+      <div>
+        <div class="rank">1<small>位</small></div>
+        <div class="name">【送料無料】青森県産 ふじりんご 訳あり 5kg 家庭用 産地直送 甘い 蜜入り 12月発送</div>
+        <div class="price"><b>2,980</b><small>円</small></div>
+        <div class="meta">みどり果樹園 ・ <span class="pt">ポイント2倍</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="ph">🛏️</div>
+      <div>
+        <div class="rank">2<small>位</small></div>
+        <div class="name">ふわふわ 毛布 シングル 2枚合わせ 洗える 冬用 あったか ブランケット</div>
+        <div class="price"><b>3,480</b><small>円〜</small></div>
+        <div class="meta">ねむり工房 ・ レビュー 1,284件</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="ph">🍜<span class="seal"><b>10%</b>還元</span></div>
+      <div>
+        <div class="rank">3<small>位</small></div>
+        <div class="name">北海道 味噌ラーメン 10食セット 生麺 スープ付き ギフト お歳暮</div>
+        <div class="price"><b>4,200</b><small>円</small></div>
+        <div class="meta">雪の麺屋 ・ <span class="pt">送料無料</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="ph">🫖</div>
+      <div>
+        <div class="rank">4<small>位</small></div>
+        <div class="name">電気ケトル 1.0L 温度調節 保温機能付き ステンレス おしゃれ</div>
+        <div class="price"><b>5,980</b><small>円</small></div>
+        <div class="meta">くらし家電ストア ・ レビュー 862件</div>
+      </div>
+    </div>
+  </div>
+  <div class="more">もっと見る</div>
+</body>
+</html>

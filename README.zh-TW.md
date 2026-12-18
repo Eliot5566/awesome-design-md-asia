@@ -6,7 +6,7 @@
 
 把檔案放進專案，請代理照著做，它做出來的畫面就會像台灣的購物 App、韓國的金融流程或東南亞的外送 App，而不是一套歐美 SaaS 後台。
 
-![依照十份 DESIGN.md 做出的範例畫面](docs/hero.png)
+![依照十四份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *每張都是依照對應 DESIGN.md 做出的範例畫面。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
@@ -34,8 +34,12 @@
 | [MUJI](design-md/muji/) | 日本 | 生活雜貨 | 米色與白色、直角、沒有陰影、安靜的灰色文字 |
 | [UNIQLO](design-md/uniqlo/) | 日本、台灣 | 服飾電商 | 細字標題、灰底 3:4 商品照、紅色只給特價 |
 | [Traveloka](design-md/traveloka/) | 東南亞 | 旅遊訂房 | 服務圖示格、優惠券卡片、一個訂購用的藍色 |
+| [KakaoTalk](design-md/kakaotalk/) | 韓國 | 通訊、送禮商城 | 主要動作用黃色、旁邊配近黑色按鈕、紅色折扣百分比 |
+| [樂天市場](design-md/rakuten/) | 日本 | 網路商城 | 密集的 12px 文字、4px 圓角、價格和主要動作用同一個深紅色 |
+| [Agoda](design-md/agoda/) | 亞洲 | 訂房、旅遊 | 藍色膠囊搜尋鈕、浮起的白色卡片、紅色價格、綠色優惠標籤 |
+| [Gojek](design-md/gojek/) | 印尼 | 超級 App | 鮮綠色、深藍區塊、每條服務線一組配色 |
 
-接下來：KakaoTalk、蝦皮、Gojek、樂天、Naver、Agoda。[投票或提出想要的品牌](../../issues)。
+接下來：蝦皮、Naver、Coupang、Pinkoi。這次因為登入牆或機器人驗證，量不到它們的公開頁面。[投票或提出想要的品牌](../../issues)。
 
 ## 排版規則
 

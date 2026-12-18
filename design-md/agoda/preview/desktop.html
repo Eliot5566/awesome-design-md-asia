@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: Agoda-inspired desktop hotel search (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App, hotels and prices are fictional; gradients and emoji stand in for photos. -->
+<style>
+  :root{--primary:#2067DA;--tint:#EFF4FC;--ink:#252C38;--sub:#5E6B82;--border:rgba(94,107,130,.32);--price:#C53829;--deal:#007E3E;
+    --font:"Helvetica Neue",Helvetica,Arial,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden;line-break:strict}
+  header{height:64px;display:flex;align-items:center;padding:0 40px;gap:24px;border-bottom:1px solid #DDDFE2}
+  .mark{font-size:22px;font-weight:700}
+  .hr{margin-left:auto;display:flex;gap:8px}
+  .hr span{height:44px;padding:0 18px;border-radius:9999px;color:var(--primary);font-size:16px;font-weight:600;display:flex;align-items:center}
+  .hr span.r{border:1px solid var(--border)}
+  .hero{height:250px;background:linear-gradient(120deg,#6FA8DC,#2E5E9E);padding:44px 0 0;text-align:center;color:#fff}
+  .hero h1{font-size:24px;font-weight:700;line-height:1.3}
+  .panel{width:980px;margin:-150px auto 0;background:#fff;border-radius:16px;box-shadow:0 2px 7px rgba(4,7,10,.24);padding:16px 24px 20px;position:relative}
+  .tabs{display:flex;gap:6px;justify-content:center;margin-bottom:14px}
+  .tabs span{height:24px;padding:0 12px;border-radius:24px;font-size:12px;line-height:24px;color:var(--sub)}
+  .tabs .on{color:var(--primary);background:var(--tint);font-weight:600}
+  .fields{display:flex;gap:8px}
+  .fields div{flex:1;height:56px;border:1px solid var(--border);border-radius:8px;padding:9px 14px}
+  .fields div:first-child{flex:1.6}
+  .fields small{display:block;font-size:12px;color:var(--sub)}
+  .fields b{font-size:14px;font-weight:600}
+  .go{width:490px;height:44px;margin:16px auto 0;border-radius:9999px;background:var(--primary);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center}
+  .sec{width:1200px;margin:52px auto 0}
+  h2{font-size:20px;font-weight:600;line-height:1.2;margin-bottom:14px}
+  .row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{border-radius:16px;box-shadow:0 2px 7px rgba(4,7,10,.24);overflow:hidden}
+  .ph{height:120px;display:flex;align-items:center;justify-content:center;font-size:56px;background:#E7EDF5}
+  .b{padding:10px 12px 12px}
+  .tags{display:flex;gap:4px;margin-bottom:6px}
+  .tag{height:21px;padding:0 6px;border-radius:2px;color:#fff;font-size:12px;line-height:21px}
+  .g{background:var(--deal)} .bl{background:var(--primary)}
+  .nm{font-size:16px;font-weight:600;line-height:1.27}
+  .loc{font-size:12px;color:var(--sub);margin-top:2px}
+  .pol{font-size:12px;color:var(--deal);margin-top:6px}
+  .pr{text-align:right;color:var(--price);font-weight:600;margin-top:4px}
+  .pr small{font-size:12px}
+  .pr b{font-size:16px}
+</style>
+</head>
+<body>
+  <header><span class="mark">旅宿通</span><span style="font-size:14px;color:var(--sub)">住宿　機票　機票+住宿　活動體驗</span><div class="hr"><span>登入</span><span class="r">註冊</span></div></header>
+  <div class="hero"><h1>以優惠價格暢遊亞洲各地</h1></div>
+  <div class="panel">
+    <div class="tabs"><span class="on">住宿</span><span>機票</span><span>民宿和公寓</span><span>機票+住宿</span><span>活動體驗</span></div>
+    <div class="fields"><div><small>目的地</small><b>曼谷，泰國</b></div><div><small>入住</small><b>1月10日（六）</b></div><div><small>退房</small><b>1月12日（一）</b></div><div><small>人數</small><b>2 位成人・1 間客房</b></div></div>
+    <div class="go">搜出好價</div>
+  </div>
+  <div class="sec">
+    <h2>曼谷熱門住宿</h2>
+    <div class="row">
+      <div class="card"><div class="ph">🏨</div><div class="b"><div class="tags"><span class="tag g">享低至8折</span><span class="tag bl">過去24小時有86人訂購</span></div><div class="nm">河岸月光飯店</div><div class="loc">曼谷河畔區・距市中心 2.1 公里</div><div class="pol">免費取消 • 免預付訂金</div><div class="pr"><small>NT$ </small><b>2,486</b></div></div></div>
+      <div class="card"><div class="ph">🏝️</div><div class="b"><div class="tags"><span class="tag g">享低至92折</span></div><div class="nm">椰影城市公寓</div><div class="loc">素坤逸區・近捷運站</div><div class="pol">免費取消</div><div class="pr"><small>NT$ </small><b>1,358</b></div></div></div>
+      <div class="card"><div class="ph">🏯</div><div class="b"><div class="tags"><span class="tag bl">景點熱門住宿</span></div><div class="nm">老城區精品旅舍</div><div class="loc">舊城區・步行可達大皇宮</div><div class="pol">免費取消</div><div class="pr"><small>NT$ </small><b>1,920</b></div></div></div>
+      <div class="card"><div class="ph">🌃</div><div class="b"><div class="tags"><span class="tag g">享低至85折</span></div><div class="nm">天際線景觀酒店</div><div class="loc">是隆區・高樓景觀</div><div class="pol">免費取消 • 含早餐</div><div class="pr"><small>NT$ </small><b>3,268</b></div></div></div>
+    </div>
+  </div>
+</body>
+</html>

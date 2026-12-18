@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Preview: Grab-inspired desktop food delivery home (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App, restaurants and figures are fictional; a gradient and emoji stand in for photos. -->
+<style>
+  :root{--primary:#00B14F;--ink:#1C1C1C;--sub:#676767;--page:#F0EFEF;--input:#F5F5F5;--border:#C5C5C5;--font:Inter,"Noto Sans",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden}
+  .hero{height:415px;background:radial-gradient(circle at 68% 55%,#E9B45C 0 120px,#B9772E 121px 170px,#5C3A1C 171px 400px,#2E1D10 401px);position:relative}
+  .hero .bowl{position:absolute;left:760px;top:120px;font-size:200px}
+  header{position:absolute;left:0;right:0;top:0;height:88px;display:flex;align-items:center;padding:0 40px;gap:28px;color:#fff}
+  .mark{font-size:24px;font-weight:700;letter-spacing:-0.02em}
+  .toggle{display:flex;background:rgba(255,255,255,.85);border-radius:20px;padding:3px}
+  .toggle span{font-size:13px;font-weight:600;color:var(--ink);padding:7px 22px;border-radius:17px}
+  .toggle span.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+  .hr{margin-left:auto;display:flex;gap:10px}
+  .hr span{height:36px;padding:0 12px;border-radius:4px;background:#fff;color:var(--ink);font-size:13px;display:flex;align-items:center}
+  .panel{position:absolute;left:40px;top:128px;width:360px;background:#fff;padding:25px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+  .panel small{font-size:20px;font-weight:600;line-height:28px}
+  .panel h1{font-size:36px;font-weight:600;line-height:48px;letter-spacing:-0.01em}
+  .panel .f{height:48px;background:var(--input);border:1px solid #E5E5E5;border-radius:4px;margin-top:18px;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:14px;color:var(--border)}
+  .panel .b{height:48px;background:var(--primary);color:#fff;border-radius:6px;margin-top:12px;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .sec{padding:64px 40px 0}
+  h2{font-size:36px;font-weight:600;line-height:48px}
+  h2 b{color:var(--primary);font-weight:600}
+  .row{display:grid;grid-template-columns:repeat(4,278px);gap:24px;margin-top:22px}
+  .ph{height:153px;border-radius:8px;background:var(--page);position:relative;display:flex;align-items:center;justify-content:center;font-size:84px}
+  .promo{position:absolute;left:0;top:12px;background:var(--primary);color:#fff;font-size:12px;font-weight:500;line-height:20px;padding:0 8px;border-radius:0 2px 2px 0}
+  .nm{font-size:18px;font-weight:600;line-height:24px;margin-top:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cu{font-size:14px;color:var(--sub);line-height:20px;margin-top:4px}
+  .mt{font-size:14px;color:var(--sub);line-height:24px;margin-top:4px}
+</style>
+</head>
+<body>
+  <div class="hero"><span class="bowl">🍜</span>
+    <header><span class="mark">AntarIn Food</span><div class="toggle"><span>Mart</span><span class="on">Food</span></div><div class="hr"><span>🛒</span><span>Masuk/Daftar</span></div></header>
+    <div class="panel"><small>Selamat siang</small><h1>Yuk, cari makanan enak di dekatmu.</h1><div class="f">📍 Masukkan lokasi pengiriman</div><div class="b">Cari</div></div>
+  </div>
+  <div class="sec">
+    <h2>Promo AntarIn Food di <b>Jakarta</b></h2>
+    <div class="row">
+      <div><div class="ph">🍛<span class="promo">Promo</span></div><div class="nm">Warung Nasi Bu Sari - Kemang</div><div class="cu">Indonesia, Nasi Campur</div><div class="mt">★ 4,7 &nbsp;·&nbsp; 28 mnt • 1,4 km</div></div>
+      <div><div class="ph">🍜<span class="promo">Promo</span></div><div class="nm">Bakmi Ayam Pak Hendra - Tebet</div><div class="cu">Bakmi, Chinese</div><div class="mt">★ 4,5 &nbsp;·&nbsp; 34 mnt • 2,2 km</div></div>
+      <div><div class="ph">🍔<span class="promo">Promo</span></div><div class="nm">Burger Bang Jago - Senopati</div><div class="cu">Western, Burger</div><div class="mt">★ 4,3 &nbsp;·&nbsp; 31 mnt • 1,9 km</div></div>
+      <div><div class="ph">🧋<span class="promo">Promo</span></div><div class="nm">Teh Tarik Nusantara - Blok M</div><div class="cu">Minuman, Dessert</div><div class="mt">★ 4,8 &nbsp;·&nbsp; 22 mnt • 0,9 km</div></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Preview: Toss-inspired desktop marketing page (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App name, copy and figures are fictional. A gradient stands in for the hero photo; Pretendard stands in for the proprietary brand font. -->
+<style>
+  :root{--primary:#3182F6;--ink:#1C1F25;--body:#333840;--muted:#727780;--surface:#F2F4F6;--canvas:#FFF;
+    --font:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:var(--canvas);color:var(--ink);width:1280px;height:800px;overflow:hidden;word-break:keep-all}
+  header{height:64px;display:flex;align-items:center;padding:0 110px;position:relative}
+  .mark{font-size:20px;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px}
+  .mark i{width:16px;height:16px;border-radius:5px;background:var(--primary);display:inline-block;transform:rotate(20deg)}
+  nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:32px;font-size:16px;font-weight:500;color:var(--body)}
+  .rt{margin-left:auto;display:flex;align-items:center;gap:16px;font-size:15px;font-weight:500;color:var(--body)}
+  .rt span.b{height:36px;padding:0 14px;border-radius:12px;background:rgba(7,25,76,.05);display:flex;align-items:center}
+  .hero{margin:0 16px;height:420px;border-radius:40px;background:linear-gradient(135deg,#BFD6F6 0%,#6E9EE6 55%,#2F5FB0 100%);position:relative;overflow:hidden}
+  .hero .ph{position:absolute;right:150px;bottom:-60px;width:210px;height:420px;border-radius:36px;background:#fff;box-shadow:0 30px 60px rgba(2,32,71,.25);padding:46px 22px}
+  .hero .ph small{font-size:13px;color:var(--muted)}
+  .hero .ph b{display:block;font-size:26px;font-weight:700;letter-spacing:-0.02em;margin:6px 0 18px}
+  .hero .ph i{display:block;height:46px;border-radius:14px;background:var(--surface);margin-bottom:10px}
+  .hero .ph em{display:flex;height:48px;border-radius:14px;background:var(--primary);color:#fff;font-style:normal;font-size:15px;font-weight:600;align-items:center;justify-content:center;margin-top:16px}
+  .hero h1{position:absolute;left:72px;bottom:56px;color:#fff;font-size:60px;line-height:72px;font-weight:700;letter-spacing:-0.02em}
+  .feat{display:flex;align-items:center;gap:90px;padding:64px 200px 0}
+  .feat h2{font-size:40px;line-height:56px;font-weight:700;letter-spacing:-0.02em}
+  .feat p{font-size:19px;line-height:1.6;color:var(--muted);margin-top:16px;letter-spacing:-0.01em}
+  .cards{display:flex;gap:16px;margin-left:auto}
+  .card{width:200px;border-radius:22px;background:var(--surface);padding:22px}
+  .card small{font-size:14px;color:var(--muted)}
+  .card b{display:block;font-size:24px;font-weight:700;margin-top:6px;letter-spacing:-0.02em}
+</style>
+</head>
+<body>
+  <header>
+    <div class="mark"><i></i>moa</div>
+    <nav><span>서비스</span><span>비즈니스</span><span>회사소개</span><span>뉴스룸</span><span>채용</span></nav>
+    <div class="rt"><span>KOR ▾</span><span class="b">앱 다운로드</span></div>
+  </header>
+  <div class="hero">
+    <h1>송금부터 저축까지<br>모아 하나로</h1>
+    <div class="ph"><small>김하늘님에게</small><b>50,000원</b><i></i><i></i><em>보내기</em></div>
+  </div>
+  <div class="feat">
+    <div><h2>몇 번만 누르면<br>끝나는 송금</h2><p>계좌번호를 몰라도 연락처만 있으면<br>수수료 없이 보낼 수 있어요.</p></div>
+    <div class="cards"><div class="card"><small>이번 달 보낸 돈</small><b>384,000원</b></div><div class="card"><small>수수료</small><b>0원</b></div></div>
+  </div>
+</body>
+</html>

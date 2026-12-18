@@ -299,6 +299,17 @@ Replace Kakao's fonts with Pretendard. Do not draw the speech-bubble symbol, and
 - **Desktop web:** the measured gift shop uses a centered 1280px container with product cards 190px wide, five or six per row.
 - **Product page:** photo on top or left, a summary block with chips, and the two filled buttons (`나에게 선물` and `선물하기`) side by side, each 48px tall and the same width.
 
+### Desktop Layout
+
+Measured on gift.kakao.com at a 1024px viewport (the site uses a centered 1280px-wide header):
+
+- **Header:** wordmark, then 홈, 위시, 선물함, 카테고리 links, and 로그인 on the right. The business link pill (`biz-link`) was measured on product pages; placing it in the header, as the preview does, is a recommendation.
+- **Page question:** a large 26px/500 line such as `선물할 친구를 선택해 주세요.`
+- **Ranking:** 22px bold section tabs with the active one in blue, a price-band filter row, then product cards 190px wide with 12px photo corners, several per row.
+- **Product page:** the two filled buttons (`나에게 선물` and `선물하기`) side by side, 48px tall, each about 123px wide in the purchase box.
+
+See [preview/desktop.html](preview/desktop.html). The six-column grid at 1280px in the preview is a recommendation.
+
 ### Whitespace Philosophy
 
 Inside a product card there is almost no whitespace; between sections there is plenty. Keep cards dense and let section spacing do the separating.

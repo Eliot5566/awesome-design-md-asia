@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Preview: PayPay-inspired desktop landing page (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App name, figures and copy are fictional; a gradient stands in for the hero photo. -->
+<style>
+  :root{--brand:#FF0033;--action:#3895FF;--hl:#F24F4F;--ink:#242323;--sub:#606060;--surface:#F7F7F7;
+    --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,"Noto Sans CJK JP",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:#fff;width:1280px;height:800px;overflow:hidden;line-break:strict}
+  header{height:120px;border-bottom:1px solid #EEE}
+  .top{height:64px;display:flex;align-items:center;padding:0 100px;justify-content:space-between}
+  .mark{font-size:24px;font-weight:900;color:var(--brand)}
+  .top .dl{height:40px;padding:0 18px;border-radius:6px;background:var(--action);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center}
+  nav{height:56px;display:flex;align-items:center;gap:34px;padding:0 100px;font-size:13px;font-weight:700}
+  .hero{height:280px;background:linear-gradient(120deg,#FFD9E0,#FF8A9C 55%,#E8324E);display:flex;align-items:center;justify-content:center;text-align:center}
+  .hero h1{font-size:50px;line-height:1.59;font-weight:700;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.15)}
+  .camp{display:flex;gap:16px;justify-content:center;margin:24px 0 30px}
+  .camp div{width:196px;height:96px;border-radius:11px;background:var(--surface);padding:14px;font-size:14px;font-weight:700;line-height:1.5;position:relative}
+  .camp div small{display:block;font-size:11px;font-weight:400;color:var(--sub)}
+  .camp div i{position:absolute;right:12px;bottom:10px;font-size:30px;font-style:normal}
+  .wrap{width:1080px;margin:0 auto;display:flex;gap:40px;align-items:flex-start}
+  .wrap h2{font-size:42px;line-height:1.6;font-weight:700;width:470px;flex:none}
+  .wrap h3{font-size:35px;line-height:1.6;font-weight:700;color:var(--hl)}
+  .wrap p{font-size:16px;line-height:1.8;color:var(--sub);margin:8px 0 18px}
+  .btn{width:250px;height:58px;border-radius:6px;background:var(--action);color:#fff;font-size:16px;font-weight:700;display:inline-flex;margin-right:12px;align-items:center;justify-content:center}
+  .btn.s{background:#fff;color:var(--action);border:2px solid var(--action)}
+</style>
+</head>
+<body>
+  <header>
+    <div class="top"><span class="mark">Tsumugi Wallet</span><span class="dl">アプリをダウンロード</span></div>
+    <nav><span>はじめる</span><span>便利に使う</span><span>ポイント</span><span>使えるお店</span><span>キャンペーン</span><span>サービス・機能一覧</span><span>よくあるご質問</span></nav>
+  </header>
+  <div class="hero"><h1>スマホひとつで<br>かんたんにお支払いはTsumugiで</h1></div>
+  <div class="camp">
+    <div>お店で使うと<br>最大10%戻ってくる<small>12/31まで</small><i>🎁</i></div>
+    <div>コンビニで<br>半額クーポン<small>先着順</small><i>🍙</i></div>
+    <div>はじめての方へ<br>500円分プレゼント<small>新規登録</small><i>✨</i></div>
+    <div>友だち紹介で<br>ポイント2倍<small>期間限定</small><i>🤝</i></div>
+  </div>
+  <div class="wrap">
+    <h2>登録は無料！最短1分<br>お支払い方法も選べます</h2>
+    <div><h3>登録ユーザー 500万人突破！<sup style="font-size:14px">※1</sup></h3><p>銀行口座やカードからかんたんにチャージ。<br>全国の使えるお店がアプリですぐ探せます。</p><div class="btn">使えるお店を探す</div><div class="btn s">はじめ方を見る</div></div>
+  </div>
+</body>
+</html>

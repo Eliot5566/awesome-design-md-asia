@@ -236,6 +236,19 @@ Generous: 64px or more between sections, 20px page margin on phones, 24px inside
 - **Campaign grid:** two columns of rounded tiles on phones.
 - **Explainer sections:** a big headline, a short paragraph, an illustration or circle icons, then one blue button.
 
+### Desktop Layout
+
+Measured at 1280px on paypay.ne.jp:
+
+- **Header:** 120px, white; the navigation uses 13px/700 links (はじめる, 便利に使う, PayPayポイント, 使えるお店, キャンペーン, サービス・機能一覧, よくあるご質問).
+- **Hero:** a full-width photo with the H1 centered over it at 50px/700 (about 1.6 line height) in white.
+- **Campaign row:** four 196px tiles in one row.
+- **Content container:** 1080px. Section headings (H2) are 42px/700 in #242323, left-aligned. A highlight line such as the registered-user count is 35px/700 in #F24F4F.
+- **Card grids:** two columns (512px wide, 24px gap, or 520px wide, 40px gap), three columns (300px, 32px gap) and step cards (347px, 20px gap), all with 11px corners. Card titles are 20px/700.
+- **Buttons:** 250 x 58px, 6px radius, 16px/700. Filled blue (#3895FF) with white text, or white with blue text for the secondary choice, centered under their section.
+
+See [preview/desktop.html](preview/desktop.html). The download button in the preview header is a recommendation.
+
 ### Whitespace Philosophy
 
 Each section explains one thing and ends with one button. White space separates the steps of the story.
@@ -308,8 +321,9 @@ Navigation collapses into a hamburger menu in the header.
 
 - Measured on 2026-12-16 from paypay.ne.jp (top page) in a 375px mobile viewport, from computed styles. Non-essential cookies were declined.
 - The PayPay app was not measured.
+- Desktop layout measured on 2026-12-18 from paypay.ne.jp at a 1280px viewport.
 
 ## Known Gaps
 
 - No in-app screens (payment, scan, balance). The components describe the public site.
-- Motion and desktop layout were not measured.
+- Motion was not measured.

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Preview: Rakuten Ichiba-inspired desktop top page (fictional mall)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). Mall name, shops, products and prices are fictional; emoji stand in for photos. Roboto stands in for the proprietary numeral font. -->
+<style>
+  :root{--primary:#BF0000;--ink:#333;--sub:#666;--muted:#717171;--link:#0078B5;--border:#EBEBEB;--fill:#F7F7F7;
+    --jp:Meiryo,"Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",sans-serif;--num:Roboto,"Noto Sans JP","Noto Sans CJK JP",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--jp);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden;font-size:12px;line-height:1.3}
+  .wrap{width:1180px;margin:0 auto}
+  .head{display:flex;align-items:center;gap:24px;height:72px}
+  .mark{font-size:22px;font-weight:700;color:var(--primary);white-space:nowrap}
+  .search{display:flex;height:40px;flex:1}
+  .search .f{flex:1;background:var(--fill);border:1px solid var(--border);border-right:0;border-radius:4px 0 0 4px;display:flex;align-items:center;padding:0 12px;font-size:16px;color:var(--sub)}
+  .search .b{width:40px;background:var(--primary);border-radius:0 4px 4px 0;display:flex;align-items:center;justify-content:center}
+  .hl{display:flex;gap:16px;align-items:center;font-size:12px}
+  .hl .lg{height:32px;padding:0 14px;border-radius:4px;background:var(--primary);color:#fff;font-weight:700;display:flex;align-items:center}
+  .gnav{border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:13px;font-weight:700}
+  .gnav .wrap{display:flex;gap:22px;height:36px;align-items:center}
+  .cols{display:flex;gap:24px;margin-top:16px}
+  aside{width:180px;flex:none;font-size:13px}
+  aside b{display:block;font-size:14px;margin-bottom:6px}
+  aside span{display:block;padding:5px 0;border-bottom:1px solid var(--border)}
+  main{flex:1}
+  .deal{height:120px;border:1px solid var(--border);border-radius:4px;display:flex;align-items:center;gap:18px;padding:0 20px;margin-bottom:18px}
+  .deal b{font-size:20px;color:var(--primary)}
+  .deal p{font-size:13px;color:var(--sub)}
+  .deal em{margin-left:auto;font-style:normal;font-size:14px;color:var(--link)}
+  h2{font-size:20px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+  h2 a{font-size:14px;font-weight:400;color:var(--link)}
+  .tabs{display:flex;gap:20px;font-size:14px;color:var(--muted);border-bottom:1px solid var(--border);margin:8px 0 14px}
+  .tabs span{padding:8px 0}
+  .tabs .on{color:var(--ink);font-weight:700;box-shadow:inset 0 -2px 0 var(--primary)}
+  .row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .rk{font-family:var(--num);font-size:20px;font-weight:700;line-height:1;margin-bottom:6px}
+  .rk small{font-family:var(--jp);font-size:12px;font-weight:700}
+  .ph{aspect-ratio:1;border:1px solid rgba(0,0,0,.08);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:64px;position:relative}
+  .seal{position:absolute;right:-4px;bottom:-4px;width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;font-size:9px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+  .seal b{font-family:var(--num);font-size:13px}
+  .nm{margin-top:6px;height:31px;overflow:hidden}
+  .pr{margin-top:4px;color:var(--primary)}
+  .pr b{font-family:var(--num);font-size:16px;font-weight:500}
+  .pr small{font-size:12px;font-weight:700}
+  .sh{color:var(--muted);margin-top:3px}
+</style>
+</head>
+<body>
+  <div class="wrap head"><span class="mark">いろどり市場</span><div class="search"><div class="f">キーワードから探す</div><div class="b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div></div><div class="hl"><span>買い物かご</span><span>購入履歴</span><span class="lg">ログイン</span></div></div>
+  <div class="gnav"><div class="wrap"><span>スーパーDEAL</span><span>ランキング</span><span>クーポン</span><span>ふるさと納税</span><span>お買い物マラソン</span><span>ポイント</span></div></div>
+  <div class="wrap cols">
+    <aside><b>ジャンル一覧</b><span>レディースファッション</span><span>メンズファッション</span><span>インテリア・寝具</span><span>キッチン用品</span><span>食品</span><span>スイーツ・お菓子</span><span>家電</span><span>スマホ・タブレット</span><span>美容・コスメ</span><span>スポーツ・アウトドア</span><span>本・雑誌</span></aside>
+    <main>
+      <div class="deal"><b>スーパーDEAL</b><p>ポイント最大50%還元の対象商品を毎日更新中</p><em>スーパーDEALをもっと見る</em></div>
+      <h2>人気商品ランキング <a>総合ランキングを見る</a></h2>
+      <div class="tabs"><span>リアルタイム</span><span class="on">総合</span><span>食品</span><span>インテリア・寝具</span><span>キッチン</span><span>レディース</span><span>メンズ</span></div>
+      <div class="row">
+        <div><div class="rk">1<small>位</small></div><div class="ph">🍎<span class="seal"><b>20%</b>還元</span></div><div class="nm">【送料無料】青森県産 ふじりんご 訳あり 5kg 家庭用</div><div class="pr"><b>2,980</b><small>円</small></div><div class="sh">みどり果樹園</div></div>
+        <div><div class="rk">2<small>位</small></div><div class="ph">🛏️</div><div class="nm">ふわふわ 毛布 シングル 2枚合わせ 洗える 冬用</div><div class="pr"><b>3,480</b><small>円〜</small></div><div class="sh">ねむり工房</div></div>
+        <div><div class="rk">3<small>位</small></div><div class="ph">🍜<span class="seal"><b>10%</b>還元</span></div><div class="nm">北海道 味噌ラーメン 10食セット 生麺 スープ付き</div><div class="pr"><b>4,200</b><small>円</small></div><div class="sh">雪の麺屋</div></div>
+        <div><div class="rk">4<small>位</small></div><div class="ph">🫖</div><div class="nm">電気ケトル 1.0L 温度調節 保温機能付き</div><div class="pr"><b>5,980</b><small>円</small></div><div class="sh">くらし家電ストア</div></div>
+        <div><div class="rk">5<small>位</small></div><div class="ph">🍊</div><div class="nm">愛媛県産 みかん 3kg S〜Lサイズ混合 ご家庭用</div><div class="pr"><b>2,480</b><small>円</small></div><div class="sh">瀬戸内フルーツ</div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

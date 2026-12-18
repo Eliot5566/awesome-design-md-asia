@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: UNIQLO-inspired desktop store home (fictional store)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). Store name, products and prices are fictional; gradients and emoji stand in for photos. -->
+<style>
+  :root{--red:#FF0000;--red-deep:#EE0000;--ink:#000;--sub:#6A6A6A;--surface:#F4F4F4;
+    --font:Helvetica,Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:#fff;width:1280px;height:800px;overflow:hidden;line-break:strict}
+  .hero{height:440px;background:linear-gradient(110deg,#5B4636 0%,#8C6D52 40%,#C9B79F 100%);position:relative;color:#fff}
+  .hero .em{position:absolute;right:220px;top:110px;font-size:190px}
+  header{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;padding:0 45px;gap:34px}
+  .logo{width:44px;height:44px;background:var(--red);color:#fff;font-size:9px;font-weight:700;line-height:1.2;display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.1em}
+  nav{display:flex;gap:28px;font-size:15px;letter-spacing:.04em}
+  nav span.on{box-shadow:inset 0 -2px 0 #fff;padding-bottom:4px}
+  .search{margin-left:auto;width:380px;height:36px;border-radius:18px;background:#fff;color:#999;font-size:14px;display:flex;align-items:center;padding:0 16px}
+  .icons{display:flex;gap:20px;font-size:18px}
+  .copy{position:absolute;left:101px;bottom:60px}
+  .copy h2{font-size:32px;font-weight:300;line-height:48px}
+  .copy p{font-size:17px;font-weight:300;line-height:26px}
+  .copy b{display:block;font-size:36px;font-weight:400;color:#fff;margin-top:10px}
+  .wrap{padding:28px 45px 0}
+  h3{font-size:20px;font-weight:300;line-height:28px;margin-bottom:14px}
+  .cats{display:grid;grid-template-columns:repeat(6,176px);gap:24px}
+  .cats div{text-align:center;font-size:13px}
+  .cats i{display:flex;height:84px;background:var(--surface);align-items:center;justify-content:center;font-size:44px;font-style:normal;margin-bottom:6px}
+  .prods{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;margin-top:22px}
+  .prods div{background:#fff}
+  .prods .ph{height:110px;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:56px}
+  .prods .n{font-size:13px;margin-top:6px}
+  .prods .p{font-size:20px;font-weight:700;color:var(--red)}
+  .prods .p s{font-size:12px;font-weight:400;color:var(--sub);margin-left:6px}
+</style>
+</head>
+<body>
+  <div class="hero"><span class="em">🧥</span>
+    <header><div class="logo">NUNO<br>WEAR</div><nav><span class="on">WOMEN</span><span>MEN</span><span>KIDS</span><span>BABY</span></nav><div class="search">請輸入關鍵字</div><div class="icons">♡ 👤 🛒 ☰</div></header>
+    <div class="copy"><h2>暖心禮物推薦</h2><p>一份心意 溫暖相伴<br>日常皆可穿搭的服飾</p><b>NT$690</b></div>
+  </div>
+  <div class="wrap">
+    <h3>商品分類</h3>
+    <div class="cats"><div><i>🧥</i>外套類</div><div><i>👕</i>上衣類</div><div><i>👖</i>褲裝</div><div><i>👗</i>洋裝</div><div><i>🧦</i>內衣襪子</div><div><i>🧣</i>配件</div></div>
+    <div class="prods">
+      <div><div class="ph">🧥</div><div class="n">輕暖科技外套</div><div class="p">NT$1,290<s>NT$1,990</s></div></div>
+      <div><div class="ph">👖</div><div class="n">保暖彈性長褲</div><div class="p">NT$790<s>NT$990</s></div></div>
+      <div><div class="ph">👕</div><div class="n">極暖圓領T恤</div><div class="p">NT$390<s>NT$490</s></div></div>
+      <div><div class="ph">🧶</div><div class="n">羊毛針織衫</div><div class="p">NT$990<s>NT$1,290</s></div></div>
+      <div><div class="ph">🧣</div><div class="n">喀什米爾圍巾</div><div class="p">NT$1,490</div></div>
+      <div><div class="ph">🧤</div><div class="n">觸控手套</div><div class="p">NT$290<s>NT$390</s></div></div>
+    </div>
+  </div>
+</body>
+</html>

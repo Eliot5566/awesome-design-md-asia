@@ -269,6 +269,17 @@ Spacing follows a 4px base. Page side margin is 16px on mobile.
 - **Store home:** horizontally scrolling shelves of square sticker thumbnails under section headings.
 - **Brand site:** centered content on the soft gray canvas, white cards with 16px corners.
 
+### Desktop Layout
+
+Measured at 1280px on the sticker store home (store.line.me, Traditional Chinese):
+
+- **Header:** a 36px campaign strip, then a 71px charcoal (#313131) bar with the wordmark, a dark search field and text links (最新資訊, 願望清單, 登入) on the right.
+- **Two columns:** a 250px left sidebar of grouped links (group labels 14px/600 in #BEC0C7, links 14px/600 black, the current page in green #00B84F) and the content area starting at about 290px.
+- **Shelves:** a section heading at 18px/700 with a `顯示更多` link (13px, #2D86B2) on the right, then a grid of 120px square sticker thumbnails, six per row with 56px gaps, and a two-line 14px title in #737373 under each. A round red NEW badge sits on the top right of new items.
+- The desktop shelves show no prices; prices appear on lists and detail pages.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 The product pages are compact; whitespace comes mostly from the thumbnail artwork, which is drawn on transparent backgrounds. The brand site is more generous, with large headings and wide margins.
@@ -347,6 +358,7 @@ On mobile, categories become a tab (類別 on the Taiwan store) and search colla
 - Measured on 2026-12-16 from computed styles on line.me/en (brand site), store.line.me/home/ja (desktop store) and the LINE STORE official sticker list in Traditional Chinese in a 375px mobile viewport.
 - LINE publishes a design system site whose terms limit use to browsing. It was not used as a source, and no values or text here are copied from it.
 - The LINE messenger app itself (chat list, chat room, wallet) is not available on the web and was not measured.
+- Desktop layout measured on 2026-12-18 from store.line.me/stickershop/home/general/zh-Hant at a 1280px viewport. A promotional dialog was closed first.
 
 ## Known Gaps
 

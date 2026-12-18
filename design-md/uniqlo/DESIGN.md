@@ -237,6 +237,17 @@ Use Helvetica, Arial or Inter in place of the proprietary Latin face.
 - **Product list:** carousels and two-column grids of 3:4 product tiles.
 - **Footer:** stacked gray link blocks with bold labels.
 
+### Desktop Layout
+
+Measured at 1280px on the desktop store (www.uniqlo.com/tw/zh_TW/):
+
+- **Header:** 64px, transparent over a full-bleed hero photo: the red logo square, WOMEN / MEN / KIDS / BABY at 17px/400, a white pill search field (請輸入關鍵字), then wish list, account, cart and menu icons.
+- **Hero and feature banners:** full-width photos with light-weight white titles (32px/300, 48px line height) and 17px/300 copy, aligned to a 1063px container. A featured price is 36px/400 in #EE0000 with a 13px/300 red note such as `截至 12/31 限定價格`.
+- **Product sections:** a 1176px container. `商品分類` at 20px/300, then a six-column category grid (176px tiles, 24px gaps, 13px labels).
+- **Product grid:** four columns separated by 1px gaps; sale prices at 20px/700 in #FF0000 with the original price at 12px in #6A6A6A.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Products are packed tightly; space is spent around page titles and between sections.
@@ -292,7 +303,7 @@ Not measured. Carousels scroll natively; hero banners may autoplay video with a 
 
 ### Breakpoints
 
-The Taiwan store redirects phones to a dedicated mobile site (m.uniqlo.com). The desktop store was not measured.
+The Taiwan store redirects phones to a dedicated mobile site (m.uniqlo.com). The desktop store is described under Desktop Layout.
 
 ### Touch Targets
 
@@ -305,6 +316,7 @@ Gender categories (WOMEN, MEN, KIDS, BABY) become a top tab row; everything else
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from UNIQLO Taiwan's mobile store (m.uniqlo.com/tw) home and sale listing pages in a 375px mobile viewport, from computed styles. The cookie banner was left unanswered.
+- Desktop layout measured on 2026-12-18 from www.uniqlo.com/tw/zh_TW/ at a 1280px viewport. The cookie banner was left unanswered.
 
 ## Known Gaps
 

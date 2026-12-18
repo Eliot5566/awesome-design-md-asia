@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: LINE-inspired desktop sticker store (fictional store)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). Store, creators and stickers are fictional; emoji stand in for artwork. -->
+<style>
+  :root{--primary:#06C755;--active:#00B84F;--price:#00CA57;--new:#FF334B;--ink:#000;--body:#313131;--muted:#737373;--group:#BEC0C7;--nav:#313131;--link:#2D86B2;--hair:#F2F2F2;
+    --ui:-apple-system,"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;--display:"LINE Seed TW","Noto Sans TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--ui);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden}
+  .strip{height:36px;background:linear-gradient(90deg,#1B3A8C,#3D6FD6);color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;letter-spacing:.05em}
+  header{height:71px;background:var(--nav);display:flex;align-items:center;padding:0 28px;gap:28px;color:#fff}
+  .mark{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:.02em}
+  .mark b{color:var(--primary)}
+  .search{width:240px;height:40px;border-radius:4px;background:#1E1E1E;display:flex;align-items:center;justify-content:space-between;padding:0 12px;color:#8A8A8A;font-size:14px}
+  .right{margin-left:auto;display:flex;gap:24px;font-size:13px;color:#E0E0E0}
+  .wrap{display:flex}
+  aside{width:250px;padding:30px 27px;flex:none}
+  aside h4{font-size:14px;font-weight:600;color:var(--group);margin:0 0 14px}
+  aside a{display:block;font-size:14px;font-weight:600;color:var(--ink);margin:0 0 18px;text-decoration:none}
+  aside a.on{color:var(--active)}
+  aside hr{border:0;border-top:1px solid var(--hair);margin:6px 0 20px}
+  main{flex:1;padding:24px 40px 0}
+  .banner{height:150px;border-radius:12px;background:linear-gradient(120deg,#E8F7EE,#CDEFDB);display:flex;align-items:center;padding:0 36px;gap:28px;margin-bottom:26px}
+  .banner .em{font-size:70px}
+  .banner h2{font-family:var(--display);font-size:28px;font-weight:700;color:var(--ink)}
+  .banner p{font-size:14px;color:var(--body);margin-top:6px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+  .head h3{font-size:18px;font-weight:700}
+  .head a{font-size:13px;color:var(--link);text-decoration:none}
+  .grid{display:grid;grid-template-columns:repeat(6,120px);column-gap:36px;row-gap:22px}
+  .it{position:relative}
+  .th{width:120px;height:120px;display:flex;align-items:center;justify-content:center;font-size:76px}
+  .newb{position:absolute;right:0;top:0;width:31px;height:31px;border-radius:50%;background:var(--new);color:#fff;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .tt{font-size:14px;color:var(--muted);line-height:1.35;margin-top:10px;height:38px;overflow:hidden}
+  .pr{font-size:14px;font-weight:700;color:var(--price);margin-top:4px}
+</style>
+</head>
+<body>
+  <div class="strip">冬季限定 ／ 原創貼圖徵件中</div>
+  <header>
+    <div class="mark">STAMP <b>MARKET</b></div>
+    <div class="search">搜尋 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
+    <div class="right"><span>最新資訊</span><span>願望清單</span><span>登入</span></div>
+  </header>
+  <div class="wrap">
+    <aside>
+      <h4>貼圖</h4><a>貼圖吃到飽方案</a><a class="on">官方貼圖</a><a>個人原創貼圖</a><hr>
+      <h4>表情貼</h4><a>官方表情貼</a><a>個人原創表情貼</a><hr>
+      <h4>主題</h4><a>官方主題</a><a>個人原創主題</a><hr>
+      <a>常見問題</a>
+    </aside>
+    <main>
+      <div class="banner"><span class="em">🐻</span><div><h2>熊熊上班族 冬季新作</h2><p>40 款全新動態貼圖，今天就送給朋友吧！</p></div></div>
+      <div class="head"><h3>熱門官方貼圖</h3><a>顯示更多</a></div>
+      <div class="grid">
+        <div class="it"><div class="th">🐱</div><span class="newb">NEW</span><div class="tt">午睡貓的日常 動態貼圖</div></div>
+        <div class="it"><div class="th">🐻</div><div class="tt">熊熊上班族：今天也辛苦了</div></div>
+        <div class="it"><div class="th">🐰</div><span class="newb">NEW</span><div class="tt">兔兔的溫暖問候（冬季版）</div></div>
+        <div class="it"><div class="th">🐧</div><div class="tt">企鵝說好的 大字回覆</div></div>
+        <div class="it"><div class="th">🦊</div><div class="tt">狐狸的台語日常 x 長輩圖</div></div>
+        <div class="it"><div class="th">🐶</div><div class="tt">柴犬的超大字貼圖 3</div></div>
+        <div class="it"><div class="th">🐹</div><div class="tt">倉鼠的上課筆記</div></div>
+        <div class="it"><div class="th">🐼</div><span class="newb">NEW</span><div class="tt">熊貓的聖誕派對</div></div>
+        <div class="it"><div class="th">🐸</div><div class="tt">青蛙的加油打氣</div></div>
+        <div class="it"><div class="th">🦉</div><div class="tt">貓頭鷹的夜貓子語錄</div></div>
+        <div class="it"><div class="th">🐤</div><div class="tt">小雞的早安晚安</div></div>
+        <div class="it"><div class="th">🦁</div><div class="tt">獅子王的社畜生活</div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

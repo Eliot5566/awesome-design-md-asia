@@ -265,6 +265,17 @@ Plus Jakarta Sans or Noto Sans in place of Godwit.
 - **Coupon carousels:** horizontally scrolling white cards with a tag, a title, a detail line and a "Claim" button.
 - **Bottom tab bar:** Home, Saved, My Booking, My Account.
 
+### Desktop Layout
+
+Measured at 1280px on traveloka.com/en-id:
+
+- **Header:** over a full-bleed hero photo. Wordmark on the left; currency and language, Deals, Get App, For Business, Support and Bookings in the middle; a light `Log In` pill (#024590 text, 16px/600) and a blue `Register` pill on the right. A second row lists every product (Hotels, Flights, Trains, Bus & Travel, Airport Transfer, Car Rental, Things to Do) at 14px/500 in white.
+- **Hero:** the H1 centered at 32px/700 in white, then a white search panel (12px radius, 1222px wide) with product tabs (the selected one a blue pill), sub-filter chips (All, Hotels, Villa, Apartment) and a row of labeled fields ending in a blue square search button.
+- **Container:** 1200px.
+- **Sections:** titles at 24px/700 in #434343; a promo banner carousel (400 x 208px, three visible) and deal cards 300px wide with the route at 16px/600 and the price at 16px/600 in orange #F96D01.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Compact. Many small elements, separated by white cards on gray rather than by large gaps.
@@ -319,7 +330,7 @@ Four icons with 10px labels; the active item is blue.
 
 ### Breakpoints
 
-Measured at 375px. The desktop site was not measured.
+Measured at 375px and at 1280px. Phones get the service-icon grid and bottom tab bar; wide screens get the two-row header and the large search panel described under Desktop Layout.
 
 ### Touch Targets
 
@@ -333,6 +344,7 @@ The full product menu collapses into the service grid and a hamburger menu.
 
 - Measured on 2026-12-16 from traveloka.com/en-id (Indonesia, English) in a 375px mobile viewport, from computed styles. An app-download pop-up was open during measurement; its own styles were included only where they repeat site-wide values.
 - The Traveloka app and booking flows were not measured.
+- Desktop layout measured on 2026-12-18 from traveloka.com/en-id at a 1280px viewport. A sign-in prompt that appeared was ignored.
 
 ## Known Gaps
 

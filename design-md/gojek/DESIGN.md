@@ -253,6 +253,17 @@ Replace both Gojek fonts with Plus Jakarta Sans. Do not use Gojek's logo, driver
 - **Mobile (recommended):** single column, cards full width, 20px page margins, sections alternating navy and white.
 - **Header:** 100px tall navy bar on desktop with 18px semibold white links.
 
+### Desktop Layout
+
+Measured on www.gojek.com/id-id/ at a 1024px viewport:
+
+- **Header:** 100px, navy (#101820), with 18px/600 white links and a green `Gabung` pill on the right.
+- **Hero:** a navy-soft (#182430) section with a 36px/800 headline.
+- **Service cards:** three in a row, 311 x 350px, 24px corners, each in its service-line color pair.
+- **Stats:** 28px bold numbers over 16px lines, in a row.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Generous. Each section has one headline and one idea, with lots of room around it.

@@ -255,6 +255,18 @@ From top to bottom on the mobile home page:
 5. Brand rows ("官方旗艦名店" with "看更多 >"), product carousels and a row of round category shortcuts (領券, 秒殺, 簽到, 分次配).
 6. A fixed bottom tab bar: 首頁, 逛逛, 追蹤清單, 購物車, 會員中心.
 
+### Desktop Layout
+
+Measured at 1280px on the desktop home page:
+
+- **Container:** 1204px, centered.
+- **Header:** a 40px utility bar (13px links: 登入, 註冊, 會員中心, 訂單查詢, 追蹤清單, 購物車), then a logo row with the search box and three promo tiles on the right, then a category row of 17px/600 links in #404040 with a magenta underline under 首頁.
+- **Search on desktop is gray, not magenta:** a 346px field with a 2px #515151 outline, pill-rounded on the left, joined to an 82 x 36px #515151 button with a white 15px/600 `搜尋` label. Trending keywords sit under it in magenta.
+- **Hero:** large photo banners side by side, plus a boxed "今日大牌" panel with a 3px magenta border.
+- **Product carousels:** cards 188px wide with 12px gaps; a 188px square photo with no radius, a one-line 13px tagline in #DD2222, a two-line 15px name in #404040, then the price as `$` at 13px plus the number at 19px/700 in #DB2777 and the original price at 13px in #B3B3B3.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Minimal. Every band carries content; separation comes from the gray bands and tile backgrounds rather than empty space.
@@ -319,7 +331,7 @@ White bar with five line icons and 12px labels; the active item turns magenta.
 
 ### Breakpoints
 
-Measured on the mobile site at 375px. The desktop site is a separate layout and was not measured.
+Phones get the mobile site (measured at 375px). The desktop site is a separate layout, described under Desktop Layout (measured at 1280px).
 
 ### Touch Targets
 
@@ -333,6 +345,7 @@ Channel tabs scroll horizontally and expand into a full menu from the chevron.
 
 - Measured on 2026-12-16 from the momo mobile website (momoshop.com.tw, mobile viewport at 375px) from computed styles. An app-download prompt was dismissed with "繼續使用網頁版" before measuring.
 - No momo brand guideline was used.
+- Desktop layout measured on 2026-12-18 from www.momoshop.com.tw/main/Main.jsp at a 1280px viewport. A promotional pop-up was closed first.
 
 ## Known Gaps
 

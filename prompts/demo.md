@@ -57,3 +57,7 @@ These prompts describe the sample screens in `design-md/*/preview/`. To make a f
 ## Gojek (Indonesian)
 
 > Build a single mobile HTML landing page for a fictional super app in Bahasa Indonesia: a header with a join button, a hero with a headline and download button, a "Layanan kami" section with two service cards (transport, food), carousel dots and two statistics. Use emoji for illustrations. Follow DESIGN.md.
+
+## Desktop versions
+
+Each brand's `preview/desktop.html` was made from the same DESIGN.md. To compare desktop output, reuse the brand's prompt above and replace "Build a single mobile HTML page" with "Build a single desktop web page, 1280px wide, following the Desktop Layout section of DESIGN.md". Keep the viewport at 1280 x 800.

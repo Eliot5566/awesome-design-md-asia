@@ -218,6 +218,18 @@ Compact page margins (about 12px on phones) with 12px gaps between grid items; l
 - **Notice box:** full-width gray box with plain text and underlined links.
 - **Header:** small wordmark on the left, a text link ("よくある質問（FAQ）") on the right, a thin rule below.
 
+### Desktop Layout
+
+Measured at 1280px on the online store's feature top page (the store was still in read-only mode):
+
+- **Header:** 83px, white, with a thin rule below: the small wordmark on the left and an underlined 16px/500 FAQ link on the right.
+- **Container:** 64px side margins (about 1137px of content).
+- **Notice box:** a full-width gray box with plain text and underlined links.
+- **Feature band:** a beige band holding the 特集 heading (32px/700) and a four-column grid of photo cards, 266px wide with 24px gaps. Captions are 16px/500 in #3C3C43 under each photo, two lines at most, with no card background.
+- **Footer links:** plain text link lists in wide columns.
+
+See [preview/desktop.html](preview/desktop.html). Prices under the cards in the preview are a recommendation; the measured feature cards show captions only.
+
 ### Whitespace Philosophy
 
 Quiet rather than empty: content is dense enough to browse, but nothing is boxed, shaded or decorated.
@@ -286,6 +298,7 @@ Header links reduce to the wordmark and one text link on phones.
 
 - Measured on 2026-12-16 from muji.com (the Japanese online store's top page) in a 375px mobile viewport, from computed styles and the site's CSS custom properties (for example `--color-muji-red`).
 - At the time of measurement the Japanese online store was in a read-only state for security maintenance, so only feature pages were available; product, cart and account pages were not measured.
+- Desktop layout measured on 2026-12-18 from www.muji.com/jp/ja/special-feature/store-top/ at a 1280px viewport.
 
 ## Known Gaps
 

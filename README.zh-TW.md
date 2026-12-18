@@ -8,7 +8,11 @@
 
 ![依照十四份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
-*每張都是依照對應 DESIGN.md 做出的範例畫面。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
+*依照每份 DESIGN.md 做出的手機畫面（390 px）。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
+
+每個品牌也都有電腦版網頁範例（1280 px）。同一份 DESIGN.md 同時適用手機和網頁：每份檔案都有從品牌電腦版網站量測的「Desktop Layout」段落，以及中間尺寸的響應式規則。
+
+![依照同樣十四份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
 ## 為什麼做這個
 
@@ -59,6 +63,7 @@
 1. 把 `design-md/<品牌>/DESIGN.md` 複製到專案根目錄。
 2. 告訴代理：「所有介面都照 DESIGN.md 做。」
 3. 介面是亞洲語言的話，把 `typography/` 裡對應的檔案也放進去並提一下。
+4. 說清楚要做手機畫面還是電腦版網頁。寬螢幕時，代理會照「Desktop Layout」和「Responsive Behavior」兩段來排版。
 
 Claude Code、Codex、Cursor、Gemini CLI、Google Stitch 等會讀專案檔案的代理都能用。
 

@@ -8,7 +8,11 @@
 
 ![14 の DESIGN.md から作ったサンプル画面](docs/hero.png)
 
-*各 DESIGN.md に従って作ったサンプル画面です。アプリ名・商品・価格は架空のもので、ブランドのイラストや素材は使っていません。*
+*各 DESIGN.md に従って作ったスマホ画面（390 px）です。アプリ名・商品・価格は架空のもので、ブランドのイラストや素材は使っていません。*
+
+各ブランドには PC 向け Web ページ（1280 px）のサンプルもあります。1 つの DESIGN.md でスマホと Web の両方をカバーします。各ファイルには、ブランドの PC サイトから計測した「Desktop Layout」セクションと、中間サイズのレスポンシブルールがあります。
+
+![同じ 14 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
 
 ## なぜ作ったか
 
@@ -59,6 +63,7 @@
 1. `design-md/<ブランド>/DESIGN.md` をプロジェクトのルートにコピーします。
 2. エージェントに「UI はすべて DESIGN.md に従って」と伝えます。
 3. アジアの言語の UI なら、`typography/` の該当ファイルも置いて指示に含めます。
+4. スマホ画面か PC 向け Web ページかを伝えます。広い画面では「Desktop Layout」と「Responsive Behavior」のセクションが使われます。
 
 Claude Code、Codex、Cursor、Gemini CLI、Google Stitch など、プロジェクトのファイルを読むエージェントで使えます。
 

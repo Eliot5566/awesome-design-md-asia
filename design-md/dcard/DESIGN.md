@@ -274,6 +274,16 @@ All faces are system or free fonts. No substitution needed.
 - **Mobile feed:** single column. Top bar (logo, notifications), a two-tab switcher (全部 / 追蹤) with a blue underline under the active tab, a gray filter bar (熱門 ▾ and a settings icon), then posts.
 - **Post block:** avatar (a circle, about 32px) and board name on the first line, author and time under it, title, excerpt, optional horizontal row of square-ish photos with 8px corners, then the reaction row.
 
+### Desktop Layout
+
+Not measured: dcard.tw showed a bot check at a desktop viewport, and it was not bypassed. The layout below is a recommendation built from the measured tokens:
+
+- A 48px header in the darker blue (`{colors.secondary}`, #006AA6) with the wordmark, a centered search field and icons on the right.
+- A 1000px centered layout in three columns: a 200px board list on the left (the current board in blue on white), the 600px feed of white post blocks in the middle, and a narrow column for trending topics on the right, all on the gray page (`{colors.page}`).
+- Posts keep the mobile structure: board and author line, 18px bold title, one-line excerpt, optional photo row with 8px corners, and the reaction row.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Comfortable but not airy: one 16px margin everywhere, and the gray 8px gap does the separating instead of extra white space.
@@ -345,7 +355,7 @@ Dark `snackbar` for confirmations; `hint-banner` (light blue with navy text) for
 
 ### Breakpoints
 
-Phones get the single-column feed with a bottom tab bar. The desktop layout was not measured.
+Phones get the single-column feed with a bottom tab bar. The desktop layout was not measured; see Desktop Layout for a recommended version.
 
 ### Touch Targets
 

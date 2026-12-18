@@ -8,7 +8,11 @@ Drop one into your project, tell your agent to follow it, and the screens it bui
 
 ![Sample screens built from fourteen DESIGN.md files](docs/hero.png)
 
-*Sample screens built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
+*Phone screens (390 px) built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
+
+Every brand also has a desktop web version (1280 px). The same DESIGN.md covers both: each file has a Desktop Layout section measured from the brand's desktop site, plus responsive rules for the sizes in between.
+
+![Desktop pages built from the same fourteen DESIGN.md files](docs/hero-desktop.png)
 
 ## Why this exists
 
@@ -59,6 +63,7 @@ Shared rules that every brand file points to: font stacks, line height, letter s
 1. Copy `design-md/<brand>/DESIGN.md` into the root of your project.
 2. Tell your agent: "Follow DESIGN.md for all UI work."
 3. If the UI is in an Asian language, also copy the matching file from `typography/` and mention it.
+4. Say whether you want a phone screen or a desktop web page. The agent will use the Desktop Layout and Responsive Behavior sections for wide screens.
 
 Works with any agent that reads project files: Claude Code, Codex, Cursor, Gemini CLI, Google Stitch.
 

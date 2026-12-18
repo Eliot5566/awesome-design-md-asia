@@ -26,6 +26,7 @@ Open an issue with the brand, the market, and the public pages that show its pro
 - **Honesty:** mark anything that was not measured as a recommendation, and list it under `Known Gaps`.
 - **CJK:** link to the matching file in `typography/` and only override its rules with a reason.
 - **Previews:** sample screens use fictional app names and content, and never reproduce sign-in, payment or account pages of a real service.
+- **Two sizes:** each brand has `preview/screen.html` (390 x 844 phone) and `preview/desktop.html` (1280 x 800 desktop web). Measure the desktop site at 1280px for the `Desktop Layout` section; if it cannot be measured, say so and mark the desktop layout as a recommendation.
 
 ## Rendering previews
 
@@ -34,3 +35,5 @@ pip install playwright && playwright install chromium
 npm i --prefix /tmp/fonts pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter @fontsource/plus-jakarta-sans
 python scripts/render_previews.py --font-dir /tmp/fonts/node_modules
 ```
+
+`screen.html` files render at 390 x 844 and `desktop.html` files at 1280 x 800.

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: momo-inspired desktop shopping home (fictional store)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). Store name, products and prices are fictional; emoji stand in for photos. -->
+<style>
+  :root { --primary:#D62872; --price:#DB2777; --sale-red:#DD2222; --ink:#404040; --sub:#666; --muted:#B3B3B3; --hair:#EDEDED; --band:#F2F2F2; --search:#515151;
+    --font:"Microsoft JhengHei",-apple-system,"Segoe UI",Roboto,Arial,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);color:#000;background:#fff;width:1280px;height:800px;overflow:hidden;line-break:strict}
+  .wrap{width:1204px;margin:0 auto}
+  .util{height:40px;border-bottom:1px solid var(--hair);font-size:13px}
+  .util .wrap{display:flex;justify-content:space-between;align-items:center;height:40px}
+  .util span{margin-left:14px}
+  .logo-row .wrap{display:flex;align-items:center;gap:56px;height:84px}
+  .logo{font-size:34px;font-weight:900;color:var(--primary);letter-spacing:-1px;line-height:1}
+  .logo small{display:block;font-size:11px;color:var(--primary);letter-spacing:0;font-weight:700}
+  .sbox{display:flex}
+  .sbox .f{width:346px;height:36px;border:2px solid var(--search);border-right:0;border-radius:100px 0 0 100px;padding:0 16px;font-size:14px;color:#999;display:flex;align-items:center}
+  .sbox .b{width:82px;height:36px;background:var(--search);color:#fff;border-radius:0 24px 24px 0;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center}
+  .trend{font-size:12px;color:var(--primary);margin-top:6px}
+  .promo3{margin-left:auto;display:flex;gap:6px}
+  .promo3 div{width:96px;height:52px;border-radius:6px;background:linear-gradient(#E93B6E,#C8205E);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.3}
+  .nav .wrap{display:flex;gap:26px;height:37px;align-items:center;font-size:17px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--hair)}
+  .nav .on{color:var(--primary);box-shadow:inset 0 -3px 0 var(--primary);height:37px;display:flex;align-items:center}
+  .hero{display:flex;gap:10px;margin-top:14px}
+  .ban{width:326px;height:196px;border-radius:6px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;font-weight:700;font-size:26px;line-height:1.3}
+  .ban small{font-size:14px;font-weight:600}
+  .today{flex:1;border:3px solid var(--primary);border-radius:6px;display:grid;grid-template-columns:1fr 1fr;position:relative}
+  .today .t{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--primary);color:#fff;font-size:15px;font-weight:700;padding:4px 18px;border-radius:2px}
+  .today div.c{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;color:var(--ink);gap:2px}
+  .today div.c b{font-size:30px}
+  .cats{display:flex;justify-content:space-between;margin:12px 0 10px}
+  .cats div{width:110px;text-align:center;font-size:15px;color:var(--ink)}
+  .cats i{display:flex;width:56px;height:56px;margin:0 auto 6px;border-radius:50%;background:var(--band);font-style:normal;font-size:32px;align-items:center;justify-content:center}
+  h2{font-size:22px;font-weight:700;color:var(--ink);margin-bottom:8px}
+  .row{display:flex;gap:12px}
+  .card{width:188px}
+  .img{height:188px;background:#FAFAFA;display:flex;align-items:center;justify-content:center;font-size:72px;position:relative}
+  .top{position:absolute;left:8px;top:0;width:26px;height:32px;background:#E8483C;color:#fff;font-size:13px;font-weight:700;text-align:center;line-height:1;padding-top:3px;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+  .top small{display:block;font-size:8px}
+  .card .tag{font-size:13px;color:var(--sale-red);margin:8px 10px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .nm{font-size:15px;color:var(--ink);margin:0 10px;line-height:1.35;height:40px;overflow:hidden}
+  .card .pr{margin:6px 10px 0;color:var(--price)}
+  .card .pr small{font-size:13px}
+  .card .pr b{font-size:19px}
+  .card .pr s{font-size:13px;color:var(--muted);margin-left:4px}
+</style>
+</head>
+<body>
+  <div class="util"><div class="wrap"><div>回首頁　｜　APP下載　｜　點數兌換</div><div><span>登入</span><span>註冊</span><span>會員中心</span><span>訂單查詢</span><span>追蹤清單</span><span>購物車 (0)</span></div></div></div>
+  <div class="logo-row"><div class="wrap">
+    <div class="logo">好購趣<small>全站超取$290免運</small></div>
+    <div><div class="sbox"><div class="f">保溫杯</div><div class="b">搜尋</div></div><div class="trend">熱門搜尋 &gt; 暖暖包｜羽絨外套｜聖誕禮物</div></div>
+    <div class="promo3"><div>年終慶<br>最高折$1200</div><div>全站加碼<br>送$900</div><div>會員專屬<br>天天領券</div></div>
+  </div></div>
+  <div class="nav"><div class="wrap"><span class="on">首頁</span><span>限時搶購</span><span>直播</span><span>品牌館</span><span>家電</span><span>3C</span><span>美妝</span><span>保健</span><span>食品</span><span>生鮮</span><span>女裝</span><span>男裝</span><span>運動</span></div></div>
+  <div class="wrap">
+    <div class="hero">
+      <div class="ban" style="background:linear-gradient(160deg,#9C7A2E,#4E3A10)">好食年終慶<small>精選橄欖油 下單抽好禮</small></div>
+      <div class="ban" style="background:linear-gradient(160deg,#5E83B8,#2D4D7E)">家居嘉年華<small>羽絨被組 $999 起</small></div>
+      <div class="today"><span class="t">今日大牌</span>
+        <div class="c"><b>🧊</b>雙門冰箱<br>回饋13%</div><div class="c"><b>🪥</b>電動牙刷<br>最高送130</div>
+        <div class="c"><b>🧱</b>積木組<br>滿額贈好禮</div><div class="c"><b>🍵</b>茶禮盒<br>登記送50</div>
+      </div>
+    </div>
+    <div class="cats"><div><i>🎄</i>聖誕節送禮</div><div><i>🧥</i>保暖爆品</div><div><i>🪑</i>家居超值</div><div><i>👟</i>時尚穿搭</div><div><i>💻</i>3C達人</div><div><i>💄</i>美妝送禮</div><div><i>💊</i>保健快閃</div><div><i>🔌</i>家電集購</div></div>
+    <h2>你的精選好物榜</h2>
+    <div class="row">
+      <div class="card"><div class="img">🧻<span class="top"><small>TOP</small>1</span></div><div class="tag">通過歐盟標準檢測最安心</div><div class="nm">【柔雲】抽取式衛生紙 100抽x60包</div><div class="pr"><small>$</small><b>399</b><s>$2,000</s></div></div>
+      <div class="card"><div class="img">🥤<span class="top"><small>TOP</small>2</span></div><div class="tag">真空雙層 12小時保溫</div><div class="nm">【暖暖生活】不鏽鋼保溫杯 500ml 四色選</div><div class="pr"><small>$</small><b>399</b><s>$690</s></div></div>
+      <div class="card"><div class="img">🎧<span class="top"><small>TOP</small>3</span></div><div class="tag">主動降噪 續航40小時</div><div class="nm">【聲學工坊】無線降噪耳機 長續航版</div><div class="pr"><small>$</small><b>1,990</b><s>$3,280</s></div></div>
+      <div class="card"><div class="img">🧴</div><div class="tag">敏感肌可用</div><div class="nm">【森之泉】保濕乳液 250ml 2入組</div><div class="pr"><small>$</small><b>588</b><s>$980</s></div></div>
+      <div class="card"><div class="img">🍳</div><div class="tag">IH爐適用</div><div class="nm">【好廚房】不沾平底鍋 28cm 附鍋蓋</div><div class="pr"><small>$</small><b>799</b><s>$1,580</s></div></div>
+      <div class="card"><div class="img">🧸</div><div class="tag">聖誕限定包裝</div><div class="nm">【小熊鋪】療癒抱枕娃娃 60cm</div><div class="pr"><small>$</small><b>459</b><s>$899</s></div></div>
+    </div>
+  </div>
+</body>
+</html>

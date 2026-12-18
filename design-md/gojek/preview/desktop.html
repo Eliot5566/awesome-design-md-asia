@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Preview: Gojek-inspired desktop landing page (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App name, figures and services are fictional. Plus Jakarta Sans stands in for the proprietary brand fonts. -->
+<style>
+  :root{--primary:#00AA13;--primary-strong:#00880D;--navy:#101820;--navy-soft:#182430;--transport:#008C15;--transport-l:#00AA13;--food:#AF272F;--food-l:#EE2737;--biz:#80276C;--biz-l:#93328E;
+    --font:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:#000;width:1280px;height:800px;overflow:hidden}
+  header{height:100px;background:var(--navy);display:flex;align-items:center;padding:0 120px;gap:36px;color:#fff}
+  .logo{font-size:24px;font-weight:800;display:flex;align-items:center;gap:10px;margin-right:16px}
+  .logo i{width:26px;height:26px;border-radius:50%;background:var(--primary);display:inline-block}
+  nav{display:flex;gap:32px;font-size:18px;font-weight:600}
+  .btn{height:44px;padding:0 24px;border-radius:9999px;background:var(--primary-strong);color:#fff;font-size:16px;font-weight:600;display:inline-flex;align-items:center}
+  header .btn{margin-left:auto}
+  .hero{background:var(--navy-soft);color:#fff;padding:40px 236px 48px;text-align:center;border-radius:0 0 40px 40px}
+  .hero h1{font-size:36px;font-weight:800;line-height:1.5}
+  .hero p{font-size:16px;line-height:1.5;opacity:.9;margin:8px 0 22px}
+  .sec{width:1000px;margin:0 auto;padding-top:36px}
+  .sec h2{font-size:36px;font-weight:800;line-height:1.5}
+  .cards{display:grid;grid-template-columns:repeat(3,311px);gap:33px;margin-top:18px}
+  .card{height:300px;border-radius:24px;padding:32px;color:#fff;position:relative;overflow:hidden}
+  .card b{font-size:24px;font-weight:700;line-height:1.33;display:block;width:200px}
+  .art{position:absolute;left:32px;right:32px;bottom:28px;height:120px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:64px}
+  .t{background:var(--transport)} .t .art{background:var(--transport-l)}
+  .f{background:var(--food)} .f .art{background:var(--food-l)}
+  .bz{background:var(--biz)} .bz .art{background:var(--biz-l)}
+</style>
+</head>
+<body>
+  <header><span class="logo"><i></i>Jalanku</span><nav><span>Beranda</span><span>Gabung jadi Mitra</span><span>Perusahaan</span><span>Karier</span></nav><span class="btn">Gabung</span></header>
+  <div class="hero"><h1>Satu aplikasi untuk urusan sehari-hari</h1><p>Pesan ojek, kirim paket, beli makan, dan bayar tagihan dari satu tempat. #SelaluBisa</p><span class="btn">Download sekarang</span></div>
+  <div class="sec">
+    <h2>Layanan kami</h2>
+    <div class="cards">
+      <div class="card t"><b>Transportasi &amp; Logistik</b><div class="art">🛵</div></div>
+      <div class="card f"><b>Beli makanan &amp; Belanja</b><div class="art">🍜</div></div>
+      <div class="card bz"><b>Solusi Bisnis</b><div class="art">💼</div></div>
+    </div>
+  </div>
+</body>
+</html>

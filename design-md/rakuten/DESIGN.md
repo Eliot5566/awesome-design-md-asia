@@ -268,6 +268,16 @@ Tight. 4px and 8px between elements inside a card, 12 to 16px between cards, abo
 - **Mobile (recommended):** two or three columns of products, 12px page margins.
 - **Search bar:** a 40px field with #F7F7F7 fill and a 1px border, square on the right side, joined to a 40px red button with an icon, rounded only on its right side.
 
+### Desktop Layout
+
+Measured on www.rakuten.co.jp at a 1024px viewport:
+
+- **Header:** the wordmark, a long 40px search bar (#F7F7F7 field joined to a red 40px button) and small header links with a 32px red login button.
+- **Sections:** stacked horizontal rows on one long white page: deals (スーパーDEAL), rankings with genre tabs and a red underline, campaigns. Product photos are square, about 172px wide.
+- **Ranking cards:** the rank number at 20px bold in the numeral face plus `位`, a square photo, a two-line 12px name, and the price in red.
+
+See [preview/desktop.html](preview/desktop.html). The left genre column and the deal box in the preview are recommendations.
+
 ### Whitespace Philosophy
 
 Use whitespace to separate sections, not items. Inside a section, show as many products as fit.

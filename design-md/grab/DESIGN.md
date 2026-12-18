@@ -283,6 +283,18 @@ Inter is free (SIL OFL). No substitution needed for Latin text.
 - **Restaurant card:** about 206px wide, photo at roughly 16:9 on top, then name, cuisines, and a rating row.
 - **Marketing site:** large hero photo, then service tiles (Deliveries, Food, Mart, Express, Insurance) each with an icon, a green title and one line of description.
 
+### Desktop Layout
+
+Measured at 1280px on food.grab.com/sg/en:
+
+- **Header:** 88px, transparent over the hero photo: white wordmark, a Mart / Food pill toggle, and white cart and Login/Sign Up buttons on the right.
+- **Hero:** a full-width food photo about 415px tall with a white floating panel on the left: greeting at 20px/600, headline at 36px/600 (48px line height), a 310 x 48px location field (#F5F5F5, 4px radius) and a 310 x 48px green Search button (6px radius, white 16px/700).
+- **Content:** 40px side padding. Section titles at 36px/600, with the city name in green.
+- **Restaurant cards:** four per row, each about 278px wide; a 278 x 153px photo with 8px corners, a green Promo tag on the top left (12px/500, flat left edge, 2px right corners), the name at 18px/600, cuisines and the rating/time/distance line at 14px in #676767.
+- **Section button:** a full-width outlined button (See all promotions), 48px tall, 6px radius, 14px/700 gray label.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Generous around the greeting and section titles; tight inside cards so a phone shows more than one card per carousel row, hinting that it scrolls.
@@ -358,6 +370,7 @@ On phones, the top navigation collapses to a menu icon and search icon; services
 - Measured on 2026-12-16 from food.grab.com/sg/en (food delivery home) and grab.com/sg (marketing) in a 375px mobile viewport, from computed styles.
 - A cookie consent banner from a third-party vendor appears on grab.com; its colors were excluded.
 - The Grab app was not measured.
+- Desktop layout measured on 2026-12-18 from food.grab.com/sg/en at a 1280px viewport.
 
 ## Known Gaps
 

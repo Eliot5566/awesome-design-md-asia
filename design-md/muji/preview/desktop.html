@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Preview: MUJI-inspired desktop store top (fictional shop)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). Shop name, features and prices are fictional; emoji stand in for photos. -->
+<style>
+  :root{--brand:#7F0019;--ink:#1D1D1F;--body:#3C3C43;--sub:#6D6D72;--rule:#D8D8D9;--surface:#F5F5F5;--beige:#F2F1ED;
+    --font:"Helvetica Neue",Helvetica,"Noto Sans JP","Hiragino Sans","Noto Sans CJK JP",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+  body{font-family:var(--font);color:var(--body);background:#fff;width:1280px;height:800px;overflow:hidden;line-height:1.6;line-break:strict}
+  header{height:83px;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+  .mark{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+  header a{font-size:16px;font-weight:500;color:var(--ink);text-decoration:underline}
+  .wrap{padding:0 64px}
+  .notice{background:var(--surface);margin:24px 0;padding:20px 24px;font-size:14px;line-height:1.8;color:var(--body)}
+  .notice a{color:var(--ink);text-decoration:underline;display:inline-block;margin-top:6px}
+  .band{background:var(--beige);padding:28px 64px 40px}
+  h2{font-size:32px;font-weight:700;line-height:1.6;color:var(--body);margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .ph{aspect-ratio:4/3;background:#E6E3DA;display:flex;align-items:center;justify-content:center;font-size:76px}
+  h3{font-size:16px;font-weight:500;line-height:1.6;margin-top:10px;color:var(--body)}
+  .pr{font-size:14px;color:var(--sub)}
+  .links{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:28px 64px;font-size:14px}
+  .links b{display:block;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .links span{display:block;color:var(--body);line-height:2}
+</style>
+</head>
+<body>
+  <header><span class="mark">KINARI 生活雑貨</span><a>よくある質問（FAQ）</a></header>
+  <div class="wrap"><div class="notice">年末年始の配送についてのお知らせです。12月28日以降のご注文は、1月5日から順次お届けします。<br><a>詳しくはこちら</a>　<a>店舗の営業時間について</a></div></div>
+  <div class="band">
+    <h2>特集</h2>
+    <div class="grid">
+      <div><div class="ph">🧣</div><h3>冬の贈りもの　綿とウールの小物</h3><div class="pr">¥1,990〜</div></div>
+      <div><div class="ph">🫖</div><h3>台所の道具　磁器の小さな急須</h3><div class="pr">¥2,490</div></div>
+      <div><div class="ph">🧴</div><h3>敏感肌用　化粧水シリーズ</h3><div class="pr">¥890〜</div></div>
+      <div><div class="ph">🛏️</div><h3>あたたか綿の掛けふとん</h3><div class="pr">¥5,990</div></div>
+    </div>
+  </div>
+  <div class="links">
+    <div><b>商品を探す</b><span>衣料品</span><span>生活雑貨</span><span>食品</span></div>
+    <div><b>ご利用ガイド</b><span>配送について</span><span>お支払い方法</span><span>返品・交換</span></div>
+    <div><b>お店について</b><span>店舗を探す</span><span>営業時間</span></div>
+    <div><b>会員サービス</b><span>マイページ</span><span>メールマガジン</span></div>
+  </div>
+</body>
+</html>

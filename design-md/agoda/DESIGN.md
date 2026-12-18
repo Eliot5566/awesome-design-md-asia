@@ -292,6 +292,16 @@ Measured section headings scale with the viewport (about 19.8px and 23.6px at 10
 - **Content:** horizontal rows of cards (destinations, properties, activities), about 320px wide on desktop.
 - **Mobile (recommended):** single column search panel, horizontally scrolling card rows, 16px margins.
 
+### Desktop Layout
+
+Measured on www.agoda.com/zh-tw/ at a 1024px viewport:
+
+- **Header:** pill text buttons (登入, 註冊) in blue on the right, 44px tall. The wordmark and product links on the left in the preview are recommendations.
+- **Hero:** a full-width photo with a white 24px/700 headline, then the white search panel (16px radius, soft shadow): product tabs, fields, and the 44px blue search pill (490px wide). Overlapping the panel onto the photo, as the preview does, is a recommendation.
+- **Card rows:** horizontal rows of white cards with 16px corners and the soft shadow, about 320px wide.
+
+See [preview/desktop.html](preview/desktop.html). The four-column card row at 1280px in the preview is a recommendation.
+
 ### Whitespace Philosophy
 
 Moderate. The search panel gets room to breathe; card rows are compact.

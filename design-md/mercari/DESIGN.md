@@ -306,6 +306,18 @@ Spacing runs on a 4px base with 8px as the everyday step. Page side margin is 16
 - **Desktop listing grid:** more columns at the same square ratio; the page centers in a fixed-width container.
 - **Detail pages:** a full-width photo carousel, then stacked sections with 16px margins.
 
+### Desktop Layout
+
+Measured at 1280px on a search results page (jp.mercari.com):
+
+- **Header:** 64px, white, with a 1px bottom border: logo, a 560 x 36px search field (#F5F5F5 fill, 1px #CCCCCC border, 4px radius) holding the query as a removable chip, then ログイン, a 会員登録 button (8px radius) and a bell.
+- **Two columns:** a 264px filter sidebar (絞り込み at 17px/700 in #666666, then accordion rows such as カテゴリー, ブランド, サイズ, 価格 with chevrons and hairlines) and results starting at about 340px.
+- **Results header:** the H1 at 24px/700, a 販売中のみ表示 checkbox, the sort control in red, and an outlined red button (この検索条件を保存する, 12px/700, 4px radius).
+- **Size chips:** 64 x 36px, 18px radius, 1px #C7C7C7 border.
+- **Grid:** five columns of 159px square photos with 24px gaps; the price sits on the photo as a dark translucent pill (currency at 17px/600, number at 20px/600), and the name is 15px in #333333 on two lines below.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Whitespace goes between sections, not between items. A results page has generous space around the header, filters and chips, then a dense grid.
@@ -405,6 +417,7 @@ On mobile, filters move into a full-screen sheet behind "絞り込み", and the 
 - Measured on 2026-12-16 from jp.mercari.com (home and search results) using computed styles in a 375px mobile viewport, in both light and dark color schemes.
 - Values are what the public site rendered at that time. The native apps may differ.
 - No Mercari brand guideline was used as a source.
+- Desktop layout measured on 2026-12-18 from jp.mercari.com/search at a 1280px viewport in light mode. A region notice shown to overseas visitors was ignored.
 
 ## Known Gaps
 

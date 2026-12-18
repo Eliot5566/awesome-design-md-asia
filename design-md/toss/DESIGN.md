@@ -311,6 +311,17 @@ Replace Toss Product Sans with Pretendard. Do not use Tossface (Toss's emoji fon
 - **Grouped home screens:** white cards (`card`, 22px radius) stacked on the gray surface, each card one topic: an account, a spending summary, a recommendation.
 - **Desktop marketing pages:** centered single column with very large type and wide margins.
 
+### Desktop Layout
+
+Measured at 1280px on the toss.im marketing site:
+
+- **Header:** 64px, white. Logo on the left, five centered links (서비스, 비즈니스, 회사소개, 뉴스룸, 채용) at 16px/500 in #333840, and on the right a language switch and an `앱 다운로드` button on a 5% navy tint (`rgba(7, 25, 76, 0.05)`), 12px radius, 36px tall.
+- **Hero:** a full-width photo panel inset 16px from the window edges, about 712px tall, with 40px corners. The headline sits over the photo at 60px/700 with a 72px line height, in white.
+- **Feature sections:** two-line statements at 40px/700 (56px line height) in a text column starting about 200px from the left, beside a phone mockup. The page is very long and scroll-animated.
+- The marketing site uses the blue-tinted grays (#1C1F25 headings, #727780 secondary text) mentioned under Colors.
+
+See [preview/desktop.html](preview/desktop.html).
+
 ### Whitespace Philosophy
 
 Whitespace is the main structural tool. A screen has one focus and a lot of empty space around it; never fill space with secondary content just because it is available.
@@ -398,6 +409,7 @@ Marketing pages collapse multi-column feature rows into a single column of large
 - Measured on 2026-12-16 from computed styles on toss.im (mobile viewport) and from the CSS custom properties served by the Toss Payments developer center (developers.tosspayments.com), which uses the Toss Design System base palette.
 - The "One Thing" principle is from Toss's published product principles (toss.im/tossfeed/article/tossproductprinciples).
 - The Toss mobile app was not measured. Component sizes for app-only patterns (amount input, list rows, bottom sheets) follow the measured web values and Toss's public principles, not app screenshots.
+- Desktop layout measured on 2026-12-18 from toss.im at a 1280px viewport.
 
 ## Known Gaps
 

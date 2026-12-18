@@ -1,5 +1,7 @@
 """Render every design-md/<brand>/preview/*.html to a PNG next to it.
 
+screen.html renders at a 390 x 844 phone viewport and desktop.html at 1280 x 800.
+
 Usage:
     pip install playwright && playwright install chromium
     python scripts/render_previews.py [--font-dir DIR] [brand ...]
@@ -17,7 +19,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-VIEWPORT = {"width": 390, "height": 844}
+VIEWPORTS = {"screen": {"width": 390, "height": 844}, "desktop": {"width": 1280, "height": 800}}
 
 
 def font_css(font_dir: Path) -> str:
@@ -55,8 +57,8 @@ def main() -> None:
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
-        page = browser.new_page(viewport=VIEWPORT, device_scale_factor=2)
         for html in pages:
+            page = browser.new_page(viewport=VIEWPORTS.get(html.stem, VIEWPORTS["screen"]), device_scale_factor=2)
             page.goto(html.as_uri())
             if css:
                 page.add_style_tag(content=css)
@@ -65,6 +67,7 @@ def main() -> None:
             out = html.with_suffix(".png")
             page.screenshot(path=str(out))
             print(f"rendered {out.relative_to(ROOT)}")
+            page.close()
         browser.close()
 
 

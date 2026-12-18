@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: Dcard-inspired desktop community feed (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md. The desktop layout is a recommendation (Dcard's desktop site was not measured). App, boards and posts are fictional. -->
+<style>
+  :root{--primary:#3397CF;--header:#006AA6;--t1:rgba(0,0,0,.85);--t2:rgba(0,0,0,.5);--t3:rgba(0,0,0,.35);--page:#F2F2F2;--canvas:#FFF;--sep:rgba(0,0,0,.1);--container:rgba(0,0,0,.05);
+    --font:Roboto,"Helvetica Neue",Helvetica,Arial,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:var(--page);color:var(--t1);width:1280px;height:800px;overflow:hidden;line-break:strict}
+  header{height:48px;background:var(--header);display:flex;align-items:center;justify-content:center;gap:24px;color:#fff}
+  header .mark{font-size:20px;font-weight:700;width:120px}
+  header .s{width:440px;height:32px;border-radius:4px;background:rgba(255,255,255,.95);color:var(--t3);font-size:14px;display:flex;align-items:center;padding:0 12px}
+  header .r{width:300px;display:flex;justify-content:flex-end;gap:20px;font-size:14px}
+  .wrap{width:1000px;margin:0 auto;display:flex;gap:16px;padding-top:16px}
+  aside{width:200px;flex:none}
+  aside a{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;font-size:15px;color:var(--t1);border-radius:6px}
+  aside a.on{background:var(--canvas);color:var(--primary);font-weight:700}
+  aside i{width:24px;height:24px;border-radius:50%;background:var(--container);font-style:normal;font-size:13px;display:flex;align-items:center;justify-content:center}
+  aside h5{font-size:13px;color:var(--t2);font-weight:500;margin:14px 12px 4px}
+  main{width:600px;background:var(--canvas);border-radius:4px}
+  .tabs{display:flex;border-bottom:1px solid var(--sep)}
+  .tabs span{flex:1;text-align:center;height:48px;line-height:48px;font-size:15px;color:var(--t2)}
+  .tabs span.on{color:var(--t1);font-weight:700;box-shadow:inset 0 -2px 0 var(--primary)}
+  .post{padding:20px 24px;border-bottom:1px solid var(--sep)}
+  .meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--t2)}
+  .meta i{width:24px;height:24px;border-radius:50%;background:var(--container);font-style:normal;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .post h3{font-size:18px;font-weight:700;line-height:1.5;margin-top:10px}
+  .post p{font-size:15px;color:var(--t2);line-height:1.6;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ph{display:flex;gap:8px;margin-top:12px}
+  .ph span{width:84px;height:84px;border-radius:8px;background:#F0EDE6;display:flex;align-items:center;justify-content:center;font-size:38px}
+  .rx{display:flex;gap:18px;margin-top:12px;font-size:14px;color:var(--t2)}
+  .side{width:168px;flex:none}
+  .box{background:var(--canvas);border-radius:4px;padding:14px;font-size:14px}
+  .box b{display:block;font-size:15px;margin-bottom:8px}
+  .box div{color:var(--t2);line-height:2}
+</style>
+</head>
+<body>
+  <header><span class="mark">校園說</span><div class="s">搜尋 校園說</div><div class="r"><span>🔔</span><span>💬</span><span>👤</span></div></header>
+  <div class="wrap">
+    <aside>
+      <a class="on"><i>🏠</i>所有看板</a><a><i>🔥</i>即時熱門</a><a><i>⭐</i>追蹤看板</a>
+      <h5>熱門看板</h5><a><i>🍜</i>美食</a><a><i>💬</i>閒聊</a><a><i>🎓</i>大學生活</a><a><i>💄</i>美妝</a><a><i>🎮</i>遊戲</a>
+    </aside>
+    <main>
+      <div class="tabs"><span class="on">熱門</span><span>最新</span></div>
+      <div class="post">
+        <div class="meta"><i>🍜</i>美食 · 國立海港大學 · 3 小時</div>
+        <h3>學校後門新開的牛肉麵，湯頭真的有料 🍜</h3>
+        <p>昨天下課跟室友去吃，排了二十分鐘，牛肉燉得超軟，小菜也很推，價格算學生友善……</p>
+        <div class="ph"><span>🍜</span><span>🥢</span><span>🥬</span></div>
+        <div class="rx"><span>❤️😂 812</span><span>💬 96</span><span>🔖 403</span></div>
+      </div>
+      <div class="post">
+        <div class="meta"><i>💬</i>閒聊 · 匿名 · 1 天</div>
+        <h3>期末報告分組遇到雷隊友，大家都怎麼處理？</h3>
+        <p>報告下週就要交了，有一個組員到現在都已讀不回，想問大家會直接跟老師講嗎……</p>
+        <div class="rx"><span>❤️😮 1,204</span><span>💬 318</span><span>🔖 77</span></div>
+      </div>
+    </main>
+    <div class="side"><div class="box"><b>熱門話題</b><div># 期末考</div><div># 聖誕交換禮物</div><div># 寒假打工</div><div># 宿舍美食</div></div></div>
+  </div>
+</body>
+</html>

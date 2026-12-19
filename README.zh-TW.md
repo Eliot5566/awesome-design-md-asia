@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-17_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-25_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 一組給 AI 程式代理看的 DESIGN.md，讓它知道亞洲熱門 App 長什麼樣子，從東京、台北到雅加達都有。也包括大多數設計檔都略過的部分：中文、日文、韓文、泰文、越南文該怎麼排版。
 
@@ -10,13 +10,13 @@
 
 **[瀏覽網站圖庫 →](https://eliot5566.github.io/awesome-design-md-asia/)** 所有品牌一頁看完，色票可以直接點擊複製，也有手機版和電腦版範例。
 
-![依照十七份 DESIGN.md 做出的範例畫面](docs/hero.png)
+![依照二十五份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *依照每份 DESIGN.md 做出的手機畫面（390 px）。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
 每個品牌也都有電腦版網頁範例（1280 px）。同一份 DESIGN.md 同時適用手機和網頁：每份檔案都有從品牌電腦版網站量測的「Desktop Layout」段落，以及中間尺寸的響應式規則。
 
-![依照同樣十七份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
+![依照同樣二十五份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
 ## 為什麼做這個
 
@@ -49,8 +49,16 @@
 | [Klook](design-md/klook/) | 亞洲 | 旅遊體驗、景點門票 | 搜尋和優惠只用一個橘色、帶細框的照片卡、紫色評分標籤 |
 | [Cookpad](design-md/cookpad/) | 日本 | 食譜社群 | 溫暖的米色、白色食譜卡、粗體標題配灰色食材行 |
 | [Carousell](design-md/carousell/) | 東南亞 | 二手市集 | 炭灰與淺灰、正方形商品照、藍綠色搜尋、唯一的紅色「出售」按鈕 |
+| [note](design-md/note/) | 日本 | 寫作與創作平台 | 純白頁面、單一近黑墨色、沒有陰影、選取狀態用黑色 |
+| [Musinsa](design-md/musinsa/) | 韓國 | 時尚電商 | 黑白配色、雜誌感襯線標題、4px 圓角、三段式紅色售價 |
+| [Karrot](design-md/karrot/) | 韓國 | 社區二手市集 | 灰底白卡（16px 圓角）、膠囊形搜尋與分頁、只有價格是粗體 |
+| [KKday](design-md/kkday/) | 台灣 | 行程與旅遊體驗 | 土耳其藍頁首、圓形搜尋框、灰色關鍵字標籤、價格以「起」結尾 |
+| [Tokopedia](design-md/tokopedia/) | 印尼 | 電商平台 | 密集扁平的商品流、綠色帳號按鈕、粉紅折扣緞帶、橘色省錢提示 |
+| [Olive Young](design-md/oliveyoung/) | 韓國 | 美妝保養零售 | 無框商品卡、黑色排名方塊、珊瑚色售價、萊姆綠 BEST 標籤 |
+| [Tiki](design-md/tiki/) | 越南 | 電商平台 | 淡紫灰底白色面板、藍色操作、深藍保證列、上標的 ₫ |
+| [Wongnai](design-md/wongnai/) | 泰國 | 餐廳評論與美食指南 | 藍灰底、天藍色搜尋與分頁、紅色評分標籤 |
 
-接下來：蝦皮、Naver、Coupang、Pinkoi。這次因為登入牆或機器人驗證，量不到它們的公開頁面。[投票或提出想要的品牌](../../issues)。
+接下來：蝦皮、Naver、Coupang、Pinkoi、ZOZOTOWN。這次因為登入牆、機器人驗證或電腦版頁面被擋，沒辦法完整量測它們的公開頁面。[投票或提出想要的品牌](../../issues)。
 
 ## 排版規則
 

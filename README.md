@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-17_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-25_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 DESIGN.md files that teach AI coding agents what popular Asian apps look like, from Tokyo to Taipei to Jakarta, including the part most design files skip: how to set Chinese, Japanese, Korean, Thai and Vietnamese text properly.
 
@@ -10,13 +10,13 @@ Drop one into your project, tell your agent to follow it, and the screens it bui
 
 **[Browse the gallery →](https://eliot5566.github.io/awesome-design-md-asia/)** Every brand on one page, with color swatches you can copy and phone and desktop samples.
 
-![Sample screens built from seventeen DESIGN.md files](docs/hero.png)
+![Sample screens built from twenty-five DESIGN.md files](docs/hero.png)
 
 *Phone screens (390 px) built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
 Every brand also has a desktop web version (1280 px). The same DESIGN.md covers both: each file has a Desktop Layout section measured from the brand's desktop site, plus responsive rules for the sizes in between.
 
-![Desktop pages built from the same seventeen DESIGN.md files](docs/hero-desktop.png)
+![Desktop pages built from the same twenty-five DESIGN.md files](docs/hero-desktop.png)
 
 ## Why this exists
 
@@ -49,8 +49,16 @@ Every file here is:
 | [Klook](design-md/klook/) | Asia | Activities and travel experiences | One orange for search and deals, bordered photo cards, violet rating chips |
 | [Cookpad](design-md/cookpad/) | Japan | Recipe community | Warm beige, white recipe cards, bold titles over gray ingredients |
 | [Carousell](design-md/carousell/) | Southeast Asia | Secondhand marketplace | Charcoal and gray, square listing photos, teal search, one red Sell button |
+| [note](design-md/note/) | Japan | Writing and creator platform | White pages, one near-black ink, no shadows, black for selected |
+| [Musinsa](design-md/musinsa/) | Korea | Fashion e-commerce | Black and white, editorial serif titles, 4px corners, three-part red prices |
+| [Karrot](design-md/karrot/) | Korea | Neighborhood marketplace | Gray page, white 16px cards, pill search and tabs, bold prices only |
+| [KKday](design-md/kkday/) | Taiwan | Tours and travel experiences | Turquoise header, round search pills, gray keyword chips, prices ending in 起 |
+| [Tokopedia](design-md/tokopedia/) | Indonesia | Marketplace | Dense flat feed, green for account, pink-red discount ribbons, orange savings hints |
+| [Olive Young](design-md/oliveyoung/) | Korea | Health and beauty retail | Frameless product cards, black rank squares, coral prices, lime BEST tags |
+| [Tiki](design-md/tiki/) | Vietnam | Marketplace | Lavender-gray page, white panels, blue actions, navy trust bar, raised ₫ |
+| [Wongnai](design-md/wongnai/) | Thailand | Restaurant reviews and food guide | Blue-gray page, sky blue search and tabs, red rating badges |
 
-Next up: Shopee, Naver, Coupang, Pinkoi. Their public pages could not be measured this round (sign-in walls or bot checks). [Vote or request a brand](../../issues).
+Next up: Shopee, Naver, Coupang, Pinkoi, ZOZOTOWN. Their public pages could not be fully measured this round (sign-in walls, bot checks or blocked desktop pages). [Vote or request a brand](../../issues).
 
 ## Typography rules
 

@@ -73,3 +73,35 @@ Each brand's `preview/desktop.html` was made from the same DESIGN.md. To compare
 ## Carousell (English, Singapore)
 
 > Build a single mobile HTML page for a fictional secondhand marketplace in Singapore: a header with register and login, a gray search field, four category tiles, trending chips, a two-column grid of four listings with seller, square photo, title, price in S$ and condition, and a floating Sell button. Use emoji for photos. Follow DESIGN.md.
+
+## note (Japanese)
+
+> Build a single mobile HTML page for a fictional writing platform in Japanese: a header with login and a black sign-up button, a row of category chips with the selected one in black, a search field, a "今日の注目記事" row of three article cards (thumbnail, three-line title, author, time, likes, one paid price in green), a mint membership band with a pink "お試し無料" pill, and three hashtag tiles. Use flat colors for images. Follow DESIGN.md.
+
+## Musinsa (English, global store)
+
+> Build a single mobile HTML page for a fictional Korean fashion store's global site: a header with a centered wordmark and cart badge, a gray shipping notice strip, text tabs with a black underline on the active one, a hero card with a serif headline, shortcut chips, a serif "Time-Limited Deals" title and three product cards with brand, name, struck price, discount percent and red sale price, and a bottom nav. Use gradients for photos. Follow DESIGN.md.
+
+## Karrot (Korean)
+
+> Build a single mobile HTML page for a fictional neighborhood marketplace in Korean: a header with an orange app-download button, a white pill search field, a pill tab bar with the selected service in dark slate, a page title, location and filter pills, and a white card with a two-column grid of four listings (square photo, title, bold price in 원, neighborhood and time, status tags). Use gradients for photos. Follow DESIGN.md.
+
+## KKday (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional tours marketplace in Traditional Chinese: a turquoise header band with a white sheet curving over it, a white search pill with a turquoise button, gray keyword chips, a row of category icons, filter chips with the selected one outlined in turquoise, and a two-column masonry of tour cards with photo tags, turquoise star ratings and prices ending in 起. Use gradients for photos. Follow DESIGN.md.
+
+## Tokopedia (Indonesian)
+
+> Build a single mobile HTML page for a fictional Indonesian marketplace: a search box with a dark outline and "Cari", a greeting row with a green "Masuk" button, a row of shortcut icons, feed tabs with the active one in green, a two-column grid of four flat product cards (photo with discount ribbon, two-line title, red price in Rp, orange savings tag, rating, sales count and city), and a bottom nav. Use gradients for photos. Follow DESIGN.md.
+
+## Olive Young (English, global store)
+
+> Build a single mobile HTML page for a fictional K-beauty store's global site: a promo banner, a header with a centered wordmark, gray text tabs with one coral campaign tab, a hero banner, a "Best Sellers" row of three product cards with black rank squares, brand, name, struck price, coral sale price, rating and offer tags, a shipping strip and a bottom nav. Use gradients for photos. Follow DESIGN.md.
+
+## Tiki (Vietnamese)
+
+> Build a single mobile HTML page for a fictional Vietnamese marketplace: an app banner with a blue "Mở app" button, the logo with a navy tagline, a search field inside a bordered white card, a blue promo banner, a row of shortcut icons, and a white "Gợi ý hôm nay" panel with three products (square photo, two-line title, red price with a raised ₫, gray discount chip, delivery promise under a hairline). Use gradients for photos. Follow DESIGN.md.
+
+## Wongnai (Thai)
+
+> Build a single mobile HTML page for a fictional Thai food guide: a white header with search and an avatar button, a campaign banner, a row of colored category icons with labels, and a white "แนะนำสำหรับคุณ" section with tabs (active tab in blue with an underline) and a two-column grid of restaurant cards with photo, red rating badge, name, category and review count. Use gradients for photos. Follow DESIGN.md.

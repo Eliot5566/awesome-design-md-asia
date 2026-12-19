@@ -353,6 +353,30 @@ Rows are 110px tall and tabs 44px. Keep icon buttons in the nav bar at least 44p
 
 On mobile, categories become a tab (類別 on the Taiwan store) and search collapses into the nav-bar icon.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #06C755
+- Main text: `{colors.ink}` #000000
+- Secondary text: `{colors.muted}` #616161
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.price}` #00CA57, `{colors.accent-blue}` #6388FF, `{colors.new-badge}` #FF334B, `{colors.heading}` #1E1E1E, `{colors.body}` #313131
+- Font: LINE Seed JP; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 8px, lg 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional sticker store app. Show the "熱門" tab of the official sticker list with six sticker packs: thumbnail, creator, title and price in NT$. Use emoji for the artwork. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional sticker store app. Show the "熱門" tab of the official sticker list with six sticker packs: thumbnail, creator, title and price in NT$. Use emoji for the artwork. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out LINE's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from computed styles on line.me/en (brand site), store.line.me/home/ja (desktop store) and the LINE STORE official sticker list in Traditional Chinese in a 375px mobile viewport.

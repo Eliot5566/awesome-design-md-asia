@@ -342,6 +342,30 @@ Tabs are 44px tall and the primary button 48px. Shortcut chips are 38px; give th
 
 The desktop nav row becomes the sideways tab row, the search field shrinks to an icon, and the account links move to the bottom nav.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #0A0F18
+- Main text: `{colors.ink}` #0A0F18
+- Secondary text: `{colors.sub}` #626972
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.strike}` #7A808B, `{colors.muted}` #98A2B3, `{colors.sale}` #B83128, `{colors.campaign}` #FF0000, `{colors.coupon}` #FA2A2D
+- Font: Figtree; see Typography for the full stack and any free substitute.
+- Corners: xs 2px, sm 4px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Korean fashion store's global site: a header with a centered wordmark and cart badge, a gray shipping notice strip, text tabs with a black underline on the active one, a hero card with a serif headline, shortcut chips, a serif "Time-Limited Deals" title and three product cards with brand, name, struck price, discount percent and red sale price, and a bottom nav. Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Korean fashion store's global site: a header with a centered wordmark and cart badge, a gray shipping notice strip, text tabs with a black underline on the active one, a hero card with a serif headline, shortcut chips, a serif "Time-Limited Deals" title and three product cards with brand, name, struck price, discount percent and red sale price, and a bottom nav. Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Musinsa's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out Musinsa global store home page (global.musinsa.com/tw/main/fashion) at 375px and 1280px viewports, light color scheme.

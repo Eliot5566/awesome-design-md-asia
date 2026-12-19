@@ -317,6 +317,29 @@ Buttons are 50 to 70px tall. Keep that size.
 
 Navigation collapses into a hamburger menu in the header.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Main text: `{colors.ink}` #242323
+- Secondary text: `{colors.sub}` #606060
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.brand}` #FF0033, `{colors.action}` #3895FF, `{colors.highlight}` #F24F4F, `{colors.highlight-strong}` #EF3F3F, `{colors.accent-yellow}` #FECF72
+- Font: Noto Sans JP; see Typography for the full stack and any free substitute.
+- Corners: sm 5px, md 6px, lg 10px, xl 20px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML landing page for a fictional QR payment app: a hero headline, a download line, two campaign tiles, a statistic with a footnote, and a section with one primary and one secondary button. Follow DESIGN.md."
+- Desktop page: "Build a single mobile HTML landing page for a fictional QR payment app: a hero headline, a download line, two campaign tiles, a statistic with a footnote, and a section with one primary and one secondary button. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out PayPay's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from paypay.ne.jp (top page) in a 375px mobile viewport, from computed styles. Non-essential cookies were declined.

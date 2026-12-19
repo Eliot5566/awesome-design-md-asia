@@ -303,6 +303,30 @@ Header buttons are 32px tall and chips are 34px. On touch screens give them at l
 
 The sidebar becomes the scrolling chip row, card rows keep scrolling sideways, and the search field moves under the header.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #08131A
+- Main text: `{colors.ink}` #08131A
+- Secondary text: `{colors.sub}` #5C6368
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.border}` #DCDEDF, `{colors.border-strong}` #C9CBCD, `{colors.price}` #1E7B65, `{colors.trial}` #D13E5C, `{colors.campaign}` #D53C21
+- Font: Hiragino Sans; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 6px, md 8px, chip 20px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional writing platform in Japanese: a header with login and a black sign-up button, a row of category chips with the selected one in black, a search field, a "今日の注目記事" row of three article cards (thumbnail, three-line title, author, time, likes, one paid price in green), a mint membership band with a pink "お試し無料" pill, and three hashtag tiles. Use flat colors for images. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional writing platform in Japanese: a header with login and a black sign-up button, a row of category chips with the selected one in black, a search field, a "今日の注目記事" row of three article cards (thumbnail, three-line title, author, time, likes, one paid price in green), a mint membership band with a pink "お試し無料" pill, and three hashtag tiles. Use flat colors for images. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out note's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out note.com home page at 375px and 1280px viewports, light color scheme.

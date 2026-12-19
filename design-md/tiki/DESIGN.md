@@ -313,6 +313,30 @@ The search field is 38px and the app button 31px tall; give them 44px of hit are
 
 The sidebar becomes a category menu, the trust bar scrolls sideways or hides, and product rows go from six-plus across to three.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #0A68FF
+- Main text: `{colors.ink}` #27272A
+- Secondary text: `{colors.sub}` #808089
+- Page or main surface: `{colors.page}` #F5F5FA
+- Other roles: `{colors.link}` #0B74E5, `{colors.navy}` #003EA1, `{colors.strong}` #38383D, `{colors.price}` #FF424E, `{colors.badge}` #FF424F
+- Font: Inter; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 8px, md 12px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Vietnamese marketplace: an app banner with a blue "Mở app" button, the logo with a navy tagline, a search field inside a bordered white card, a blue promo banner, a row of shortcut icons, and a white "Gợi ý hôm nay" panel with three products (square photo, two-line title, red price with a raised ₫, gray discount chip, delivery promise under a hairline). Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Vietnamese marketplace: an app banner with a blue "Mở app" button, the logo with a navy tagline, a search field inside a bordered white card, a blue promo banner, a row of shortcut icons, and a white "Gợi ý hôm nay" panel with three products (square photo, two-line title, red price with a raised ₫, gray discount chip, delivery promise under a hairline). Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > Line Breaking & Punctuation" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Tiki's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out tiki.vn home page at 375px and 1280px viewports, light color scheme.

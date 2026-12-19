@@ -64,7 +64,7 @@
 | [Tiki](design-md/tiki/) | ベトナム | マーケットプレイス | ラベンダーグレーの背景に白いパネル、青い操作、紺の安心バー、上付きの ₫ |
 | [Wongnai](design-md/wongnai/) | タイ | レストランレビュー・グルメガイド | 青みのグレー背景、スカイブルーの検索とタブ、赤い評価バッジ |
 
-次の候補: Shopee、Naver、Coupang、Pinkoi、ZOZOTOWN。今回はログイン画面、ボット対策、PC 版ページのブロックのため公開ページを十分に計測できませんでした。[投票・リクエストはこちら](../../issues)。
+次の候補: Shopee、Naver、Coupang、Pinkoi、ZOZOTOWN。今回はログイン画面、ボット対策、PC 版ページのブロックのため公開ページを十分に計測できませんでした。[ブランドをリクエスト](../../issues/new?template=brand-request.yml)、[値の誤りを報告](../../issues/new?template=correction.yml)。
 
 ## 組版ルール
 
@@ -78,6 +78,13 @@
 | [typography/th.md](typography/th.md) | タイ語 |
 | [typography/vi.md](typography/vi.md) | ベトナム語 |
 | [typography/id.md](typography/id.md) | インドネシア語・マレー語 |
+
+## 各ブランドのフォルダの中身
+
+- `DESIGN.md`：YAML のトークン（色、文字、角丸、余白、コンポーネント）のあとに、概要、色、文字（CJK や各文字の組版ルール付き）、レイアウト（PC 版レイアウトを含む）、影、形、モーション、トーン、コンポーネント、Do's and Don'ts、レスポンシブ、そのまま使えるプロンプト集（Agent Prompt Guide）、出典と計測方法、未計測の項目が続きます。
+- `preview/screen.html` と `preview/desktop.html`：ファイルどおりに作ったスマホ画面（390 px）と PC 向けページ（1280 px）。PNG 付き。
+- `preview/tokens.html`：色、文字スタイル、角丸、余白、コンポーネントを 1 ページにまとめたもの。YAML から生成するのでファイルとずれません。
+- `README.md`：短い説明と 2 枚のサンプル画面。
 
 ## 使い方
 
@@ -101,6 +108,10 @@ Claude Code、Codex、Cursor、Gemini CLI、Google Stitch など、プロジェ�
 ```bash
 npx @google/design.md export --format css-tailwind design-md/toss/DESIGN.md
 ```
+
+### Claude Code のスキルとして使う
+
+[`skill/asia-design-md`](skill/asia-design-md/SKILL.md) には全ブランドの市場・見た目・組版ファイルが載っていて、エージェントにダウンロードと使い方を指示します。フォルダを `~/.claude/skills/`（またはプロジェクトの `.claude/skills/`）にコピーし、「韓国のフィンテックアプリ風の決済画面」のように頼むと、エージェントがブランドを選んで DESIGN.md を取得し、それに沿って作ります。
 
 ## ルール
 

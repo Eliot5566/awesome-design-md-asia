@@ -344,6 +344,30 @@ The write button is 48px tall. Filter chips are 29px tall; give them at least 44
 
 The left sidebar becomes a menu, the right filter panel moves into a sheet, and the keyword tiles scroll sideways.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #FF9933
+- Main text: `{colors.ink}` #000000
+- Secondary text: `{colors.sub}` #767676
+- Page or main surface: `{colors.page}` #F8F6F2
+- Other roles: `{colors.cream}` #FFF3D8, `{colors.gold}` #E9B83F, `{colors.chip-active}` #4A4A4A, `{colors.icon}` #939290, `{colors.gray5}` #CECECD
+- Font: Noto Sans JP; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 6px, md 8px, lg 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional recipe-sharing app in Japanese: a header with a "レシピを書く" button and a search field, a page title, filter chips for つくれぽ数, and three ranked recipe cards with title, ingredients separated by dots, author and a photo on the right. Use emoji for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional recipe-sharing app in Japanese: a header with a "レシピを書く" button and a search field, a page title, filter chips for つくれぽ数, and three ranked recipe cards with title, ingredients separated by dots, author and a photo on the right. Use emoji for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Cookpad's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on a cookpad.com/jp recipe collection page (から揚げ) at 375px and 1280px viewports, logged out.

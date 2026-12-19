@@ -378,6 +378,30 @@ The search button and text buttons are 44px tall. Product tabs are only 24px tal
 
 Card rows scroll sideways on mobile. The search panel stacks its fields vertically.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #2067DA
+- Main text: `{colors.ink}` #252C38
+- Secondary text: `{colors.sub}` #5E6B82
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-strong}` #1751AE, `{colors.primary-light}` #5392F9, `{colors.primary-tint}` #EFF4FC, `{colors.primary-tint-strong}` #E5EFFF, `{colors.border}` #CBD0D7
+- Font: PingFang TC; see Typography for the full stack and any free substitute.
+- Corners: xs 2px, sm 4px, md 8px, lg 16px, xl 24px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional hotel booking app in Traditional Chinese: a hero headline, a search panel with product tabs, destination, dates and guests fields and a search button, then a row of two hotel cards with deal tags, location, free-cancellation line and nightly price in NT$. Use emoji for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional hotel booking app in Traditional Chinese: a hero headline, a search panel with product tabs, destination, dates and guests fields and a search button, then a row of two hotel cards with deal tags, location, free-cancellation line and nightly price in NT$. Use emoji for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Agoda's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-18 from computed styles on www.agoda.com/zh-tw/ (home page, logged out) at a 1024px viewport.

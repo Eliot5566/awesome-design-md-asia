@@ -365,6 +365,29 @@ Tabs are 44px tall, the compose button 48px. Keep reaction icons padded to at le
 
 On phones, board browsing and search are their own tabs in the bottom bar.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #3397CF
+- Secondary text: `{colors.secondary}` #006AA6
+- Page or main surface: `{colors.page}` #F2F2F2
+- Other roles: `{colors.primary-hover}` #5AB0DB, `{colors.tertiary}` #00324E, `{colors.primary-hint}` #E7F3F9, `{colors.premium}` #FFC51B, `{colors.text-primary}` rgba(0, 0, 0, 0.85)
+- Font: PingFang TC; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 8px, lg 10px, xl 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional campus community app. Show the hot feed with two posts from different boards: board name, school or anonymous author, time, title, one-line excerpt, an optional row of photos and reaction counts. Use emoji for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional campus community app. Show the hot feed with two posts from different boards: board name, school or anonymous author, time, title, one-line excerpt, an optional row of photos and reaction counts. Use emoji for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Dcard's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from dcard.tw (`/f`, the public feed) in a 375px mobile viewport: computed styles, and the CSS custom properties the site serves (for example `--color-dcard-primary`).

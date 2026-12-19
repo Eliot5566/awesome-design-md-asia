@@ -404,6 +404,30 @@ Primary buttons are 56px tall, list rows 64px. Nothing interactive below 44px.
 
 Marketing pages collapse multi-column feature rows into a single column of large statements, keeping the type scale large.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #3182F6
+- Main text: `{colors.ink}` #1E1F21
+- Secondary text: `{colors.sub}` #525355
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-pressed}` #2272EB, `{colors.primary-strong}` #1B59C5, `{colors.primary-tint}` #EBF4FF, `{colors.body}` #36383A, `{colors.muted}` #757779
+- Font: Toss Product Sans; see Typography for the full stack and any free substitute.
+- Corners: sm 8px, md 12px, lg 16px, xl 22px, xxl 32px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional payments app. Show the step of a bank transfer where the user enters the amount to send to 김하늘, with a numeric keypad. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional payments app. Show the step of a bank transfer where the user enters the amount to send to 김하늘, with a numeric keypad. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Toss's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from computed styles on toss.im (mobile viewport) and from the CSS custom properties served by the Toss Payments developer center (developers.tosspayments.com), which uses the Toss Design System base palette.

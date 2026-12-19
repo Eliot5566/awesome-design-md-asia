@@ -314,6 +314,29 @@ The floating Sell pill is 48px tall. Chips are 42px tall.
 
 The header Sell button becomes the floating pill; category links move into the menu; the location field moves under the search field.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #008F79
+- Main text: `{colors.ink}` #2C2C2D
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-deep}` #026958, `{colors.primary-tint}` #CCE9E4, `{colors.sell}` #FF2636, `{colors.body}` #57585A, `{colors.border}` #C5C5C6
+- Font: PingFang TC; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 8px, lg 20px, pill 44px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional secondhand marketplace in Singapore: a header with register and login, a gray search field, four category tiles, trending chips, a two-column grid of four listings with seller, square photo, title, price in S$ and condition, and a floating Sell button. Use emoji for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional secondhand marketplace in Singapore: a header with register and login, a gray search field, four category tiles, trending chips, a two-column grid of four listings with seller, square photo, title, price in S$ and condition, and a floating Sell button. Use emoji for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Carousell's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on www.carousell.sg (home page, logged out) at 375px and 1280px viewports.

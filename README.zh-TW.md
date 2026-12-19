@@ -64,7 +64,7 @@
 | [Tiki](design-md/tiki/) | 越南 | 電商平台 | 淡紫灰底白色面板、藍色操作、深藍保證列、上標的 ₫ |
 | [Wongnai](design-md/wongnai/) | 泰國 | 餐廳評論與美食指南 | 藍灰底、天藍色搜尋與分頁、紅色評分標籤 |
 
-接下來：蝦皮、Naver、Coupang、Pinkoi、ZOZOTOWN。這次因為登入牆、機器人驗證或電腦版頁面被擋，沒辦法完整量測它們的公開頁面。[投票或提出想要的品牌](../../issues)。
+接下來：蝦皮、Naver、Coupang、Pinkoi、ZOZOTOWN。這次因為登入牆、機器人驗證或電腦版頁面被擋，沒辦法完整量測它們的公開頁面。[提出想要的品牌](../../issues/new?template=brand-request.yml)或[回報數值錯誤](../../issues/new?template=correction.yml)。
 
 ## 排版規則
 
@@ -78,6 +78,13 @@
 | [typography/th.md](typography/th.md) | 泰文 |
 | [typography/vi.md](typography/vi.md) | 越南文 |
 | [typography/id.md](typography/id.md) | 印尼文、馬來文 |
+
+## 每個品牌資料夾裡有什麼
+
+- `DESIGN.md`：開頭是 YAML token（顏色、字體、圓角、間距、元件），接著是概覽、顏色、字體（含中日韓或各文字的排版規則）、版面（含電腦版版面）、陰影、形狀、動態、語氣、元件、該做與不該做、響應式、可直接使用的 Agent Prompt Guide、資料來源與量測方式，以及已知缺口。
+- `preview/screen.html` 和 `preview/desktop.html`：依照檔案做出的手機畫面（390 px）和電腦版網頁（1280 px），附 PNG。
+- `preview/tokens.html`：把所有顏色、字級、圓角、間距和元件放在同一頁，直接從 YAML 產生，不會跟檔案對不上。
+- `README.md`：簡短說明和兩張範例畫面。
 
 ## 使用方式
 
@@ -101,6 +108,10 @@ Claude Code、Codex、Cursor、Gemini CLI、Google Stitch 等會讀專案檔案�
 ```bash
 npx @google/design.md export --format css-tailwind design-md/toss/DESIGN.md
 ```
+
+### 當成 Claude Code skill 使用
+
+[`skill/asia-design-md`](skill/asia-design-md/SKILL.md) 列出每個品牌的市場、風格和對應的排版檔，並告訴代理怎麼下載和照著做。把資料夾複製到 `~/.claude/skills/`（或專案的 `.claude/skills/`），再說「做一個像韓國金融 App 的結帳畫面」，代理就會自己挑品牌、下載 DESIGN.md 並照著做。
 
 ## 基本原則
 

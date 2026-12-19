@@ -334,6 +334,30 @@ Buttons are 32px tall and feed tabs about 35px; give them 44px of hit area.
 
 The desktop header collapses into the search box and greeting row, the category row scrolls sideways, and the grid becomes a masonry of two columns.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #00AA5B
+- Main text: `{colors.ink}` #080808
+- Secondary text: `{colors.sub}` #6D7588
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.title}` #212121, `{colors.body}` #4D4D4D, `{colors.meta}` #525867, `{colors.price}` #D70C4B, `{colors.discount}` #F94D63
+- Font: Open Sauce One; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 6px, md 8px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Indonesian marketplace: a search box with a dark outline and "Cari", a greeting row with a green "Masuk" button, a row of shortcut icons, feed tabs with the active one in green, a two-column grid of four flat product cards (photo with discount ribbon, two-line title, red price in Rp, orange savings tag, rating, sales count and city), and a bottom nav. Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Indonesian marketplace: a search box with a dark outline and "Cari", a greeting row with a green "Masuk" button, a row of shortcut icons, feed tabs with the active one in green, a two-column grid of four flat product cards (photo with discount ribbon, two-line title, red price in Rp, orange savings tag, rating, sales count and city), and a bottom nav. Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > Line Breaking & Punctuation" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Tokopedia's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out tokopedia.com home page at 375px and 1280px viewports, light color scheme.

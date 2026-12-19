@@ -313,6 +313,29 @@ Tabs are 44px tall, pill buttons 52px.
 
 Gender categories (WOMEN, MEN, KIDS, BABY) become a top tab row; everything else moves into the menu.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Main text: `{colors.ink}` #000000
+- Secondary text: `{colors.sub}` #6A6A6A
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.red}` #FF0000, `{colors.red-alt}` #EE0000, `{colors.ink-soft}` #1B1B1B, `{colors.muted}` #767676, `{colors.surface}` #F4F4F4
+- Font: PingFang TC; see Typography for the full stack and any free substitute.
+- Corners: none 0px, sm 4px, lg 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML sale listing for a fictional apparel store: notice bar, header icons, category tabs, page and section titles, two product tiles with size range, name with item number, sale price, sale label and rating, and a pill button. Use emoji for product photos. Follow DESIGN.md."
+- Desktop page: "Build a single mobile HTML sale listing for a fictional apparel store: notice bar, header icons, category tabs, page and section titles, two product tiles with size range, name with item number, sale price, sale label and rating, and a pill button. Use emoji for product photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out UNIQLO's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from UNIQLO Taiwan's mobile store (m.uniqlo.com/tw) home and sale listing pages in a 375px mobile viewport, from computed styles. The cookie banner was left unanswered.

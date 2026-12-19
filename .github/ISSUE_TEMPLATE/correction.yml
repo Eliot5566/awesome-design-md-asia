@@ -1,0 +1,25 @@
+name: Correction
+description: A token or rule in a DESIGN.md or typography file is wrong or out of date
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      placeholder: "design-md/toss/DESIGN.md"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong and what it should be
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where you measured it
+      description: Public URL, date, and how (computed style in dev tools, CSS custom property, screenshot of the live page).
+    validations:
+      required: true

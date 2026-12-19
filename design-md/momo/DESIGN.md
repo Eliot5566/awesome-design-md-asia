@@ -341,6 +341,30 @@ The search pill is 36px tall; tabs about 37px. Pad icon buttons to at least 44px
 
 Channel tabs scroll horizontally and expand into a full menu from the chevron.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #D62872
+- Main text: `{colors.ink}` #404040
+- Secondary text: `{colors.sub}` #666666
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.sale-red}` #EA3323, `{colors.primary-tint}` #FCE9E9, `{colors.muted}` #999999, `{colors.muted-soft}` #888888, `{colors.band}` #F2F2F2
+- Font: PingFang TC; see Typography for the full stack and any free substitute.
+- Corners: xs 3px, sm 4px, md 8px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Taiwanese shopping app home: search with a trending keyword, channel tabs, three promo tiles, round category shortcuts and two product cards with sale and original prices in NT dollars. Use emoji for product images. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Taiwanese shopping app home: search with a trending keyword, channel tabs, three promo tiles, round category shortcuts and two product cards with sale and original prices in NT dollars. Use emoji for product images. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out momo's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from the momo mobile website (momoshop.com.tw, mobile viewport at 375px) from computed styles. An app-download prompt was dismissed with "繼續使用網頁版" before measuring.

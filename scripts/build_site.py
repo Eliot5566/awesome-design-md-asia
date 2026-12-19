@@ -184,6 +184,8 @@ def build() -> None:
         webp(prev / "screen.png", OUT / "img" / f"{b['slug']}-phone.webp", 600)
         webp(prev / "desktop.png", OUT / "img" / f"{b['slug']}-desktop.webp", 1600)
         shutil.copy(ROOT / "design-md" / b["slug"] / "DESIGN.md", OUT / "img" / f"{b['slug']}-DESIGN.md")
+        (OUT / b["slug"]).mkdir(parents=True, exist_ok=True)
+        shutil.copy(prev / "tokens.html", OUT / b["slug"] / "tokens.html")
     webp(ROOT / "docs" / "hero.png", OUT / "img" / "og.webp", 1200)
     shutil.copy(ROOT / "docs" / "social-preview.png", OUT / "og.png")
 
@@ -247,7 +249,7 @@ document.querySelector('.bar input').oninput=e=>{{q=e.target.value.toLowerCase()
 <h1>{esc(b['name'])}-inspired DESIGN.md</h1>
 <p class="lead">{esc(b['description'])}</p>
 <div class="code"><code>{esc(cmd)}</code><button onclick="copy({esc(json.dumps(cmd))},'Install command copied')">Copy</button></div>
-<div class="btns"><a class="btn" href="../img/{b['slug']}-DESIGN.md" download="DESIGN.md">Download DESIGN.md</a><a class="btn ghost" href="{GITHUB}/blob/main/design-md/{b['slug']}/DESIGN.md">Read on GitHub</a><button class="btn ghost" onclick="copy('Follow DESIGN.md for all UI work.','Prompt copied')">Copy agent prompt</button></div>
+<div class="btns"><a class="btn" href="../img/{b['slug']}-DESIGN.md" download="DESIGN.md">Download DESIGN.md</a><a class="btn ghost" href="tokens.html">Token catalog</a><a class="btn ghost" href="{GITHUB}/blob/main/design-md/{b['slug']}/DESIGN.md">Read on GitHub</a><button class="btn ghost" onclick="copy('Follow DESIGN.md for all UI work.','Prompt copied')">Copy agent prompt</button></div>
 <div class="shots"><figure><img loading="lazy" src="../img/{b['slug']}-phone.webp" alt="Phone sample screen"><figcaption>Phone, 390 px. <a href="{GITHUB}/blob/main/design-md/{b['slug']}/preview/screen.html">Source</a></figcaption></figure>
 <figure><img loading="lazy" src="../img/{b['slug']}-desktop.webp" alt="Desktop sample page"><figcaption>Desktop, 1280 px. <a href="{GITHUB}/blob/main/design-md/{b['slug']}/preview/desktop.html">Source</a></figcaption></figure></div>
 <h2 class="s">Colors <span style="font-size:14px;color:var(--sub);font-weight:400">click to copy</span></h2>
@@ -257,7 +259,7 @@ document.querySelector('.bar input').oninput=e=>{{q=e.target.value.toLowerCase()
 <p style="color:var(--sub);font-size:14px;margin-top:24px">{b['components']} component definitions and {b['lines']} lines in total, including layout, desktop layout, voice, do's and don'ts, and measurement sources. Sample screens use fictional app names and content.</p>
 </main>"""
         d = OUT / b["slug"]
-        d.mkdir()
+        d.mkdir(exist_ok=True)
         (d / "index.html").write_text(
             page(
                 f"{b['name']}-inspired DESIGN.md · Awesome DESIGN.md Asia",

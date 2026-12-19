@@ -412,6 +412,30 @@ Primary buttons are about 48px tall and chips 36px. Keep every tap target at lea
 
 On mobile, filters move into a full-screen sheet behind "絞り込み", and the global navigation becomes the bottom tab bar.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #FF333F
+- Main text: `{colors.ink}` #222222
+- Secondary text: `{colors.muted}` #666666
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-pressed}` #E32B36, `{colors.primary-tint}` #FFDCDF, `{colors.primary-tint-soft}` #FEF5F7, `{colors.body}` #333333, `{colors.muted-soft}` #949494
+- Font: Hiragino Kaku Gothic ProN; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 8px, pill-price 12px, sheet 16px, chip 18px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional secondhand marketplace app. Show search results for "スニーカー" with size chips, a filter button and a grid of nine items with prices in yen. Use emoji for the product photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional secondhand marketplace app. Show search results for "スニーカー" with size chips, a filter button and a grid of nine items with prices in yen. Use emoji for the product photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Mercari's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from jp.mercari.com (home and search results) using computed styles in a 375px mobile viewport, in both light and dark color schemes.

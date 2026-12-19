@@ -37,3 +37,4 @@ python scripts/render_previews.py --font-dir /tmp/fonts/node_modules
 ```
 
 `screen.html` files render at 390 x 844 and `desktop.html` files at 1280 x 800.
+- **Generated parts:** the `Agent Prompt Guide` section of each DESIGN.md, `preview/tokens.html` and `skill/asia-design-md/SKILL.md` are generated. After changing tokens, prompts or the README table, run `python3 scripts/agent_guide.py`, `python3 scripts/build_tokens.py` and `python3 scripts/build_skill.py`; CI fails if they are out of date.

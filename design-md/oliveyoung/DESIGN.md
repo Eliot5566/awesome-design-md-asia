@@ -313,6 +313,30 @@ The primary button is 50px; header icons are 32px, so give them 44px of hit area
 
 The desktop nav becomes the phone tab row, the search field becomes an icon, and grids become sideways rows.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #131518
+- Main text: `{colors.ink}` #131518
+- Secondary text: `{colors.sub}` #757D86
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.nav}` #141414, `{colors.muted}` #99A1A8, `{colors.sale}` #FF514D, `{colors.sale-text}` #C8302E, `{colors.campaign}` #FF7875
+- Font: Hiragino Sans; see Typography for the full stack and any free substitute.
+- Corners: xs 2px, sm 4px, sheet 18px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional K-beauty store's global site: a promo banner, a header with a centered wordmark, gray text tabs with one coral campaign tab, a hero banner, a "Best Sellers" row of three product cards with black rank squares, brand, name, struck price, coral sale price, rating and offer tags, a shipping strip and a bottom nav. Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional K-beauty store's global site: a promo banner, a header with a centered wordmark, gray text tabs with one coral campaign tab, a hero banner, a "Best Sellers" row of three product cards with black rank squares, brand, name, struck price, coral sale price, rating and offer tags, a shipping strip and a bottom nav. Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Olive Young's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out Olive Young global home page (Traditional Chinese region settings, English interface) at 375px and 1280px viewports, light color scheme.

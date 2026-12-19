@@ -325,6 +325,30 @@ The search button and fields are 36px tall; give them 44px of hit area on touch 
 
 The location and search fields collapse into a search icon, the category row scrolls sideways, and card grids drop to two columns.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #0093E8
+- Main text: `{colors.ink}` #3D4245
+- Secondary text: `{colors.sub}` #656C6F
+- Page or main surface: `{colors.page}` #EDF0F2
+- Other roles: `{colors.primary-text}` #0072B5, `{colors.underline}` #2DA8ED, `{colors.rating}` #CD1201, `{colors.dot}` #FF1D00, `{colors.strong}` #282D2E
+- Font: DB Heavent Now; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 6px, md 8px, icon 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Thai food guide: a white header with search and an avatar button, a campaign banner, a row of colored category icons with labels, and a white "แนะนำสำหรับคุณ" section with tabs (active tab in blue with an underline) and a two-column grid of restaurant cards with photo, red rating badge, name, category and review count. Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Thai food guide: a white header with search and an avatar button, a campaign banner, a row of colored category icons with labels, and a white "แนะนำสำหรับคุณ" section with tabs (active tab in blue with an underline) and a two-column grid of restaurant cards with photo, red rating badge, name, category and review count. Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > Line Breaking & Punctuation" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Wongnai's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out wongnai.com home page (Thai) at 375px and 1280px viewports, light color scheme. A cookie consent dialog was open and left unanswered; it did not change the page underneath.

@@ -353,6 +353,30 @@ Buttons are 32 to 56px tall. On mobile, give small links and tabs at least 44px 
 
 Horizontal product rows scroll sideways on mobile instead of wrapping. The search bar stays full width at the top.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #BF0000
+- Main text: `{colors.ink}` #333333
+- Secondary text: `{colors.sub}` #666666
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.muted}` #717171, `{colors.link}` #0078B5, `{colors.border}` #EBEBEB, `{colors.input-fill}` #F7F7F7, `{colors.surface}` #F7F7F7
+- Font: Meiryo; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 8px, lg 24px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional Japanese shopping mall app: a search bar, a "人気商品ランキング" section with genre tabs, and four ranked products with photo, rank, long product name, price in yen, shop name and point or review info, then a "もっと見る" button. Use emoji for product photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional Japanese shopping mall app: a search bar, a "人気商品ランキング" section with genre tabs, and four ranked products with photo, rank, long product name, price in yen, shop name and point or review info, then a "もっと見る" button. Use emoji for product photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Rakuten Ichiba's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-18 from computed styles on www.rakuten.co.jp (top page, logged out) at a 1024px viewport, after scrolling to load the deal and ranking sections.

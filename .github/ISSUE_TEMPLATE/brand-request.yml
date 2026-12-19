@@ -1,0 +1,31 @@
+name: Brand request
+description: Ask for a new Asian app or website to be added
+title: "Brand request: "
+labels: ["brand request"]
+body:
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      placeholder: "e.g. Shopee, Naver, PChome 24h"
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Market and category
+      placeholder: "e.g. Taiwan, e-commerce"
+    validations:
+      required: true
+  - type: textarea
+    id: pages
+    attributes:
+      label: Public pages that show the product UI without signing in
+      description: The home page plus one or two listing or detail pages, on phone and desktop if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this brand
+      description: What makes its look distinctive, or what you would build with it.

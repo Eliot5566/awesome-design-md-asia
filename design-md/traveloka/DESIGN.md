@@ -340,6 +340,30 @@ Buttons are 32 to 40px tall on the measured page; prefer 44px for primary action
 
 The full product menu collapses into the service grid and a hamburger menu.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #0194F3
+- Main text: `{colors.ink}` #03121A
+- Secondary text: `{colors.sub}` #4F5254
+- Page or main surface: `{colors.page}` #F2F3F3
+- Other roles: `{colors.primary-bright}` #0A9AF2, `{colors.link}` #0071CE, `{colors.primary-deep}` #024590, `{colors.primary-tint}` #D1F0FF, `{colors.orange}` #FD5D1C
+- Font: Plus Jakarta Sans; see Typography for the full stack and any free substitute.
+- Corners: sm 4px, md 6px, lg 8px, xl 10px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML home page for a fictional travel booking app in Bahasa Indonesia: promo strip, header with search and sign-in buttons, a grid of eight service icons, a coupon section with two cards and a bottom tab bar. Follow DESIGN.md."
+- Desktop page: "Build a single mobile HTML home page for a fictional travel booking app in Bahasa Indonesia: promo strip, header with search and sign-in buttons, a grid of eight service icons, a coupon section with two cards and a bottom tab bar. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Traveloka's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from traveloka.com/en-id (Indonesia, English) in a 375px mobile viewport, from computed styles. An app-download pop-up was open during measurement; its own styles were included only where they repeat site-wide values.

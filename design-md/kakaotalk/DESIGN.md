@@ -386,6 +386,30 @@ Primary buttons are 48px tall. Icon buttons in cards (cart, heart) should get at
 
 Side-by-side buttons stay side by side on phones, each taking half the width. Section tabs scroll horizontally.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #FEE500
+- Main text: `{colors.ink}` #191919
+- Secondary text: `{colors.sub}` #595959
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.label-yellow}` #FFE700, `{colors.secondary}` #191919, `{colors.body}` #333333, `{colors.product-name}` #424242, `{colors.muted}` #767676
+- Font: Pretendard; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 6px, md 12px, lg 16px, pill 40px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional gift shop inside a messaging app: a question asking what to send to a friend, ranking tabs, price-band filters, a two-column grid of four ranked gifts with labels, sale percent, price in won, delivery tag and wish count, and two buttons at the bottom ("gift to myself" and "send a gift"). Use emoji for product photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional gift shop inside a messaging app: a question asking what to send to a friend, ranking tabs, price-band filters, a two-column grid of four ranked gifts with labels, sale percent, price in won, delivery tag and wish count, and two buttons at the bottom ("gift to myself" and "send a gift"). Use emoji for product photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out KakaoTalk's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-18 from computed styles on gift.kakao.com (home ranking section and a product page) at a 1024px viewport.

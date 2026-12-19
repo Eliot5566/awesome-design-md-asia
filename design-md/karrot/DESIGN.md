@@ -342,6 +342,30 @@ Pills and buttons are 36px tall; give them 44px of hit area on touch screens. Th
 
 The side card moves above the listings, the tab bar scrolls sideways, and the listing grid drops from three columns to two.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #FF6600
+- Main text: `{colors.ink}` #1A1C20
+- Secondary text: `{colors.sub}` #555D6D
+- Page or main surface: `{colors.page}` #F3F4F5
+- Other roles: `{colors.orange-text}` #E14D00, `{colors.peach}` #FFF2EC, `{colors.reserved}` #079171, `{colors.slate}` #2A3038, `{colors.canvas}` #FFFFFF
+- Font: Pretendard Variable; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 8px, lg 16px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional neighborhood marketplace in Korean: a header with an orange app-download button, a white pill search field, a pill tab bar with the selected service in dark slate, a page title, location and filter pills, and a white card with a two-column grid of four listings (square photo, title, bold price in 원, neighborhood and time, status tags). Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional neighborhood marketplace in Korean: a header with an orange app-download button, a white pill search field, a pill tab bar with the selected service in dark slate, a page title, location and filter pills, and a white card with a two-column grid of four listings (square photo, title, bold price in 원, neighborhood and time, status tags). Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Karrot's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out daangn.com second-hand listings search page (Korean site, default neighborhood) at 375px and 1280px viewports, light color scheme.

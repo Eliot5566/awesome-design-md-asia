@@ -336,6 +336,30 @@ Buttons are 44px tall. Keep links in dark sections at least 44px tall on touch s
 
 Service cards stack vertically on mobile. The header navigation collapses into a menu.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #00AA13
+- Main text: `{colors.ink}` #000000
+- Secondary text: `{colors.muted}` #696969
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-strong}` #00880D, `{colors.transport}` #008C15, `{colors.transport-light}` #00AA13, `{colors.food}` #AF272F, `{colors.food-light}` #EE2737
+- Font: Plus Jakarta Sans; see Typography for the full stack and any free substitute.
+- Corners: sm 2px, md 24px, lg 32px, xl 40px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML landing page for a fictional super app in Bahasa Indonesia: a header with a join button, a hero with a headline and download button, a "Layanan kami" section with two service cards (transport, food), carousel dots and two statistics. Use emoji for illustrations. Follow DESIGN.md."
+- Desktop page: "Build a single mobile HTML landing page for a fictional super app in Bahasa Indonesia: a header with a join button, a hero with a headline and download button, a "Layanan kami" section with two service cards (transport, food), carousel dots and two statistics. Use emoji for illustrations. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Gojek's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-18 from computed styles on www.gojek.com/id-id/ (home page) at a 1024px viewport.

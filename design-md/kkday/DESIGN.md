@@ -322,6 +322,30 @@ Filter chips are 38px and keyword chips 32px; give both 44px of hit area. The se
 
 The desktop hero photo becomes the turquoise header band, the nav row becomes the icon row, and card grids become a two-column masonry.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #26BEC9
+- Main text: `{colors.ink}` #212121
+- Secondary text: `{colors.sub}` #727272
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.primary-button}` #1AB6C1, `{colors.primary-text}` #138184, `{colors.primary-tint}` #F0FAFB, `{colors.light}` #999999, `{colors.placeholder}` #9C9DA0
+- Font: Noto Sans TC; see Typography for the full stack and any free substitute.
+- Corners: xs 4px, sm 8px, md 12px, lg 16px, sheet 32px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional tours marketplace in Traditional Chinese: a turquoise header band with a white sheet curving over it, a white search pill with a turquoise button, gray keyword chips, a row of category icons, filter chips with the selected one outlined in turquoise, and a two-column masonry of tour cards with photo tags, turquoise star ratings and prices ending in 起. Use gradients for photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional tours marketplace in Traditional Chinese: a turquoise header band with a white sheet curving over it, a white search pill with a turquoise button, gray keyword chips, a row of category icons, filter chips with the selected one outlined in turquoise, and a two-column masonry of tour cards with photo tags, turquoise star ratings and prices ending in 起. Use gradients for photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out KKday's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-19 from computed styles on the logged-out kkday.com Traditional Chinese home page at 375px and 1280px viewports, light color scheme.

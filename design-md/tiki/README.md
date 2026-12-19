@@ -11,6 +11,8 @@ A tidy Vietnamese marketplace: a lavender-gray page with white 8px panels, Inter
 | <img src="preview/screen.png" width="220" alt="Phone sample screen"> | <img src="preview/desktop.png" width="560" alt="Desktop sample screen"> |
 | [source](preview/screen.html) | [source](preview/desktop.html) |
 
+Token catalog: [preview/tokens.html](preview/tokens.html) shows every color, type style, corner, spacing step and component in the file on one page.
+
 *Both screens were built by following this DESIGN.md. App name, products and prices are fictional.*
 
 ## Use

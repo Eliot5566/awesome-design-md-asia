@@ -64,7 +64,7 @@ Every file here is:
 | [Tiki](design-md/tiki/) | Vietnam | Marketplace | Lavender-gray page, white panels, blue actions, navy trust bar, raised ₫ |
 | [Wongnai](design-md/wongnai/) | Thailand | Restaurant reviews and food guide | Blue-gray page, sky blue search and tabs, red rating badges |
 
-Next up: Shopee, Naver, Coupang, Pinkoi, ZOZOTOWN. Their public pages could not be fully measured this round (sign-in walls, bot checks or blocked desktop pages). [Vote or request a brand](../../issues).
+Next up: Shopee, Naver, Coupang, Pinkoi, ZOZOTOWN. Their public pages could not be fully measured this round (sign-in walls, bot checks or blocked desktop pages). [Request a brand](../../issues/new?template=brand-request.yml) or [report a wrong value](../../issues/new?template=correction.yml).
 
 ## Typography rules
 
@@ -78,6 +78,13 @@ Shared rules that every brand file points to: font stacks, line height, letter s
 | [typography/th.md](typography/th.md) | Thai |
 | [typography/vi.md](typography/vi.md) | Vietnamese |
 | [typography/id.md](typography/id.md) | Indonesian and Malay |
+
+## What's inside each brand folder
+
+- `DESIGN.md`: YAML tokens (colors, typography, corners, spacing, components) followed by Overview, Colors, Typography (with CJK or script rules), Layout (including Desktop Layout), Elevation, Shapes, Motion, Voice, Components, Do's and Don'ts, Responsive Behavior, an Agent Prompt Guide with ready prompts, Sources & Measurement, and Known Gaps.
+- `preview/screen.html` and `preview/desktop.html`: a phone screen (390 px) and a desktop page (1280 px) built by following the file, with PNG renders.
+- `preview/tokens.html`: every color, type style, corner, spacing step and component on one page, generated from the YAML so it never drifts.
+- `README.md`: a short summary with both sample screens.
 
 ## How to use
 
@@ -101,6 +108,10 @@ To turn the tokens into code:
 ```bash
 npx @google/design.md export --format css-tailwind design-md/toss/DESIGN.md
 ```
+
+### As a Claude Code skill
+
+[`skill/asia-design-md`](skill/asia-design-md/SKILL.md) lists every brand with its market, look and typography file, and tells the agent how to fetch and follow one. Copy the folder to `~/.claude/skills/` (or your project's `.claude/skills/`), then ask for "a checkout screen that feels like a Korean fintech app" and the agent picks a brand, downloads its DESIGN.md and builds from it.
 
 ## Ground rules
 

@@ -365,6 +365,30 @@ Buttons and search are 48px tall. The header login button is only 28px; pad it f
 
 On phones, the top navigation collapses to a menu icon and search icon; services become a vertical list of tiles.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Primary color: `{colors.primary}` #00B14F
+- Main text: `{colors.ink}` #1C1C1C
+- Secondary text: `{colors.sub}` #676767
+- Page or main surface: `{colors.page}` #F0EFEF
+- Other roles: `{colors.primary-fold}` #008C3F, `{colors.primary-text}` #00804A, `{colors.forest}` #002E27, `{colors.muted}` #707070, `{colors.heading-marketing}` #242A2E
+- Font: Inter; see Typography for the full stack and any free substitute.
+- Corners: xs 2px, sm 4px, md 6px, lg 16px, xl 20px, full 9999px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional food delivery app in Bahasa Indonesia: a greeting, a delivery address field with a search button, and a row of restaurant cards with promo labels, cuisines, rating, time and distance. Use emoji for food photos. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional food delivery app in Bahasa Indonesia: a greeting, a delivery address field with a search button, and a row of restaurant cards with promo labels, cuisines, rating, time and distance. Use emoji for food photos. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out Grab's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from food.grab.com/sg/en (food delivery home) and grab.com/sg (marketing) in a 375px mobile viewport, from computed styles.

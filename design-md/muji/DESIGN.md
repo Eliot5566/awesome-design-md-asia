@@ -294,6 +294,29 @@ Keep buttons at least 48px tall even though they are flat and square.
 
 Header links reduce to the wordmark and one text link on phones.
 
+## Agent Prompt Guide
+
+### Quick Reference
+
+- Main text: `{colors.ink}` #1D1D1F
+- Secondary text: `{colors.sub}` #6D6D72
+- Page or main surface: `{colors.canvas}` #FFFFFF
+- Other roles: `{colors.brand}` #7F0019, `{colors.sale}` #DC063A, `{colors.alert}` #C80915, `{colors.body}` #3C3C43, `{colors.muted}` #9D9DA0
+- Font: Noto Sans JP; see Typography for the full stack and any free substitute.
+- Corners: none 0px
+
+### Example Prompts
+
+- Phone screen: "Build a single mobile HTML page for a fictional lifestyle goods shop: a header, a notice box, a beige "特集" band with four product cards and prices, and two buttons. Use emoji for product images. Follow DESIGN.md."
+- Desktop page: "Build a single desktop web page, 1280px wide, for a fictional lifestyle goods shop: a header, a notice box, a beige "特集" band with four product cards and prices, and two buttons. Use emoji for product images. Follow DESIGN.md, including the Desktop Layout section."
+- Restyle existing code: "Restyle the screens in src/ to follow DESIGN.md. Keep the layout and copy; change colors, type, spacing, corners and shadows to the tokens, and set the language rules from the Typography section."
+
+### Iteration Tips
+
+- When a detail is off, name the section to check, for example "recheck Typography > CJK Font Stacks" or "use the components listed under Components".
+- Build the phone screen at 390px first, then ask for the desktop page from Layout > Desktop Layout.
+- Keep the product, people and prices fictional and leave out MUJI's logo and artwork, as the note at the top of this file says.
+
 ## Sources & Measurement
 
 - Measured on 2026-12-16 from muji.com (the Japanese online store's top page) in a 375px mobile viewport, from computed styles and the site's CSS custom properties (for example `--color-muji-red`).

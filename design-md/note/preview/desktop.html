@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: note-inspired desktop home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, writers and articles are fictional; color blocks stand in for images. -->
+<style>
+  :root{--ink:#08131A;--sub:rgba(8,19,26,.66);--bd:rgba(8,19,26,.14);--price:#1E7B65;--trial:#D13E5C;--camp:#D53C21;--tint:#E6F6F2;
+    --font:"Helvetica Neue","Hiragino Sans","Hiragino Kaku Gothic ProN",Arial,"Noto Sans JP","Noto Sans CJK JP",Meiryo,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden;line-height:1.5;line-break:strict}
+  header{height:65px;display:flex;align-items:center;padding:0 24px;gap:16px}
+  .logo{width:300px;font-size:26px;font-weight:700;letter-spacing:1px}
+  .search{width:520px;height:39px;border:1px solid var(--bd);border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:14px;color:var(--sub)}
+  .right{margin-left:auto;display:flex;gap:16px;align-items:center;font-size:12px;font-weight:700}
+  .btn{height:32px;width:74px;border-radius:8px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+  .wrap{display:flex}
+  aside{width:182px;margin-left:16px;padding-top:8px;font-size:14px;flex:none}
+  aside a{display:block;padding:7px 10px;border-radius:6px}
+  aside a.on{font-weight:700}
+  aside a.c{background:var(--camp);color:#fff;font-size:16px;font-weight:700}
+  aside a.s{color:var(--sub);font-size:12px;padding:4px 10px}
+  aside hr{border:0;border-top:1px solid var(--bd);margin:10px 0}
+  main{margin-left:20px;width:1040px;overflow:hidden}
+  h2{font-size:20px;font-weight:700;margin:8px 0 12px}
+  .row{display:flex;gap:8px}
+  .card{width:192px;flex:none}
+  .th{height:101px;border-radius:4px}
+  .ti{font-size:14px;font-weight:700;line-height:21px;margin-top:8px;height:63px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .au{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub);margin-top:6px}
+  .au b{width:20px;height:20px;border-radius:50%}
+  .ft{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-top:4px}
+  .ft .pr{color:var(--price);font-size:14px;font-weight:700}
+  .kw{width:250px;flex:none;border:1px solid var(--bd);border-radius:8px;padding:10px}
+  .col{display:grid;grid-template-columns:1fr 1fr;gap:2px;height:120px;border-radius:4px;overflow:hidden}
+  .kw h3{font-size:14px;font-weight:700;margin-top:8px}
+  .kw p{font-size:12px;color:var(--sub)}
+  .band{background:var(--camp);color:#fff;border-radius:8px;margin-top:24px;padding:16px 24px;height:124px;width:1000px}
+  .band h2{color:#fff;margin:0 0 10px}
+  .band .row div{background:#fff;color:var(--ink);border-radius:8px;width:230px;height:52px;padding:6px 12px;font-size:12px;font-weight:700}
+  .pill{background:var(--trial);color:#fff;font-size:12px;font-weight:700;border-radius:9999px;padding:2px 10px;margin-left:8px;vertical-align:3px}
+</style>
+</head>
+<body>
+  <header><span class="logo">fumi</span><div class="search">🔍 キーワードやクリエイターで検索</div><div class="right"><span>投稿</span><span>ログイン</span><span class="btn">会員登録</span></div></header>
+  <div class="wrap">
+    <aside>
+      <a class="on">すべて</a><a class="c">年末感謝祭</a><a>投稿企画</a><hr>
+      <a class="on">急上昇</a><a class="s">1 手帳の使い方</a><a class="s">2 年末の大掃除</a><a class="s">3 今年読んだ本</a><a class="s">4 朝ごはん</a><hr>
+      <a>やってみた ›</a><a>くらし ›</a><a class="s">ライフスタイル</a><a class="s">住まい・暮らし</a><a class="s">子育て</a><a>仕事 ›</a><a>学び ›</a>
+    </aside>
+    <main>
+      <h2>今日の注目記事 ›</h2>
+      <div class="row">
+        <div class="card"><div class="th" style="background:#CFE3EA"></div><div class="ti">朝の15分だけで続けられた、一年分の日記のこと</div><div class="au"><b style="background:#F2D7C9"></b>ゆきの手帖</div><div class="ft"><span>2時間前</span><span>♡ 128</span></div></div>
+        <div class="card"><div class="th" style="background:#E9DFC8"></div><div class="ti">小さな本屋を開いて三年、数字で振り返る</div><div class="au"><b style="background:#D8E4D2"></b>まちの本屋</div><div class="ft"><span class="pr">¥500</span><span>♡ 64</span></div></div>
+        <div class="card"><div class="th" style="background:#D9D6EE"></div><div class="ti">転職して気づいた、会議を半分にするコツ</div><div class="au"><b style="background:#E5E0F2"></b>たなか</div><div class="ft"><span>5時間前</span><span>♡ 41</span></div></div>
+        <div class="card"><div class="th" style="background:#BFDCD3"></div><div class="ti">週末の家庭菜園、冬に植えたもの全部</div><div class="au"><b style="background:#F1E3C6"></b>みどりの庭</div><div class="ft"><span>昨日</span><span>♡ 87</span></div></div>
+        <div class="card"><div class="th" style="background:#F0D9C4"></div><div class="ti">はじめての文章講座、第12回 見出しのつけ方</div><div class="au"><b style="background:#D3DDEB"></b>書く練習帳</div><div class="ft"><span class="pr">¥300</span><span>♡ 202</span></div></div>
+      </div>
+      <h2 style="margin-top:26px">注目キーワード</h2>
+      <div class="row">
+        <div class="kw"><div class="col"><i style="background:#E9DFC8"></i><i style="background:#CFE3EA"></i><i style="background:#D9D6EE"></i><i style="background:#F2D7C9"></i></div><h3>今年の一枚</h3><p>2.1万件</p></div>
+        <div class="kw"><div class="col"><i style="background:#BFDCD3"></i><i style="background:#F0D9C4"></i><i style="background:#D3DDEB"></i><i style="background:#E5E0F2"></i></div><h3>読書感想文</h3><p>8,412件</p></div>
+        <div class="kw"><div class="col"><i style="background:#F1E3C6"></i><i style="background:#D8E4D2"></i><i style="background:#CFE3EA"></i><i style="background:#E9DFC8"></i></div><h3>仕事のコツ</h3><p>1.3万件</p></div>
+        <div class="kw"><div class="col"><i style="background:#D9D6EE"></i><i style="background:#F2D7C9"></i><i style="background:#BFDCD3"></i><i style="background:#F0D9C4"></i></div><h3>朝ごはん</h3><p>5,960件</p></div>
+      </div>
+      <div class="band"><h2>みんなが語った話題 2026 ›</h2><div class="row"><div>今年いちばん読んだ本<br><span style="color:rgba(8,19,26,.66);font-weight:400">1.2万件</span></div><div>買ってよかったもの<br><span style="color:rgba(8,19,26,.66);font-weight:400">9,840件</span></div><div>来年やりたいこと<span class="pill">お試し無料</span><br><span style="color:rgba(8,19,26,.66);font-weight:400">6,215件</span></div><div>今年の一枚<br><span style="color:rgba(8,19,26,.66);font-weight:400">2.1万件</span></div></div></div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Karrot-inspired desktop listings (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, neighborhoods and listings are fictional; gradients stand in for photos. -->
+<style>
+  :root{--o:#FF6600;--ot:#E14D00;--peach:#FFF2EC;--grn:#079171;--ink:#1A1C20;--sub:#555D6D;--slate:#2A3038;--page:#F3F4F5;
+    --font:-apple-system,BlinkMacSystemFont,Pretendard,"Segoe UI",Roboto,"Noto Sans KR",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .logo{font-size:22px;font-weight:800;color:var(--o);display:flex;align-items:center;gap:6px}.logo i{width:18px;height:22px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--o);display:inline-block}
+  .app{height:36px;padding:0 14px;border-radius:8px;background:var(--o);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center}
+  .search{background:#fff;border-radius:9999px;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:18px;color:#9DA3AE}
+  .tabs{background:#fff;border-radius:9999px;box-shadow:0 1px 4px rgba(0,0,0,.08);height:50px;display:flex;align-items:center;padding:0 6px;gap:4px;white-space:nowrap;overflow:hidden}
+  .tabs span{height:38px;padding:0 14px;border-radius:9999px;font-size:16px;font-weight:500;color:var(--sub);display:flex;align-items:center;gap:6px}
+  .tabs span.on{background:var(--slate);color:#fff;font-weight:700}
+  h1{font-size:24px;font-weight:700;line-height:32px}
+  .ctl{display:flex;gap:6px;flex-wrap:wrap}
+  .b{height:36px;padding:0 14px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px;background:#fff;border-radius:9999px}
+  .b.f{border-radius:8px}.b.d{background:var(--slate);color:#fff}
+  .card{background:#fff;border-radius:16px;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+  h2{font-size:18px;font-weight:700;line-height:24px}
+  .kw{display:flex;flex-wrap:wrap;gap:8px}.kw span{height:36px;padding:0 14px;border-radius:9999px;background:var(--page);font-size:14px;font-weight:500;display:flex;align-items:center}
+  .grid{display:grid;gap:18px}
+  .ph{aspect-ratio:1;border-radius:8px;position:relative}
+  .ph u{position:absolute;top:8px;left:8px;background:var(--grn);color:#fff;font-size:11px;font-weight:700;text-decoration:none;border-radius:4px;padding:2px 6px}
+  .t{font-size:16px;line-height:22px;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .p{font-size:16px;font-weight:700;line-height:22px}
+  .m{font-size:13px;color:var(--sub);line-height:18px}
+  .tg{display:inline-block;margin-top:4px;background:var(--peach);color:var(--ot);font-size:11px;font-weight:700;border-radius:4px;padding:2px 6px}
+  body{font-family:var(--font);background:var(--page);color:var(--ink);width:1280px;height:800px;overflow:hidden;word-break:keep-all}
+  .wrap{width:984px;margin:0 auto}
+  .top{height:100px;display:flex;align-items:center;gap:24px;padding-top:12px}
+  .search{width:509px;height:57px}
+  .ic{display:flex;gap:8px}.ic span{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .tabs{width:600px}
+  h1{margin:30px 0 12px}
+  .cols{display:flex;gap:24px;margin-top:28px;align-items:flex-start}
+  .main{width:600px;padding:18px}.side{width:360px;padding:18px 16px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .side h2{margin:0 0 18px}
+</style>
+</head>
+<body>
+ <div class="wrap">
+  <div class="top"><span class="logo">동네장터</span><div class="search">검색어를 입력하세요<span style="color:var(--ink)">🔍</span></div><div class="ic"><span></span><span></span><span></span></div></div>
+  <div class="tabs"><span>전체</span><span class="on">🛍 중고거래</span><span>동네업체</span><span>중고차</span><span>동네생활</span><span>모임</span><span>알바</span></div>
+  <h1>🛍 솔빛동 중고거래 검색 결과</h1>
+  <div class="ctl"><span class="b f">⚙ 필터</span><span class="b">📍 솔빛시 솔빛동 ▾</span><span class="b d">◎ 현재 위치</span></div>
+  <div class="cols">
+   <div class="card main"><div class="grid"><div><div class="ph" style="background:linear-gradient(135deg,#C9D3DF,#8A9BB0)"></div><div class="t">원목 북선반 3단 거의 새것</div><div class="p">25,000원</div><div class="m">솔빛동 · 6분 전</div><span class="tg">바로구매</span></div>
+<div><div class="ph" style="background:linear-gradient(135deg,#E8DCC8,#B79E7A)"></div><div class="t">캠핑 의자 2개 일괄</div><div class="p">18,000원</div><div class="m">솔빛동 · 12분 전</div></div>
+<div><div class="ph" style="background:linear-gradient(135deg,#D7E6DA,#86A58D)"><u>예약중</u></div><div class="t">아기 유모차 접이식</div><div class="p">60,000원</div><div class="m">하늘동 · 30분 전</div></div>
+<div><div class="ph" style="background:linear-gradient(135deg,#F0D9D2,#C08A7E)"></div><div class="t">무선 키보드 마우스 세트</div><div class="p">12,000원</div><div class="m">솔빛동 · 1시간 전</div><span class="tg">바로구매</span></div>
+<div><div class="ph" style="background:linear-gradient(135deg,#DAD6EE,#9890C2)"></div><div class="t">전기포트 1.7L 화이트</div><div class="p">8,000원</div><div class="m">하늘동 · 2시간 전</div></div>
+<div><div class="ph" style="background:linear-gradient(135deg,#EDE3CF,#C4AE84)"></div><div class="t">원룸 커튼 암막 2장</div><div class="p">무료나눔</div><div class="m">솔빛동 · 3시간 전</div></div></div></div>
+   <div class="card side"><h2>🔍 인기 검색어</h2><div class="kw"><span>자전거</span><span>전기장판</span><span>아이폰</span><span>캠핑의자</span><span>책상</span><span>패딩</span><span>모니터</span><span>더보기</span></div></div>
+  </div>
+ </div>
+</body>
+</html>

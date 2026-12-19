@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: note-inspired home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, writers and articles are fictional; color blocks stand in for images. -->
+<style>
+  :root{--ink:#08131A;--sub:rgba(8,19,26,.66);--bd:rgba(8,19,26,.14);--price:#1E7B65;--trial:#D13E5C;--camp:#D53C21;--tint:#E6F6F2;--tag:#EAEFF2;--tagm:#545E63;
+    --font:"Helvetica Neue","Hiragino Sans","Hiragino Kaku Gothic ProN",Arial,"Noto Sans JP","Noto Sans CJK JP",Meiryo,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:390px;height:844px;overflow:hidden;line-height:1.5;line-break:strict}
+  header{height:56px;display:flex;align-items:center;gap:12px;padding:0 16px}
+  .logo{flex:1;font-size:22px;font-weight:700;letter-spacing:1px}
+  .btn{height:32px;padding:0 14px;border-radius:8px;font-size:12px;font-weight:700;display:flex;align-items:center}
+  .btn.p{background:var(--ink);color:#fff}
+  .chips{display:flex;gap:8px;padding:4px 16px 12px;overflow:hidden;white-space:nowrap}
+  .chip{height:34px;padding:0 14px;border-radius:20px;border:1px solid var(--bd);font-size:12px;font-weight:700;display:flex;align-items:center;flex:none}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip.c{background:var(--camp);color:#fff;border-color:var(--camp)}
+  .search{margin:0 16px 20px;height:42px;border:1px solid var(--bd);border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:16px;color:var(--sub)}
+  h2{font-size:20px;font-weight:700;padding:0 16px 10px;letter-spacing:1px}
+  .row{display:flex;gap:8px;padding:0 16px;overflow:hidden}
+  .card{width:144px;flex:none}
+  .th{height:75px;border-radius:4px}
+  .ti{font-size:14px;font-weight:700;line-height:21px;margin-top:8px;height:63px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .au{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub);margin-top:6px}
+  .au b{width:20px;height:20px;border-radius:50%;flex:none}
+  .ft{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--sub);margin-top:4px}
+  .ft .pr{color:var(--price);font-size:14px;font-weight:700}
+  .band{background:var(--tint);margin-top:24px;padding:18px 0 18px}
+  .pill{display:inline-block;background:var(--trial);color:#fff;font-size:12px;font-weight:700;border-radius:9999px;padding:2px 10px;margin:0 0 10px 16px}
+  .tags{display:flex;gap:8px;padding:0 16px;margin-top:20px}
+  .tag{flex:1;height:72px;border-radius:8px;background:var(--tag);display:flex;flex-direction:column;justify-content:center;padding:0 12px}
+  .tag i{font-style:normal;color:var(--tagm);font-size:18px;font-weight:700}
+  .tag span{font-size:12px;font-weight:700}
+</style>
+</head>
+<body>
+  <header><span class="logo">fumi</span><span class="btn">ログイン</span><span class="btn p">会員登録</span></header>
+  <div class="chips"><span class="chip on">すべて</span><span class="chip c">年末感謝祭</span><span class="chip">投稿企画</span><span class="chip">くらし</span><span class="chip">仕事</span></div>
+  <div class="search">🔍 キーワードやクリエイターで検索</div>
+  <h2>今日の注目記事 ›</h2>
+  <div class="row">
+    <div class="card"><div class="th" style="background:#CFE3EA"></div><div class="ti">朝の15分だけで続けられた、一年分の日記のこと</div><div class="au"><b style="background:#F2D7C9"></b>ゆきの手帖</div><div class="ft"><span>2時間前</span><span>♡ 128</span></div></div>
+    <div class="card"><div class="th" style="background:#E9DFC8"></div><div class="ti">小さな本屋を開いて三年、数字で振り返る</div><div class="au"><b style="background:#D8E4D2"></b>まちの本屋</div><div class="ft"><span class="pr">¥500</span><span>♡ 64</span></div></div>
+    <div class="card"><div class="th" style="background:#D9D6EE"></div><div class="ti">転職して気づいた、会議を半分にするコツ</div><div class="au"><b style="background:#E5E0F2"></b>たなか</div><div class="ft"><span>5時間前</span><span>♡ 41</span></div></div>
+  </div>
+  <div class="band">
+    <span class="pill">お試し無料</span>
+    <h2>メンバーシップのおすすめ</h2>
+    <div class="row">
+      <div class="card"><div class="th" style="background:#BFDCD3"></div><div class="ti">週末だけの家庭菜園ノート</div><div class="au"><b style="background:#fff"></b>みどりの庭</div></div>
+      <div class="card"><div class="th" style="background:#F0D9C4"></div><div class="ti">はじめての文章講座、第12回</div><div class="au"><b style="background:#fff"></b>書く練習帳</div></div>
+      <div class="card"><div class="th" style="background:#D3DDEB"></div><div class="ti">デザイナーの日々のスケッチ</div><div class="au"><b style="background:#fff"></b>sora</div></div>
+    </div>
+  </div>
+  <div class="tags"><div class="tag"><i>#</i><span>読書感想文</span></div><div class="tag"><i>#</i><span>今年の一枚</span></div><div class="tag"><i>#</i><span>仕事のコツ</span></div></div>
+</body>
+</html>

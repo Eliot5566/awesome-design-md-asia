@@ -185,7 +185,7 @@ def build() -> None:
         webp(prev / "desktop.png", OUT / "img" / f"{b['slug']}-desktop.webp", 1600)
         shutil.copy(ROOT / "design-md" / b["slug"] / "DESIGN.md", OUT / "img" / f"{b['slug']}-DESIGN.md")
     webp(ROOT / "docs" / "hero.png", OUT / "img" / "og.webp", 1200)
-    Image.open(ROOT / "docs" / "hero.png").convert("RGB").resize((1200, 630)).save(OUT / "og.png")
+    shutil.copy(ROOT / "docs" / "social-preview.png", OUT / "og.png")
 
     markets = sorted({m.strip() for b in brands for m in b["market"].split(",")})
     langs = len(list((ROOT / "typography").glob("*.md")))

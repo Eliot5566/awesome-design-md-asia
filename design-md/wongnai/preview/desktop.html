@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Wongnai-inspired desktop food guide (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, restaurants and reviews are fictional; gradients stand in for photos. -->
+<style>
+  :root{--b:#0093E8;--bt:#0072B5;--ul:#2DA8ED;--red:#CD1201;--ink:#3D4245;--strong:#282D2E;--sub:#656C6F;--page:#EDF0F2;--field:#E9ECEE;--bd:#DEE2E4;
+    --font:"Noto Sans Thai","Helvetica Neue",Helvetica,Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .panel{background:#fff;border-radius:8px}
+  .ic{display:flex;justify-content:space-between}.ic div{text-align:center;font-size:12px;font-weight:500;line-height:18px}.ic i{display:block;width:52px;height:52px;margin:0 auto 6px;border-radius:16px;font-style:normal;font-size:26px;line-height:52px;color:#fff}
+  .tabs{display:flex;gap:22px;font-size:14px;font-weight:500;color:var(--sub);border-bottom:1px solid var(--bd)}.tabs span{padding:8px 0}.tabs .on{color:var(--bt);border-bottom:2px solid var(--ul)}
+  .card{background:#fff;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.08);overflow:hidden}
+  .card .ph{height:110px}
+  .card .bd{padding:8px 10px 10px}
+  .nm{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;line-height:20px;white-space:nowrap;overflow:hidden}
+  .rb{background:var(--red);color:#fff;font-size:12px;font-weight:500;border-radius:6px;padding:1px 6px;flex:none}
+  .ct{font-size:10px;color:var(--sub);line-height:14px;margin-top:2px}
+  .rv{font-size:12px;color:var(--sub);line-height:18px}
+  body{font-family:var(--font);color:var(--ink);background:var(--page);width:1280px;height:800px;overflow:hidden}
+  header{height:80px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 141px}
+  .lg{font-size:26px;font-weight:700;color:var(--b);margin-right:40px}
+  .loc{width:180px;height:36px;border-radius:8px;background:var(--field);display:flex;align-items:center;padding:0 12px;font-size:15px;color:var(--sub)}
+  .s{display:flex}.s span{width:267px;height:36px;background:var(--field);border-radius:8px 0 0 8px;display:flex;align-items:center;padding:0 12px;font-size:15px;color:#A0A6A9}.s b{width:48px;height:36px;background:var(--b);border-radius:0 8px 8px 0;color:#fff;display:flex;align-items:center;justify-content:center}
+  .lgn{margin-left:auto;font-size:18px;font-weight:700;color:var(--strong);display:flex;align-items:center;gap:8px}.lgn i{width:32px;height:32px;border-radius:50%;border:1px solid var(--bd)}
+  .ban{height:180px;background:linear-gradient(120deg,#2B2622,#6E5643 55%,#C49A6C);color:#fff;padding:40px 160px;font-size:42px;font-weight:700;line-height:52px}.ban small{display:block;font-size:18px;font-weight:400}
+  .icp{background:#fff;padding:16px 141px}.ic{justify-content:flex-start;gap:68px}
+  .wrap{width:984px;margin:12px auto 0;padding:14px 16px}
+  h2{font-size:18px;font-weight:700;line-height:28px;margin-bottom:6px}
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+  .card .ph{height:110px}
+  .vb{display:flex;gap:8px;margin-top:10px}.vb div{flex:1;height:120px;border-radius:8px;position:relative}.vb b{position:absolute;left:10px;bottom:8px;color:#fff;font-size:14px;font-weight:500}
+</style>
+</head>
+<body>
+  <header><span class="lg">aroidee</span><span class="loc">📍 กรุงเทพฯ ▾</span><div class="s"><span>ร้านอาหาร โรงแรม ที่เที่ยว</span><b>🔍</b></div><span class="lgn"><i></i>เข้าสู่ระบบ</span></header>
+  <div class="ban">ร้านข้าวต้มริมคลอง<small>ร้านลับย่านเก่า เปิดถึงตีสอง</small></div>
+  <div class="icp"><div class="ic"><div><i style="background:#F2A516">🍴</i>ร้านอาหาร</div><div><i style="background:#8A4B1F">☕</i>กาแฟ / ของหวาน</div><div><i style="background:#2FA46B">📷</i>ที่เที่ยว</div><div><i style="background:#21B45C">🛵</i>สั่งเดลิเวอรี</div><div><i style="background:#F5B731">🍳</i>ทำอาหาร</div><div><i style="background:#3A7BD5">🏨</i>โรงแรม</div><div><i style="background:#9AA3A8">⋯</i>เพิ่มเติม</div></div></div>
+  <div class="wrap panel"><h2>แนะนำสำหรับคุณ</h2><div class="tabs"><span class="on">ร้านยอดนิยม</span><span>ร้านใหม่</span><span>ใกล้ฉัน</span><span>เปิดดึก</span></div><div class="grid"><div class="card"><div class="ph" style="background:linear-gradient(135deg,#F6D6A8,#D98F4E)"></div><div class="bd"><div class="nm"><span class="rb">4.6</span>ครัวบ้านสวน</div><div class="ct">อาหารไทย · ข้าวต้ม</div><div class="rv">128 รีวิว</div></div></div>
+<div class="card"><div class="ph" style="background:linear-gradient(135deg,#D9E8D2,#7DAF7A)"></div><div class="bd"><div class="nm"><span class="rb">4.8</span>ชาใบเตย</div><div class="ct">ชานมไข่มุก · ของหวาน</div><div class="rv">54 รีวิว</div></div></div>
+<div class="card"><div class="ph" style="background:linear-gradient(135deg,#E8D7EE,#A57DB8)"></div><div class="bd"><div class="nm"><span class="rb">4.4</span>ก๋วยเตี๋ยวเรือริมคลอง</div><div class="ct">ก๋วยเตี๋ยว</div><div class="rv">302 รีวิว</div></div></div>
+<div class="card"><div class="ph" style="background:linear-gradient(135deg,#D6E6F2,#6C9CC4)"></div><div class="bd"><div class="nm"><span class="rb">4.7</span>คาเฟ่ทะเลสาบ</div><div class="ct">คาเฟ่ · เบเกอรี่</div><div class="rv">87 รีวิว</div></div></div></div></div>
+  <div class="wrap panel" style="margin-top:12px"><h2>#Vibes</h2><div class="vb"><div style="background:linear-gradient(160deg,#3E5C76,#1D2D3C)"><b>บาร์ดาดฟ้าริมน้ำ</b></div><div style="background:linear-gradient(160deg,#C98B5A,#6B3E22)"><b>คาเฟ่ไม้สไตล์ญี่ปุ่น</b></div><div style="background:linear-gradient(160deg,#7FA77B,#2F5D3A)"><b>ร้านในสวนลับ</b></div><div style="background:linear-gradient(160deg,#D6A1B8,#8A4F6B)"><b>ของหวานยามดึก</b></div><div style="background:linear-gradient(160deg,#E2C26E,#A4772A)"><b>สตรีทฟู้ดเยาวราช</b></div></div></div>
+</body>
+</html>

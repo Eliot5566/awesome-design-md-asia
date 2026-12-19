@@ -8,7 +8,8 @@ Usage:
 
 --font-dir points at a node_modules folder that contains the free fonts used by
 the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter @fontsource/plus-jakarta-sans
-@fontsource/figtree @fontsource/source-serif-4 @fontsource/open-sauce-one).
+@fontsource/figtree @fontsource/source-serif-4 @fontsource/open-sauce-one
+@fontsource/noto-sans-thai).
 Without it, the system fonts are used.
 """
 
@@ -49,6 +50,7 @@ def font_css(font_dir: Path) -> str:
         ("Figtree", "figtree", "latin"),
         ("Source Serif 4", "source-serif-4", "latin"),
         ("Open Sauce One", "open-sauce-one", "latin"),
+        ("Noto Sans Thai", "noto-sans-thai", "thai"),
     ]
     for family, pkg, subset in fontsource:
         for weight in (400, 500, 600, 700, 800):

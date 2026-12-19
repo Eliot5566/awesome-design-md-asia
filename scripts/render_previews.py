@@ -23,6 +23,16 @@ ROOT = Path(__file__).resolve().parent.parent
 VIEWPORTS = {"screen": {"width": 390, "height": 844}, "desktop": {"width": 1280, "height": 800}}
 
 
+LATIN_RANGE = (
+    "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,"
+    "U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+)
+VIETNAMESE_RANGE = (
+    "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,"
+    "U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB"
+)
+
+
 def font_css(font_dir: Path) -> str:
     """Build @font-face rules for the free fonts found under font_dir."""
     rules = []
@@ -44,7 +54,13 @@ def font_css(font_dir: Path) -> str:
         for weight in (400, 500, 600, 700, 800):
             f = font_dir / f"@fontsource/{pkg}/files/{pkg}-{subset}-{weight}-normal.woff2"
             if f.exists():
-                rules.append(f"@font-face{{font-family:'{family}';font-weight:{weight};src:url('{f.as_uri()}')}}")
+                rng = f";unicode-range:{LATIN_RANGE}" if family == "Inter" else ""
+                rules.append(f"@font-face{{font-family:'{family}';font-weight:{weight};src:url('{f.as_uri()}'){rng}}}")
+    # Vietnamese letters for Inter, so Vietnamese previews keep one typeface.
+    for weight in (400, 500, 600, 700, 800):
+        f = font_dir / f"@fontsource/inter/files/inter-vietnamese-{weight}-normal.woff2"
+        if f.exists():
+            rules.append(f"@font-face{{font-family:'Inter';font-weight:{weight};src:url('{f.as_uri()}');unicode-range:{VIETNAMESE_RANGE}}}")
     return "\n".join(rules)
 
 

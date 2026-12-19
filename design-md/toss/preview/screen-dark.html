@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview (dark): Toss-inspired transfer amount screen (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. Names, bank and amounts are fictional. Pretendard stands in for the proprietary brand font. -->
+<style>
+  :root {
+    --primary: #3182F6; --primary-tint: #EBF4FF; --primary-strong: #1B59C5; --on-primary: #FFFFFF;
+    --ink: #1E1F21; --body: #36383A; --sub: #525355; --muted: #757779; --placeholder: #939597;
+    --surface: #F2F4F6; --canvas: #FFFFFF;
+    --font: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font); background: var(--canvas); color: var(--body); width: 390px; height: 844px; overflow: hidden; word-break: keep-all; position: relative; }
+  .top { height: 56px; display: flex; align-items: center; padding: 0 16px; }
+  main { padding: 16px 24px 0; }
+  .to { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); line-height: 1.48; }
+  .acct { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); line-height: 1.4; margin-top: 28px; }
+  .amount { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); margin-top: 20px; font-feature-settings: "tnum"; display: flex; align-items: center; }
+  .amount .caret { width: 2px; height: 32px; background: var(--primary); margin-left: 4px; }
+  .bal { font-size: 13px; color: var(--sub); margin-top: 8px; }
+  .quick { display: flex; gap: 8px; margin-top: 24px; }
+  .quick span { height: 36px; padding: 0 14px; border-radius: 9999px; background: var(--surface); font-size: 14px; font-weight: 600; letter-spacing: -0.02em; color: var(--body); display: flex; align-items: center; }
+  .cta { position: absolute; left: 20px; right: 20px; bottom: 284px; height: 56px; border-radius: 16px; background: var(--primary); color: var(--on-primary); font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .pad { position: absolute; left: 0; right: 0; bottom: 0; height: 264px; display: grid; grid-template-columns: repeat(3, 1fr); padding: 4px 12px 24px; }
+  .pad span { display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 600; color: var(--ink); }
+</style>
+<style>/* Dark theme from DESIGN.md colors.dark (measured). Grays flip toward on-surface. */
+  :root{--canvas:#171719;--surface:#202022;--ink:#FFFFFF;--body:#FFFFFF;--sub:rgba(255,255,255,.7);--muted:rgba(255,255,255,.55);--placeholder:rgba(255,255,255,.4)}
+</style>
+</head>
+<body>
+  <div class="top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E1F21" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg></div>
+  <main>
+    <div class="to">김하늘님에게</div>
+    <div class="acct">한빛은행 110-482-****</div>
+    <h1>얼마를 보낼까요?</h1>
+    <div class="amount">50,000원<span class="caret"></span></div>
+    <div class="bal">내 계좌 잔액 1,284,000원</div>
+    <div class="quick"><span>+1만</span><span>+5만</span><span>+10만</span><span>전액</span></div>
+  </main>
+  <div class="cta">다음</div>
+  <div class="pad">
+    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>00</span><span>0</span>
+    <span><svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="#1E1F21" stroke-width="2"><path d="M8 2h16v16H8L2 10z"/><path d="M13 7l6 6M19 7l-6 6"/></svg></span>
+  </div>
+</body>
+</html>

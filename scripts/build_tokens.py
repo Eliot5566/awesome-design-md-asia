@@ -34,9 +34,12 @@ def lang_of(slug: str) -> str:
 
 def resolve(value, fm):
     if isinstance(value, str):
-        m = REF.fullmatch(value.strip())
+        m = re.fullmatch(r"\{(\w+)\.([\w.-]+)\}", value.strip())
         if m:
-            return fm.get(m[1], {}).get(m[2], value)
+            node = fm.get(m[1], {})
+            for part in m[2].split("."):
+                node = node.get(part, value) if isinstance(node, dict) else value
+            return node
     return value
 
 
@@ -67,7 +70,12 @@ def build(slug: str) -> None:
     name = fm.get("name", slug).replace("-design-analysis", "")
     lang = lang_of(slug)
     sample = SAMPLES.get(lang, SAMPLES["en"])
-    colors = fm.get("colors", {})
+    colors = {}
+    for k, v in fm.get("colors", {}).items():
+        if isinstance(v, dict):
+            colors.update({f"{k}.{kk}": vv for kk, vv in v.items()})
+        else:
+            colors[k] = v
     typo = fm.get("typography", {})
     body_font = (typo.get("body") or next(iter(typo.values()), {})).get("fontFamily", "sans-serif")
 
@@ -88,6 +96,8 @@ def build(slug: str) -> None:
     for k, c in fm.get("components", {}).items():
         bg = resolve(c.get("backgroundColor", "transparent"), fm)
         fg = resolve(c.get("textColor", colors.get("ink", "#111")), fm)
+        bg = bg if isinstance(bg, str) else "transparent"
+        fg = fg if isinstance(fg, str) else "#111"
         rad = resolve(c.get("rounded", "0"), fm)
         t = resolve(c.get("typography", {}), fm)
         t = t if isinstance(t, dict) else {}
@@ -125,17 +135,30 @@ code{{font:12px/1.4 ui-monospace,Menlo,monospace;color:#52525b}}
 .rd{{text-align:center}}.rd div{{width:72px;height:72px;background:#e4e4e7;border:1px solid #d4d4d8}}.rd code,.rd span{{display:block;font-size:12px}}.rd span{{color:#a1a1aa;font-family:Inter,sans-serif}}
 .sp{{display:grid;grid-template-columns:110px 1fr 60px;align-items:center;gap:12px;padding:4px 0}}.sp div{{height:12px;background:#a1a1aa;border-radius:2px}}.sp span{{font:12px Inter,sans-serif;color:#a1a1aa}}
 .comps{{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}}
-.cp code{{display:block;margin-top:6px}}.cv{{min-height:40px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}
+.cp code{{display:block;margin-top:6px}}
+.bar{{position:fixed;top:16px;right:16px;display:flex;gap:4px;background:#fff;border:1px solid #e4e4e7;border-radius:99px;padding:4px;font:600 13px Inter,system-ui,sans-serif}}
+.bar button{{border:0;background:none;padding:6px 12px;border-radius:99px;cursor:pointer;font:inherit;color:#52525b}}
+.bar button.on{{background:#18181b;color:#fff}}
+body.dark{{background:#111113;color:#ececef}}body.dark code{{color:#a1a1aa}}body.dark .lead,body.dark h2{{color:#8b8b94}}
+body.dark .ty{{border-color:#2a2a2e}}body.dark .rd div{{background:#2a2a2e;border-color:#3a3a40}}
+body.dark .bar{{background:#1c1c1f;border-color:#2a2a2e}}body.dark .bar button{{color:#a1a1aa}}body.dark .bar button.on{{background:#ececef;color:#111}}
+body.dark .ty div[style]{{color:#ececef}}.cv{{min-height:40px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}
 </style>
 </head>
 <body>
+<div class="bar"><button class="on" onclick="theme(0)">Light surface</button><button onclick="theme(1)">Dark surface</button></div>
 <h1>{esc(name)}-inspired tokens</h1>
-<p class="lead">Every value below is read from this folder's DESIGN.md. Unofficial; no brand artwork.</p>
+<p class="lead">Every value below is read from this folder's DESIGN.md. Unofficial; no brand artwork. The dark surface shows how the measured colors and components sit on a dark page; it is not the brand's own dark theme unless the file has a Dark Mode section.</p>
 <h2>Colors</h2><div class="grid">{''.join(sw)}</div>
 <h2>Typography</h2><div>{''.join(ty)}</div>
 <h2>Corners</h2><div class="row">{rd}</div>
 <h2>Spacing</h2><div>{sp}</div>
 <h2>Components</h2><div class="comps">{''.join(comps)}</div>
+<script>
+function theme(d){{document.body.classList.toggle('dark',!!d);document.querySelectorAll('.bar button').forEach((b,i)=>b.classList.toggle('on',i===d));try{{localStorage.setItem('tokens-theme',d)}}catch(e){{}}}}
+try{{if(localStorage.getItem('tokens-theme')==='1')theme(1)}}catch(e){{}}
+if(location.hash==='#dark')theme(1);
+</script>
 </body>
 </html>
 """

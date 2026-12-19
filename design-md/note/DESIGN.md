@@ -17,6 +17,15 @@ colors:
   tint: "#E6F6F2"
   tag-surface: "#EAEFF2"
   tag-mark: "#545E63"
+  dark:
+    canvas: "#202A30"
+    band: "#092520"
+    on-surface: "rgba(255, 255, 255, 0.9)"
+    sub: "rgba(255, 255, 255, 0.66)"
+    border: "rgba(255, 255, 255, 0.12)"
+    border-strong: "rgba(255, 255, 255, 0.32)"
+    inverse: "#F5F8FA"
+    campaign: "#B02C1E"
 
 typography:
   section-title:
@@ -144,6 +153,13 @@ components:
     backgroundColor: "{colors.border}"
   outline:
     backgroundColor: "{colors.border-strong}"
+  dark-page:
+    backgroundColor: "{colors.dark.canvas}"
+    textColor: "{colors.dark.on-surface}"
+  dark-chip-active:
+    backgroundColor: "{colors.dark.inverse}"
+    textColor: "{colors.dark.canvas}"
+    rounded: "{rounded.chip}"
 ---
 
 # note-inspired design analysis
@@ -177,6 +193,10 @@ Use this file for blogs, newsletters, creator platforms, long-form reading and p
 - **Campaign red (`{colors.campaign}`, #D53C21):** the seasonal campaign chip and sidebar item (`note感謝祭` when measured) and its banner band. White text is 4.7:1. Treat it as a seasonal color, not a brand primary.
 - **Mint tint (`{colors.tint}`, #E6F6F2):** background band for featured sections.
 - **Tag surface (`{colors.tag-surface}`, #EAEFF2) with tag mark (`{colors.tag-mark}`, #545E63):** square hashtag tiles with a large `#`.
+
+### Dark mode
+
+note.com follows the system dark setting. The page and header turn `{colors.dark.canvas}` (#202A30, a blue-tinted charcoal), text becomes white at 90% (`{colors.dark.on-surface}`) and details white at 66% (`{colors.dark.sub}`), the same two-step opacity system as the light theme. Borders are white at 12% and 32%. The selected chip and the sign-up button invert to `{colors.dark.inverse}` (#F5F8FA) with canvas-colored text, the campaign chip darkens to `{colors.dark.campaign}` (#B02C1E), and featured bands use a deep green `{colors.dark.band}` (#092520). The paid-price green and the trial pink were not measured in dark mode.
 
 ## Typography
 
@@ -314,6 +334,7 @@ The sidebar becomes the scrolling chip row, card rows keep scrolling sideways, a
 - Other roles: `{colors.border}` #DCDEDF, `{colors.border-strong}` #C9CBCD, `{colors.price}` #1E7B65, `{colors.trial}` #D13E5C, `{colors.campaign}` #D53C21
 - Font: Hiragino Sans; see Typography for the full stack and any free substitute.
 - Corners: xs 4px, sm 6px, md 8px, chip 20px, full 9999px
+- Dark mode (measured): `{colors.dark.canvas}` #202A30, `{colors.dark.band}` #092520, `{colors.dark.on-surface}` rgba(255, 255, 255, 0.9), `{colors.dark.sub}` rgba(255, 255, 255, 0.66), `{colors.dark.border}` rgba(255, 255, 255, 0.12), `{colors.dark.border-strong}` rgba(255, 255, 255, 0.32), `{colors.dark.inverse}` #F5F8FA, `{colors.dark.campaign}` #B02C1E
 
 ### Example Prompts
 
@@ -331,9 +352,9 @@ The sidebar becomes the scrolling chip row, card rows keep scrolling sideways, a
 
 - Measured on 2026-12-19 from computed styles on the logged-out note.com home page at 375px and 1280px viewports, light color scheme.
 - Article pages, the editor and the creator dashboard were not measured.
+- Dark mode measured on 2026-12-20 from the same home page at 375px with the browser set to a dark color scheme.
 
 ## Known Gaps
 
 - No measurements from article reading pages, which carry most of note's typography for long text.
 - The editor and paid-article purchase flow were not measured.
-- Dark mode was not measured.

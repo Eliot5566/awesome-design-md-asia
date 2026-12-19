@@ -83,7 +83,8 @@ Shared rules that every brand file points to: font stacks, line height, letter s
 
 - `DESIGN.md`: YAML tokens (colors, typography, corners, spacing, components) followed by Overview, Colors, Typography (with CJK or script rules), Layout (including Desktop Layout), Elevation, Shapes, Motion, Voice, Components, Do's and Don'ts, Responsive Behavior, an Agent Prompt Guide with ready prompts, Sources & Measurement, and Known Gaps.
 - `preview/screen.html` and `preview/desktop.html`: a phone screen (390 px) and a desktop page (1280 px) built by following the file, with PNG renders.
-- `preview/tokens.html`: every color, type style, corner, spacing step and component on one page, generated from the YAML so it never drifts.
+- `preview/screen-dark.html`: for the five brands whose websites have their own dark theme (Toss, Mercari, note, Karrot, Carousell), a dark phone screen built from measured dark tokens. Other brands have no dark theme on the web, so none is invented.
+- `preview/tokens.html`: every color, type style, corner, spacing step and component on one page, generated from the YAML so it never drifts, with a switch to see them on a dark surface.
 - `README.md`: a short summary with both sample screens.
 
 ## How to use

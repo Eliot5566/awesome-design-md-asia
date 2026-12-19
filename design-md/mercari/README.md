@@ -13,6 +13,10 @@ A three-column photo grid with price pills on the images and one red for every a
 
 Token catalog: [preview/tokens.html](preview/tokens.html) shows every color, type style, corner, spacing step and component in the file on one page.
 
+Dark theme, measured from the live site's own dark mode ([source](preview/screen-dark.html)):
+
+<img src="preview/screen-dark.png" width="220" alt="Phone sample screen in the dark theme">
+
 *Both screens were built by following this DESIGN.md. App name, content and prices are fictional.*
 
 ## Use

@@ -415,6 +415,7 @@ Marketing pages collapse multi-column feature rows into a single column of large
 - Other roles: `{colors.primary-pressed}` #2272EB, `{colors.primary-strong}` #1B59C5, `{colors.primary-tint}` #EBF4FF, `{colors.body}` #36383A, `{colors.muted}` #757779
 - Font: Toss Product Sans; see Typography for the full stack and any free substitute.
 - Corners: sm 8px, md 12px, lg 16px, xl 22px, xxl 32px, full 9999px
+- Dark mode (measured): `{colors.dark.canvas}` #171719, `{colors.dark.surface}` #202022, `{colors.dark.surface-raised}` #2B2B2D, `{colors.dark.on-surface}` #FFFFFF
 
 ### Example Prompts
 

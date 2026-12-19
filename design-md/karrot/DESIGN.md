@@ -15,6 +15,16 @@ colors:
   page: "#F3F4F5"
   canvas: "#FFFFFF"
   border: "#DBDDE2"
+  dark:
+    page: "#000000"
+    card: "#16171B"
+    field: "#1D2025"
+    chip: "#2B2E35"
+    on-surface: "#F3F4F5"
+    sub: "#DCDEE3"
+    inverse: "#F3F4F5"
+    tag-instant: "#31241F"
+    reserved: "#117956"
 
 typography:
   page-title:
@@ -168,6 +178,17 @@ components:
     rounded: "{rounded.xs}"
   divider:
     backgroundColor: "{colors.border}"
+  dark-page:
+    backgroundColor: "{colors.dark.page}"
+    textColor: "{colors.dark.on-surface}"
+  dark-card:
+    backgroundColor: "{colors.dark.card}"
+    textColor: "{colors.dark.on-surface}"
+    rounded: "{rounded.lg}"
+  dark-tab-active:
+    backgroundColor: "{colors.dark.inverse}"
+    textColor: "{colors.dark.card}"
+    rounded: "{rounded.full}"
 ---
 
 # Karrot-inspired design analysis
@@ -204,6 +225,10 @@ Use this file for local marketplaces, classifieds, community boards and neighbor
 - **Slate (`{colors.slate}`, #2A3038):** the selected tab and the `현재 위치` (current location) button. White on it is 13.3:1.
 - **Page (`{colors.page}`, #F3F4F5):** the page and keyword chips.
 - **Border (`{colors.border}`, #DBDDE2):** rare; the site draws a 1px `rgba(0, 15, 51, 0.14)` line where it needs one, which is about #DBDDE2 on white.
+
+### Dark mode
+
+daangn.com follows the system dark setting. The page turns pure black (`{colors.dark.page}`), cards and the tab bar become `{colors.dark.card}` (#16171B), and the search field, filter and location buttons `{colors.dark.field}` (#1D2025). Keyword chips are `{colors.dark.chip}` (#2B2E35). Text is `{colors.dark.on-surface}` (#F3F4F5) with secondary text `{colors.dark.sub}` (#DCDEE3). The selected tab and the current-location pill invert to light with dark text. Carrot orange stays #FF6600; the `바로구매` tag sits on a dark brown `{colors.dark.tag-instant}` (#31241F), and the reserved green deepens to `{colors.dark.reserved}` (#117956).
 
 ## Typography
 
@@ -353,6 +378,7 @@ The side card moves above the listings, the tab bar scrolls sideways, and the li
 - Other roles: `{colors.orange-text}` #E14D00, `{colors.peach}` #FFF2EC, `{colors.reserved}` #079171, `{colors.slate}` #2A3038, `{colors.canvas}` #FFFFFF
 - Font: Pretendard Variable; see Typography for the full stack and any free substitute.
 - Corners: xs 4px, sm 8px, lg 16px, full 9999px
+- Dark mode (measured): `{colors.dark.page}` #000000, `{colors.dark.card}` #16171B, `{colors.dark.field}` #1D2025, `{colors.dark.chip}` #2B2E35, `{colors.dark.on-surface}` #F3F4F5, `{colors.dark.sub}` #DCDEE3, `{colors.dark.inverse}` #F3F4F5, `{colors.dark.tag-instant}` #31241F, `{colors.dark.reserved}` #117956
 
 ### Example Prompts
 
@@ -370,9 +396,9 @@ The side card moves above the listings, the tab bar scrolls sideways, and the li
 
 - Measured on 2026-12-19 from computed styles on the logged-out daangn.com second-hand listings search page (Korean site, default neighborhood) at 375px and 1280px viewports, light color scheme.
 - The Karrot app and the listing detail page were not measured.
+- Dark mode measured on 2026-12-20 from the same listings page at 375px with the browser set to a dark color scheme.
 
 ## Known Gaps
 
 - The mobile app, which most people use, may differ from the website.
 - Listing detail, chat and posting flows were not measured.
-- Dark mode was not measured.

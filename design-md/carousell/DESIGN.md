@@ -15,6 +15,15 @@ colors:
   surface: "#F0F1F1"
   surface-soft: "#F8F8F9"
   canvas: "#FFFFFF"
+  dark:
+    canvas: "#000000"
+    elevated: "#2C2C2D"
+    field: "#414244"
+    on-surface: "#F0F1F1"
+    body: "#C5C5C6"
+    muted: "#6D6E71"
+    teal: "#00BFA2"
+    sell: "#CC1E2B"
 
 typography:
   section:
@@ -148,6 +157,13 @@ components:
     rounded: "{rounded.full}"
   surface-band:
     backgroundColor: "{colors.surface-soft}"
+  dark-page:
+    backgroundColor: "{colors.dark.canvas}"
+    textColor: "{colors.dark.body}"
+  dark-search:
+    backgroundColor: "{colors.dark.field}"
+    textColor: "{colors.dark.body}"
+    rounded: "{rounded.sm}"
 ---
 
 # Carousell-inspired design analysis
@@ -186,6 +202,10 @@ Use this file for classifieds, secondhand marketplaces, peer-to-peer selling and
 ### Borders
 
 `{colors.border}` (#C5C5C6) on chips and outlined controls; #F0F1F1 under the header.
+
+### Dark mode
+
+carousell.sg follows the system dark setting. The page turns pure black (`{colors.dark.canvas}`); headings become `{colors.dark.on-surface}` (#F0F1F1) and body text `{colors.dark.body}` (#C5C5C6). The search field is `{colors.dark.field}` (#414244), selected chips invert to a light fill with `{colors.dark.elevated}` (#2C2C2D) text, the teal brightens to `{colors.dark.teal}` (#00BFA2) so it stays readable on black, and the Sell button deepens to `{colors.dark.sell}` (#CC1E2B). Measured on the Chinese-language view of the Singapore site.
 
 ## Typography
 
@@ -324,6 +344,7 @@ The header Sell button becomes the floating pill; category links move into the m
 - Other roles: `{colors.primary-deep}` #026958, `{colors.primary-tint}` #CCE9E4, `{colors.sell}` #FF2636, `{colors.body}` #57585A, `{colors.border}` #C5C5C6
 - Font: PingFang TC; see Typography for the full stack and any free substitute.
 - Corners: sm 4px, md 8px, lg 20px, pill 44px, full 9999px
+- Dark mode (measured): `{colors.dark.canvas}` #000000, `{colors.dark.elevated}` #2C2C2D, `{colors.dark.field}` #414244, `{colors.dark.on-surface}` #F0F1F1, `{colors.dark.body}` #C5C5C6, `{colors.dark.muted}` #6D6E71, `{colors.dark.teal}` #00BFA2, `{colors.dark.sell}` #CC1E2B
 
 ### Example Prompts
 
@@ -341,9 +362,9 @@ The header Sell button becomes the floating pill; category links move into the m
 
 - Measured on 2026-12-19 from computed styles on www.carousell.sg (home page, logged out) at 375px and 1280px viewports.
 - Listing detail, chat and the Carousell app were not measured.
+- Dark mode measured on 2026-12-20 from the Singapore home page (Chinese interface) at 375px with the browser set to a dark color scheme.
 
 ## Known Gaps
 
 - No measurements from listing detail, chat or checkout.
 - Grid gaps and in-between breakpoints are recommendations.
-- Dark mode was not measured.

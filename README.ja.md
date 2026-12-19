@@ -83,6 +83,7 @@
 
 - `DESIGN.md`：YAML のトークン（色、文字、角丸、余白、コンポーネント）のあとに、概要、色、文字（CJK や各文字の組版ルール付き）、レイアウト（PC 版レイアウトを含む）、影、形、モーション、トーン、コンポーネント、Do's and Don'ts、レスポンシブ、そのまま使えるプロンプト集（Agent Prompt Guide）、出典と計測方法、未計測の項目が続きます。
 - `preview/screen.html` と `preview/desktop.html`：ファイルどおりに作ったスマホ画面（390 px）と PC 向けページ（1280 px）。PNG 付き。
+- `preview/screen-dark.html`：サイト自体にダークテーマがある 5 ブランド（Toss、メルカリ、note、Karrot、Carousell）は、実測したダーク用の値でスマホ画面も作りました。ほかのブランドは Web にダークテーマがないため、作っていません。
 - `preview/tokens.html`：色、文字スタイル、角丸、余白、コンポーネントを 1 ページにまとめたもの。YAML から生成するのでファイルとずれません。
 - `README.md`：短い説明と 2 枚のサンプル画面。
 

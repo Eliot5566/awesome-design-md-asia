@@ -73,7 +73,7 @@ def main() -> None:
     args = parser.parse_args()
 
     css = font_css(args.font_dir) if args.font_dir else ""
-    pages = sorted(ROOT.glob("design-md/*/preview/*.html"))
+    pages = sorted(p for p in ROOT.glob("design-md/*/preview/*.html") if p.stem != "tokens")
     if args.brands:
         pages = [p for p in pages if p.parts[-3] in args.brands]
 

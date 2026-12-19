@@ -123,6 +123,7 @@ footer{max-width:1240px;margin:0 auto;padding:30px 24px;color:var(--sub);font-si
 .code{display:flex;align-items:center;gap:10px;background:#16181d;color:#e9e9e4;border-radius:12px;padding:12px 14px;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow:auto;margin:18px 0}
 .code code{flex:1;white-space:nowrap}
 .code button{flex:none;height:30px;border-radius:8px;border:0;padding:0 12px;font:600 13px var(--font);cursor:pointer}
+.dk{font-size:11px;font-weight:600;background:#18181b;color:#fff;border-radius:99px;padding:2px 8px;vertical-align:3px;margin-left:6px}
 .shots{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;margin:26px 0 36px;align-items:start}
 .shots figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .shots img{width:100%;display:block}
@@ -183,6 +184,9 @@ def build() -> None:
         prev = ROOT / "design-md" / b["slug"] / "preview"
         webp(prev / "screen.png", OUT / "img" / f"{b['slug']}-phone.webp", 600)
         webp(prev / "desktop.png", OUT / "img" / f"{b['slug']}-desktop.webp", 1600)
+        b["dark"] = (prev / "screen-dark.png").exists()
+        if b["dark"]:
+            webp(prev / "screen-dark.png", OUT / "img" / f"{b['slug']}-phone-dark.webp", 600)
         shutil.copy(ROOT / "design-md" / b["slug"] / "DESIGN.md", OUT / "img" / f"{b['slug']}-DESIGN.md")
         (OUT / b["slug"]).mkdir(parents=True, exist_ok=True)
         shutil.copy(prev / "tokens.html", OUT / b["slug"] / "tokens.html")
@@ -199,7 +203,7 @@ def build() -> None:
         cards.append(
             f"""<a class="card" href="{b['slug']}/" data-market="{esc('|'.join(mk))}" data-q="{esc((b['name']+' '+b['market']+' '+b['category']).lower())}">
 <div class="shot"><img class="p" loading="lazy" src="img/{b['slug']}-phone.webp" alt="{esc(b['name'])}-inspired phone screen"><img class="d" loading="lazy" src="img/{b['slug']}-desktop.webp" alt="{esc(b['name'])}-inspired desktop page"></div>
-<div class="meta"><h3>{esc(b['name'])}</h3><div class="mk">{esc(b['market'])} · {esc(b['category'])}</div><p>{esc(b['look'])}</p><div>{swatches(b['colors'], 7)}</div></div></a>"""
+<div class="meta"><h3>{esc(b['name'])}{' <span class="dk">Dark mode</span>' if b.get('dark') else ''}</h3><div class="mk">{esc(b['market'])} · {esc(b['category'])}</div><p>{esc(b['look'])}</p><div>{swatches(b['colors'], 7)}</div></div></a>"""
         )
     chips = '<button class="chip on" data-m="">All</button>' + "".join(
         f'<button class="chip" data-m="{esc(m)}">{esc(m)}</button>' for m in markets
@@ -244,6 +248,12 @@ document.querySelector('.bar input').oninput=e=>{{q=e.target.value.toLowerCase()
             if isinstance(t, dict)
         )
         cmd = install_cmd(b["slug"])
+        dark_fig = (
+            f'<div class="shots"><figure><img loading="lazy" src="../img/{b["slug"]}-phone-dark.webp" alt="Phone sample screen, dark theme">'
+            f'<figcaption>Dark theme, measured from the live site. <a href="{GITHUB}/blob/main/design-md/{b["slug"]}/preview/screen-dark.html">Source</a></figcaption></figure></div>'
+            if b.get("dark")
+            else ""
+        )
         body = f"""<main class="bp">
 <p class="mk" style="margin-top:24px;color:var(--sub)"><a href="../">Gallery</a> / {esc(b['market'])} · {esc(b['category'])}</p>
 <h1>{esc(b['name'])}-inspired DESIGN.md</h1>
@@ -252,6 +262,7 @@ document.querySelector('.bar input').oninput=e=>{{q=e.target.value.toLowerCase()
 <div class="btns"><a class="btn" href="../img/{b['slug']}-DESIGN.md" download="DESIGN.md">Download DESIGN.md</a><a class="btn ghost" href="tokens.html">Token catalog</a><a class="btn ghost" href="{GITHUB}/blob/main/design-md/{b['slug']}/DESIGN.md">Read on GitHub</a><button class="btn ghost" onclick="copy('Follow DESIGN.md for all UI work.','Prompt copied')">Copy agent prompt</button></div>
 <div class="shots"><figure><img loading="lazy" src="../img/{b['slug']}-phone.webp" alt="Phone sample screen"><figcaption>Phone, 390 px. <a href="{GITHUB}/blob/main/design-md/{b['slug']}/preview/screen.html">Source</a></figcaption></figure>
 <figure><img loading="lazy" src="../img/{b['slug']}-desktop.webp" alt="Desktop sample page"><figcaption>Desktop, 1280 px. <a href="{GITHUB}/blob/main/design-md/{b['slug']}/preview/desktop.html">Source</a></figcaption></figure></div>
+{dark_fig}
 <h2 class="s">Colors <span style="font-size:14px;color:var(--sub);font-weight:400">click to copy</span></h2>
 <div class="colors">{colors}</div>
 <h2 class="s">Type scale</h2>

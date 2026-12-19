@@ -75,7 +75,7 @@ def section(name: str, fm: dict, prompt: str | None, tip: str) -> str:
         if hit:
             used.add(hit[0])
             lines.append(f"- {label}: `{{colors.{hit[0]}}}` {hit[1]}")
-    accents = [(k, v) for k, v in c.items() if k not in used and k not in SKIP and not k.startswith("on-")][:5]
+    accents = [(k, v) for k, v in c.items() if isinstance(v, str) and k not in used and k not in SKIP and not k.startswith("on-")][:5]
     if accents:
         lines.append("- Other roles: " + ", ".join(f"`{{colors.{k}}}` {v}" for k, v in accents))
     fam = family(fm)
@@ -84,6 +84,9 @@ def section(name: str, fm: dict, prompt: str | None, tip: str) -> str:
     radii = fm.get("rounded", {})
     if radii:
         lines.append("- Corners: " + ", ".join(f"{k} {v}" for k, v in radii.items()))
+    dark = c.get("dark")
+    if isinstance(dark, dict):
+        lines.append("- Dark mode (measured): " + ", ".join(f"`{{colors.dark.{k}}}` {v}" for k, v in dark.items()))
     lines += ["", "### Example Prompts", ""]
     if prompt:
         phone = prompt if "DESIGN.md" in prompt else prompt + " Follow DESIGN.md."

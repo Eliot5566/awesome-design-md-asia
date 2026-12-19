@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview (dark): Mercari-inspired search results (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. The app name, items and prices are fictional. -->
+<style>
+  :root {
+    --primary: #FF333F; --primary-tint: #FFDCDF; --on-primary: #FFFFFF;
+    --ink: #222222; --body: #333333; --muted: #666666; --muted-soft: #949494;
+    --border: #C7C7C7; --hairline: #E0E0E0; --canvas: #FFFFFF; --surface: #F0F0F0;
+    --link: #006ED1; --price-pill: rgba(0,0,0,.6);
+    --font: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font); color: var(--body); background: var(--canvas); width: 390px; height: 844px; overflow: hidden; position: relative; line-break: strict; }
+  .search { display: flex; align-items: center; gap: 8px; padding: 8px 16px; }
+  .search .field { flex: 1; height: 40px; border-radius: 8px; background: var(--surface); display: flex; align-items: center; gap: 8px; padding: 0 12px; font-size: 15px; color: var(--body); }
+  .search .field svg { flex: none; }
+  .search .cancel { font-size: 15px; color: var(--body); }
+  .head { padding: 12px 16px 8px; display: flex; justify-content: space-between; align-items: baseline; }
+  .head h1 { font-size: 17px; font-weight: 600; color: var(--ink); line-height: 1.4; }
+  .head .sort { font-size: 14px; color: var(--primary); display: flex; align-items: center; gap: 4px; }
+  .tools { padding: 4px 16px 12px; display: flex; justify-content: space-between; align-items: center; }
+  .check { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+  .check i { width: 20px; height: 20px; border: 1px solid var(--border); border-radius: 4px; display: inline-block; }
+  .filter { height: 33px; padding: 0 10px; border: 1px solid var(--primary); border-radius: 4px; color: var(--primary); font-size: 12px; font-weight: 700; display: flex; align-items: center; gap: 4px; }
+  .chips { display: flex; gap: 8px; padding: 0 16px 12px; overflow: hidden; white-space: nowrap; }
+  .chip { height: 36px; padding: 4px 12px; border: 1px solid var(--border); border-radius: 18px; font-size: 14px; display: flex; align-items: center; background: var(--canvas); }
+  .chip.on { background: var(--primary-tint); border-color: var(--primary); color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; padding: 0 2px; }
+  .item { aspect-ratio: 1; border-radius: 8px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 54px; }
+  .pill { position: absolute; left: 6px; bottom: 6px; height: 24px; padding: 2px 8px; border-radius: 12px; background: var(--price-pill); color: #fff; font-size: 14px; font-weight: 600; display: flex; align-items: baseline; gap: 1px; line-height: 20px; }
+  .pill small { font-size: 12px; font-weight: 600; }
+  .sold { position: absolute; left: 0; top: 0; width: 0; height: 0; border-top: 56px solid var(--primary); border-right: 56px solid transparent; }
+  .sold span { position: absolute; top: -48px; left: 2px; transform: rotate(-45deg); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .04em; }
+  .save { position: absolute; left: 16px; right: 16px; bottom: 76px; height: 48px; border-radius: 8px; background: var(--primary); color: var(--on-primary); font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 4px 8px rgba(0,0,0,.2); }
+  .tabs { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; border-top: 1px solid var(--hairline); background: var(--canvas); display: flex; padding-top: 8px; }
+  .tabs div { flex: 1; text-align: center; font-size: 10px; font-weight: 600; color: var(--muted-soft); display: flex; flex-direction: column; align-items: center; gap: 3px; }
+  .tabs div.on { color: var(--ink); }
+</style>
+<style>/* Dark theme from DESIGN.md colors.dark (measured). */
+  :root{--primary:#DA3E50;--primary-tint:#3A2A2D;--canvas:#222222;--surface:#303030;--ink:#E5E5E5;--body:#E5E5E5;--muted:#B5B5B5;--muted-soft:#9A9A9A;--border:#575757;--hairline:#575757;--link:#33A0FF}
+</style>
+</head>
+<body>
+  <div class="search">
+    <div class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>スニーカー</div>
+    <span class="cancel">キャンセル</span>
+  </div>
+  <div class="head">
+    <h1>スニーカー の検索結果</h1>
+    <span class="sort"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg>おすすめ順</span>
+  </div>
+  <div class="tools">
+    <span class="check"><i></i>販売中のみ表示</span>
+    <span class="filter"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 6h16M7 12h10M10 18h4"/></svg>絞り込み</span>
+  </div>
+  <div class="chips">
+    <span class="chip">23.5</span><span class="chip on">24</span><span class="chip">24.5</span><span class="chip">25</span><span class="chip">26</span><span class="chip">ハイカット</span>
+  </div>
+  <div class="grid">
+    <div class="item" style="background:#EDE7DF">👟<span class="pill"><small>¥</small>3,200</span></div>
+    <div class="item" style="background:#DDE5EC">👟<span class="pill"><small>¥</small>5,800</span></div>
+    <div class="item" style="background:#E9E4EE">🥾<span class="sold"><span>SOLD</span></span><span class="pill"><small>¥</small>4,500</span></div>
+    <div class="item" style="background:#E4ECE3">👞<span class="pill"><small>¥</small>2,980</span></div>
+    <div class="item" style="background:#F1E6E1">👟<span class="pill"><small>¥</small>12,000</span></div>
+    <div class="item" style="background:#E6E6E6">🩴<span class="pill"><small>¥</small>900</span></div>
+    <div class="item" style="background:#E3E8F1">👟<span class="pill"><small>¥</small>7,400</span></div>
+    <div class="item" style="background:#EFE9DC">🥾<span class="pill"><small>¥</small>6,300</span></div>
+    <div class="item" style="background:#E8E1E6">👠<span class="pill"><small>¥</small>3,600</span></div>
+  </div>
+  <div class="save"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>この検索条件を保存する</div>
+  <nav class="tabs">
+    <div class="on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>ホーム</div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4"/></svg>お知らせ</div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>出品</div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>マイページ</div>
+  </nav>
+</body>
+</html>

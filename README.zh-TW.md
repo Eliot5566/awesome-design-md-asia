@@ -83,6 +83,7 @@
 
 - `DESIGN.md`：開頭是 YAML token（顏色、字體、圓角、間距、元件），接著是概覽、顏色、字體（含中日韓或各文字的排版規則）、版面（含電腦版版面）、陰影、形狀、動態、語氣、元件、該做與不該做、響應式、可直接使用的 Agent Prompt Guide、資料來源與量測方式，以及已知缺口。
 - `preview/screen.html` 和 `preview/desktop.html`：依照檔案做出的手機畫面（390 px）和電腦版網頁（1280 px），附 PNG。
+- `preview/screen-dark.html`：官網本身有深色主題的五個品牌（Toss、Mercari、note、Karrot、Carousell）附上深色手機畫面，數值都是實際量的。其他品牌的網站沒有深色主題，所以不自己編。
 - `preview/tokens.html`：把所有顏色、字級、圓角、間距和元件放在同一頁，直接從 YAML 產生，不會跟檔案對不上。
 - `README.md`：簡短說明和兩張範例畫面。
 

@@ -423,6 +423,7 @@ On mobile, filters move into a full-screen sheet behind "絞り込み", and the 
 - Other roles: `{colors.primary-pressed}` #E32B36, `{colors.primary-tint}` #FFDCDF, `{colors.primary-tint-soft}` #FEF5F7, `{colors.body}` #333333, `{colors.muted-soft}` #949494
 - Font: Hiragino Kaku Gothic ProN; see Typography for the full stack and any free substitute.
 - Corners: sm 4px, md 8px, pill-price 12px, sheet 16px, chip 18px, full 9999px
+- Dark mode (measured): `{colors.dark.primary}` #DA3E50, `{colors.dark.canvas}` #222222, `{colors.dark.surface}` #303030, `{colors.dark.on-surface}` #E5E5E5, `{colors.dark.border}` #575757, `{colors.dark.link}` #33A0FF
 
 ### Example Prompts
 

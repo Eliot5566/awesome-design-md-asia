@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: KKday-inspired desktop home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, tours and prices are fictional; gradients stand in for photos. -->
+<style>
+  :root{--t:#26BEC9;--tb:#1AB6C1;--tt:#138184;--tint:#F0FAFB;--ink:#212121;--sub:#727272;--chip:#F1F4F8;--bd:#D5D6DB;
+    --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--num:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .kw{display:flex;gap:8px;overflow:hidden;white-space:nowrap}.kw span{height:32px;padding:0 14px;border-radius:16px;background:var(--chip);color:var(--sub);font-size:14px;display:flex;align-items:center;flex:none}
+  .icons{display:flex;overflow:hidden}.icons div{flex:none;text-align:center;font-size:12px}.icons i{display:block;width:44px;height:44px;margin:0 auto 6px;border-radius:12px;font-style:normal;font-size:24px;line-height:44px}
+  .fc{display:flex;gap:8px;overflow:hidden}.fc span{height:38px;padding:0 14px;border:1px solid var(--bd);border-radius:8px;font-size:14px;display:flex;align-items:center;flex:none}
+  .fc span.on{border-color:var(--t);background:var(--tint);color:var(--tt)}
+  .card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .ph{position:relative}.ph u{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.85);border-radius:4px;font-size:12px;padding:3px 6px;text-decoration:none;box-shadow:0 2px 24px rgba(38,50,56,.12)}
+  .bd{padding:10px 12px 14px}
+  .ti{font-size:14px;font-weight:500;line-height:20px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .rt{font-size:14px;font-weight:500;margin-top:6px;display:flex;align-items:center;gap:4px}.rt b{color:var(--t);font-size:15px}.rt em{font-style:normal;font-size:12px;color:var(--sub);font-weight:400}
+  .pr{font-family:var(--num);font-size:16px;font-weight:700;margin-top:10px}.pr small{font-family:var(--font);font-size:14px;font-weight:500;margin-left:4px}
+  body{font-family:var(--font);color:var(--ink);background:#fff;width:1280px;height:800px;overflow:hidden;line-break:strict}
+  header{height:60px;display:flex;align-items:center;padding:0 63px;font-size:14px;color:var(--sub);gap:28px}
+  header .lg{font-size:26px;font-weight:700;color:var(--t);margin-right:auto}
+  header .ap{color:var(--tt)}
+  .nav{height:40px;display:flex;gap:30px;padding:0 106px;font-size:14px;align-items:center;border-bottom:1px solid #EEF0F3}
+  .hero{height:250px;background:linear-gradient(170deg,#7FC8E8 0%,#B9DDE8 45%,#D8B58E 75%,#8C6A4E 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+  .hero h1{color:#fff;font-size:48px;font-weight:600;line-height:58px;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+  .search{width:624px;height:64px;background:#fff;border:2px solid #E6E9ED;border-radius:32px;box-shadow:0 1px 4px rgba(38,50,56,.12);display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 26px;font-size:16px;color:#9C9DA0}
+  .search b{width:52px;height:40px;border-radius:20px;background:var(--tb);color:#fff;display:flex;align-items:center;justify-content:center}
+  .wrap{width:1140px;margin:0 auto}
+  h2{font-size:24px;font-weight:700;line-height:30px;margin:22px 0 12px}
+  .row{display:flex;gap:15px}
+  .row .card{width:274px}
+  .row .ph{height:120px}
+  .city div{width:370px;height:130px;border-radius:12px;position:relative}.city b{position:absolute;left:16px;top:14px;color:#fff;font-size:18px;font-weight:700;line-height:26px}
+</style>
+</head>
+<body>
+  <header><span class="lg">tripbean</span><span class="ap">📱 下載 App 享優惠</span><span>繁體中文 ▾</span><span>TWD ▾</span><span>🛒</span><span>登入/註冊</span></header>
+  <div class="nav"><span>📍 目的地</span><span>最新優惠</span><span>門票/體驗</span><span>機票+</span><span>eSIM/WiFi</span><span>交通</span><span>機場接送</span><span>日本鐵路</span><span>住宿</span><span>美食</span><span>郵輪</span></div>
+  <div class="hero"><h1>出發吧 去好玩的地方</h1><div class="search">日本esim<b>🔍</b></div></div>
+  <div class="wrap">
+    <h2>熱門行程推薦</h2>
+    <div class="row">
+      <div class="card"><div class="ph" style="background:linear-gradient(135deg,#9AD7E0,#4C8DB5)"><u>月中快閃限定</u></div><div class="bd"><div class="ti">沖繩美麗海水族館門票｜電子票免換票</div><div class="rt"><b>★</b>4.8<em>(1,204)</em></div><div class="pr">NT$ 560<small>起</small></div></div></div>
+      <div class="card"><div class="ph" style="background:linear-gradient(135deg,#CFE8C6,#6FAE7A)"></div><div class="bd"><div class="ti">日本 eSIM 每日 2GB 吃到飽｜即買即用</div><div class="rt"><b>★</b>4.9<em>(8,730)</em></div><div class="pr">NT$ 99<small>起</small></div></div></div>
+      <div class="card"><div class="ph" style="background:linear-gradient(135deg,#F5D7B8,#D98E63)"></div><div class="bd"><div class="ti">京都和服體驗一日方案｜含髮型設計</div><div class="rt"><b>★</b>4.6<em>(312)</em></div><div class="pr">NT$ 1,280<small>起</small></div></div></div>
+      <div class="card"><div class="ph" style="background:linear-gradient(135deg,#D9D2F2,#8C7DC9)"><u>歲末倒數</u></div><div class="bd"><div class="ti">釜山海雲台膠囊列車＋天空步道套票</div><div class="rt"><b>★</b>4.7<em>(926)</em></div><div class="pr">NT$ 845<small>起</small></div></div></div>
+    </div>
+    <h2>探索熱門城市</h2>
+    <div class="row city"><div style="background:linear-gradient(135deg,#F2B5A0,#B4566B)"><b>東京</b></div><div style="background:linear-gradient(135deg,#9FD3C7,#3E8E8C)"><b>沖繩</b></div><div style="background:linear-gradient(135deg,#C9C4E8,#6B62A8)"><b>首爾</b></div></div>
+  </div>
+</body>
+</html>

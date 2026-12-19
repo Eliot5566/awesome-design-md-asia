@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>「スニーカー」の検索結果 | ふりまる</title>
+<style>
+  :root {
+    --brand: #ff4f5a;
+    --brand-ink: #e23744;
+    --brand-soft: #fff0f1;
+    --ink: #1d1d1f;
+    --ink-2: #4a4a50;
+    --ink-3: #8a8a92;
+    --line: #ececef;
+    --bg: #f6f6f8;
+    --card: #ffffff;
+    --sold: #2b2b30;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #e9e9ee; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+      "Noto Sans JP", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  [hidden] { display: none !important; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  button:focus-visible, a:focus-visible, input:focus-visible {
+    outline: 2px solid var(--brand); outline-offset: 2px;
+  }
+
+  .phone {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    height: 100vh;
+    max-height: 844px;
+    margin: 0 auto;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  @media (min-width: 430px) and (min-height: 880px) {
+    body { padding: 18px 0; }
+    .phone { height: 844px; border-radius: 44px; box-shadow: 0 30px 60px -20px rgba(20,20,40,.35), 0 0 0 10px #111, 0 0 0 11px #333; }
+  }
+
+  /* ---------- status bar ---------- */
+  .status {
+    height: 47px; flex: none;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 6px 28px 0 34px;
+    background: #fff;
+    font-size: 16px; font-weight: 600; letter-spacing: -.2px;
+  }
+  .status-icons { display: flex; gap: 6px; align-items: center; }
+  .status svg { display: block; }
+
+  /* ---------- header ---------- */
+  header.top {
+    background: #fff;
+    padding: 6px 12px 0;
+    flex: none;
+    position: relative;
+    z-index: 2;
+  }
+  .search-row { display: flex; align-items: center; gap: 6px; }
+  .icon-btn {
+    width: 38px; height: 38px; border-radius: 50%;
+    display: grid; place-items: center; flex: none;
+    color: var(--ink);
+  }
+  .icon-btn:active { background: #f1f1f4; }
+  .search {
+    flex: 1; min-width: 0; height: 40px;
+    display: flex; align-items: center; gap: 8px;
+    padding: 0 8px 0 12px;
+    border-radius: 999px;
+    background: #f1f1f4;
+  }
+  .search input {
+    flex: 1; min-width: 0; border: 0; background: transparent;
+    font: inherit; font-size: 15px; font-weight: 600; color: var(--ink);
+    outline: none;
+  }
+  .search .clear {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: #c6c6cc; color: #fff; display: grid; place-items: center;
+  }
+  .save-search {
+    display: flex; flex-direction: column; align-items: center; gap: 1px;
+    font-size: 9.5px; font-weight: 600; color: var(--ink-2);
+    width: 44px; flex: none;
+  }
+  .save-search.on { color: var(--brand); }
+
+  /* tabs */
+  .tabs { display: flex; margin-top: 8px; border-bottom: 1px solid var(--line); }
+  .tab {
+    flex: 1; padding: 10px 0 11px;
+    font-size: 14px; font-weight: 600; color: var(--ink-3);
+    position: relative; text-align: center;
+  }
+  .tab[aria-selected="true"] { color: var(--ink); }
+  .tab[aria-selected="true"]::after {
+    content: ""; position: absolute; left: 22%; right: 22%; bottom: -1px;
+    height: 3px; border-radius: 3px 3px 0 0; background: var(--brand);
+  }
+
+  /* ---------- scroll area ---------- */
+  main {
+    flex: 1; overflow-y: auto; overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  main::-webkit-scrollbar { display: none; }
+
+  /* filter bar */
+  .filterbar {
+    position: sticky; top: 0; z-index: 1;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 0 10px 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .filter-btn {
+    flex: none; height: 34px; padding: 0 12px 0 10px;
+    border-radius: 999px;
+    background: var(--ink); color: #fff;
+    display: flex; align-items: center; gap: 6px;
+    font-size: 13px; font-weight: 700;
+    position: relative;
+  }
+  .filter-btn .badge {
+    min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px;
+    background: var(--brand); color: #fff;
+    font-size: 11px; font-weight: 800; display: grid; place-items: center;
+  }
+  .divider { width: 1px; height: 22px; background: var(--line); flex: none; }
+  .chips {
+    display: flex; gap: 6px; overflow-x: auto; padding-right: 12px;
+    scrollbar-width: none; flex: 1; min-width: 0;
+    mask-image: linear-gradient(90deg, #000 88%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; height: 34px; padding: 0 13px;
+    border-radius: 999px; border: 1px solid #dcdce1; background: #fff;
+    font-size: 13px; font-weight: 600; color: var(--ink-2);
+    display: flex; align-items: center; gap: 4px;
+    font-variant-numeric: tabular-nums;
+    transition: background .15s, border-color .15s, color .15s;
+  }
+  .chip .unit { font-size: 10.5px; font-weight: 600; opacity: .7; }
+  .chip[aria-pressed="true"] {
+    background: var(--brand-soft); border-color: var(--brand); color: var(--brand-ink);
+  }
+  .chip[aria-pressed="true"]::before {
+    content: ""; width: 12px; height: 12px; margin-left: -3px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+
+  /* meta row */
+  .meta {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 14px 8px;
+  }
+  .count { font-size: 12.5px; color: var(--ink-3); }
+  .count b { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .meta-actions { display: flex; align-items: center; gap: 4px; }
+  .sort {
+    display: flex; align-items: center; gap: 3px;
+    font-size: 12.5px; font-weight: 600; color: var(--ink-2);
+    padding: 6px 4px;
+  }
+  .toggle-sold {
+    display: flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 600; color: var(--ink-2);
+    padding: 6px 2px 6px 8px;
+  }
+  .switch {
+    width: 30px; height: 18px; border-radius: 9px; background: #d3d3d8;
+    position: relative; transition: background .2s;
+  }
+  .switch::after {
+    content: ""; position: absolute; top: 2px; left: 2px;
+    width: 14px; height: 14px; border-radius: 50%; background: #fff;
+    box-shadow: 0 1px 2px rgba(0,0,0,.2); transition: transform .2s;
+  }
+  .toggle-sold[aria-pressed="true"] .switch { background: var(--brand); }
+  .toggle-sold[aria-pressed="true"] .switch::after { transform: translateX(12px); }
+
+  /* ---------- grid ---------- */
+  .grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 3px; padding: 0 3px;
+  }
+  .item {
+    position: relative; display: block; text-align: left;
+    background: var(--card);
+    overflow: hidden;
+    animation: rise .45s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .item:nth-child(1) { border-top-left-radius: var(--radius); }
+  .item:nth-child(3) { border-top-right-radius: var(--radius); }
+  .thumb {
+    position: relative; aspect-ratio: 1 / 1;
+    display: grid; place-items: center;
+    background: var(--tint, #f2f2f5);
+    overflow: hidden;
+  }
+  .thumb::before {
+    /* soft studio light */
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 80% at 30% 18%, rgba(255,255,255,.75), transparent 60%),
+      radial-gradient(70% 30% at 50% 82%, rgba(0,0,0,.10), transparent 70%);
+  }
+  .emoji {
+    position: relative;
+    font-size: 58px; line-height: 1;
+    transform: rotate(var(--rot, -8deg));
+    filter: drop-shadow(0 6px 6px rgba(0,0,0,.14));
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    transition: transform .25s ease;
+  }
+  .item:active .emoji { transform: rotate(var(--rot, -8deg)) scale(.94); }
+  .price {
+    position: absolute; left: 0; bottom: 8px;
+    padding: 3px 8px 3px 6px;
+    background: rgba(29,29,31,.78);
+    color: #fff;
+    border-radius: 0 999px 999px 0;
+    font-size: 13px; font-weight: 700; letter-spacing: -.2px;
+    font-variant-numeric: tabular-nums;
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  }
+  .price small { font-size: 10px; font-weight: 700; margin-right: 1px; }
+  .like {
+    position: absolute; top: 6px; right: 6px;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: rgba(255,255,255,.88);
+    display: grid; place-items: center; color: var(--ink-2);
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .like[aria-pressed="true"] { color: var(--brand); }
+  .like[aria-pressed="true"] svg path { fill: currentColor; }
+  .like.pop { animation: pop .35s ease; }
+  .tag {
+    position: absolute; top: 6px; left: 6px;
+    font-size: 9.5px; font-weight: 800; letter-spacing: .3px;
+    padding: 3px 6px; border-radius: 6px;
+    background: #fff; color: var(--ink);
+  }
+  .tag.new { background: #1e7bff; color: #fff; }
+  .tag.ship { background: #fff; color: #0a8f5a; }
+
+  .sold-band {
+    position: absolute; top: 0; left: 0; width: 76px; height: 76px; overflow: hidden;
+    pointer-events: none;
+  }
+  .sold-band span {
+    position: absolute; top: 14px; left: -24px; width: 100px;
+    transform: rotate(-45deg);
+    background: var(--brand); color: #fff; text-align: center;
+    font-size: 10px; font-weight: 900; letter-spacing: 1.5px; padding: 3px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,.18);
+  }
+  .item.sold .thumb { filter: saturate(.55); }
+  .item.hidden { display: none; }
+
+  .info { padding: 7px 8px 9px; }
+  .name {
+    font-size: 11.5px; line-height: 1.35; color: var(--ink);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    min-height: calc(11.5px * 1.35 * 2);
+  }
+  .sub {
+    margin-top: 4px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 10.5px; color: var(--ink-3);
+  }
+  .size-pill {
+    font-weight: 700; color: var(--ink-2);
+    background: #f1f1f4; border-radius: 4px; padding: 1px 5px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .end {
+    text-align: center; padding: 22px 0 28px;
+    font-size: 12px; color: var(--ink-3);
+  }
+  .end button {
+    margin-top: 10px; height: 38px; padding: 0 22px; border-radius: 999px;
+    border: 1px solid #d8d8de; background: #fff; font-size: 13px; font-weight: 700; color: var(--ink-2);
+  }
+  .empty {
+    display: none; text-align: center; padding: 48px 24px; color: var(--ink-3); font-size: 13px;
+  }
+  .empty .big { font-size: 44px; margin-bottom: 10px; }
+
+  /* ---------- bottom nav ---------- */
+  nav.bottom {
+    flex: none; height: 84px;
+    background: rgba(255,255,255,.96);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid var(--line);
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    padding: 7px 4px 0;
+    position: relative; z-index: 2;
+  }
+  .nav-item {
+    display: flex; flex-direction: column; align-items: center; gap: 3px;
+    font-size: 10px; font-weight: 600; color: var(--ink-3);
+    position: relative;
+  }
+  .nav-item[aria-current="page"] { color: var(--ink); }
+  .nav-item .dot {
+    position: absolute; top: -1px; left: calc(50% + 7px);
+    min-width: 16px; height: 16px; border-radius: 8px; padding: 0 4px;
+    background: var(--brand); color: #fff; font-size: 9.5px; font-weight: 800;
+    display: grid; place-items: center; border: 2px solid #fff;
+  }
+.nav-item.sell { color: var(--brand-ink); }
+  .sell-ic {
+    width: 40px; height: 28px; border-radius: 10px; margin-bottom: -1px;
+    background: var(--brand); color: #fff; display: grid; place-items: center;
+    box-shadow: 0 6px 12px -4px rgba(255,79,90,.6);
+  }
+  .nav-item.sell:active .sell-ic { transform: scale(.94); }
+  .home-indicator {
+    position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
+    width: 134px; height: 5px; border-radius: 3px; background: var(--ink);
+  }
+
+  /* ---------- filter sheet ---------- */
+  .scrim {
+    position: absolute; inset: 0; background: rgba(10,10,20,.42); z-index: 10;
+    opacity: 0; pointer-events: none; transition: opacity .25s;
+  }
+  .sheet {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 11;
+    background: #fff; border-radius: 20px 20px 0 0;
+    padding: 8px 18px 30px;
+    transform: translateY(100%); transition: transform .32s cubic-bezier(.2,.8,.2,1);
+  }
+  .sheet-open .scrim { opacity: 1; pointer-events: auto; }
+  .sheet-open .sheet { transform: translateY(0); }
+  .grabber { width: 38px; height: 5px; border-radius: 3px; background: #d6d6db; margin: 0 auto 12px; }
+  .sheet h2 { font-size: 17px; font-weight: 800; display: flex; justify-content: space-between; align-items: center; }
+  .sheet h2 button { font-size: 13px; font-weight: 700; color: var(--brand); }
+  .sheet h3 { font-size: 12.5px; font-weight: 700; color: var(--ink-3); margin: 18px 0 8px; }
+  .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .opts .chip { height: 32px; }
+  .price-range { display: flex; align-items: center; gap: 8px; }
+  .price-range label {
+    flex: 1; min-width: 0; height: 40px; border-radius: 10px; background: #f1f1f4;
+    display: flex; align-items: center; padding: 0 12px; gap: 4px; font-size: 13px; color: var(--ink-3);
+  }
+  .price-range input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; color: var(--ink); font-weight: 700; outline: none; }
+  .apply {
+    margin-top: 22px; width: 100%; height: 48px; border-radius: 12px;
+    background: var(--brand); color: #fff; font-size: 15px; font-weight: 800;
+  }
+
+  .toast {
+    position: absolute; left: 50%; bottom: 100px; z-index: 12;
+    transform: translate(-50%, 10px); opacity: 0;
+    background: rgba(29,29,31,.92); color: #fff;
+    font-size: 12.5px; font-weight: 600; padding: 9px 14px; border-radius: 999px;
+    white-space: nowrap; pointer-events: none;
+    transition: opacity .2s, transform .2s;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.25); } 100% { transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="phone" id="phone">
+
+  <!-- status bar -->
+  <div class="status" aria-hidden="true">
+    <span>9:41</span>
+    <span class="status-icons">
+      <svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#1d1d1f"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="#1d1d1f"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#1d1d1f"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#1d1d1f"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.4c2.3 0 4.4.9 6 2.4l1.1-1.2A10 10 0 0 0 8 .8 10 10 0 0 0 .9 3.6L2 4.8a8.4 8.4 0 0 1 6-2.4zm0 3.3c1.4 0 2.7.5 3.7 1.4l1.1-1.2A7 7 0 0 0 8 4.1 7 7 0 0 0 3.2 5.9l1.1 1.2c1-.9 2.3-1.4 3.7-1.4zm0 3.3c.6 0 1.1.2 1.5.6L8 11.2 6.5 9.6c.4-.4.9-.6 1.5-.6z" fill="#1d1d1f"/></svg>
+      <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="22" height="12" rx="3.5" fill="none" stroke="#1d1d1f" opacity=".4"/><rect x="2" y="2" width="17" height="9" rx="2" fill="#1d1d1f"/><path d="M24 4.5v4c.8-.3 1.4-1.1 1.4-2s-.6-1.7-1.4-2z" fill="#1d1d1f" opacity=".45"/></svg>
+    </span>
+  </div>
+
+  <!-- header -->
+  <header class="top">
+    <div class="search-row">
+      <button class="icon-btn" aria-label="戻る">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8a8a92" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="q" type="search" value="スニーカー" aria-label="検索キーワード" enterkeyhint="search">
+        <button class="clear" type="button" aria-label="キーワードを消去" id="clearQ">
+          <svg width="10" height="10" viewBox="0 0 10 10" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M2 2l6 6M8 2L2 8"/></svg>
+        </button>
+      </label>
+      <button class="save-search" id="saveSearch" aria-pressed="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>
+        保存
+      </button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true">すべて</button>
+      <button class="tab" role="tab" aria-selected="false">ショップ</button>
+      <button class="tab" role="tab" aria-selected="false">おすすめ</button>
+    </div>
+  </header>
+
+  <main id="scroller">
+    <!-- filter + size chips -->
+    <div class="filterbar">
+      <button class="filter-btn" id="openFilter" aria-haspopup="dialog">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>
+        絞り込み
+        <span class="badge" id="filterCount" hidden>0</span>
+      </button>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="chips" id="sizeChips" role="group" aria-label="サイズ">
+        <button class="chip" data-size="all" aria-pressed="true">すべて</button>
+        <button class="chip" data-size="23.5" aria-pressed="false">23.5<span class="unit">cm</span></button>
+        <button class="chip" data-size="24.5" aria-pressed="false">24.5<span class="unit">cm</span></button>
+        <button class="chip" data-size="25.5" aria-pressed="false">25.5<span class="unit">cm</span></button>
+        <button class="chip" data-size="26.5" aria-pressed="false">26.5<span class="unit">cm</span></button>
+        <button class="chip" data-size="27.5" aria-pressed="false">27.5<span class="unit">cm</span></button>
+        <button class="chip" data-size="28.5" aria-pressed="false">28.5<span class="unit">cm</span></button>
+      </div>
+    </div>
+
+    <div class="meta">
+      <p class="count" id="count"><b>12,486</b> 件</p>
+      <div class="meta-actions">
+        <button class="toggle-sold" id="toggleSold" aria-pressed="false">
+          販売中のみ <span class="switch" aria-hidden="true"></span>
+        </button>
+        <button class="sort" id="sortBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3.5 16.5L7 20l3.5-3.5M17 20V4M13.5 7.5L17 4l3.5 3.5"/></svg>
+          <span id="sortLabel">おすすめ順</span>
+        </button>
+      </div>
+    </div>
+
+    <section class="grid" id="grid" aria-label="検索結果"></section>
+    <div class="empty" id="empty"><div class="big">👟</div>条件に合う商品が見つかりませんでした<br>サイズや絞り込みを変えてみてください</div>
+
+    <div class="end">
+      これ以上の商品を見るには<br>
+      <button type="button" id="moreBtn">もっと見る</button>
+    </div>
+  </main>
+
+
+  <nav class="bottom" aria-label="メインメニュー">
+    <button class="nav-item">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 10.5L12 4l8 6.5V20h-5v-5.5H9V20H4z"/></svg>ホーム
+    </button>
+    <button class="nav-item" aria-current="page">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>さがす
+    </button>
+    <button class="nav-item sell" id="sellBtn">
+      <span class="sell-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 6v12M6 12h12"/></svg></span>出品
+    </button>
+    <button class="nav-item">
+      <span class="dot">3</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9z"/><path d="M10 19a2 2 0 0 0 4 0" stroke-linecap="round"/></svg>お知らせ
+    </button>
+    <button class="nav-item">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5" stroke-linecap="round"/></svg>マイページ
+    </button>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </nav>
+
+  <!-- filter sheet -->
+  <div class="scrim" id="scrim"></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" id="sheet">
+    <div class="grabber"></div>
+    <h2><span id="sheetTitle">絞り込み</span><button type="button" id="resetFilter">リセット</button></h2>
+    <h3>商品の状態</h3>
+    <div class="opts" data-group="cond">
+      <button class="chip" data-v="新品" aria-pressed="false">新品・未使用</button>
+      <button class="chip" data-v="美品" aria-pressed="false">目立った傷なし</button>
+      <button class="chip" data-v="中古" aria-pressed="false">やや傷あり</button>
+    </div>
+    <h3>配送料</h3>
+    <div class="opts" data-group="ship">
+      <button class="chip" data-v="free" aria-pressed="false">送料込み</button>
+    </div>
+    <h3>価格</h3>
+    <div class="price-range">
+      <label>¥<input id="minP" inputmode="numeric" placeholder="下限"></label>
+      <span style="color:var(--ink-3)">〜</span>
+      <label>¥<input id="maxP" inputmode="numeric" placeholder="上限"></label>
+    </div>
+    <button class="apply" id="applyFilter">この条件で検索</button>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+  const items = [
+    { e: "👟", name: "ランナーズ エアクッション ホワイト×グレー", size: "26.5", price: 8800,  likes: 24, tint: "#e9eef6", rot: -10, cond: "美品", ship: true,  tag: "送料込み" },
+    { e: "🥿", name: "レザースリッポン ブラウン 本革",              size: "24.5", price: 3200,  likes: 7,  tint: "#f4ece3", rot: -4,  cond: "中古", ship: false },
+    { e: "👟", name: "限定カラー ハイカット ネオンピンク",          size: "27.5", price: 21500, likes: 128,tint: "#fbe7ec", rot: 6,   cond: "新品", ship: true,  tag: "NEW", sold: true },
+    { e: "🥾", name: "トレッキングブーツ 防水 ゴアテックス風",      size: "25.5", price: 6400,  likes: 15, tint: "#ece9e1", rot: -8,  cond: "美品", ship: true },
+    { e: "👟", name: "ローカット キャンバス 定番 オフホワイト",     size: "23.5", price: 2480,  likes: 41, tint: "#f1f3e6", rot: -12, cond: "中古", ship: true,  tag: "送料込み" },
+    { e: "🩰", name: "バレエシューズ風 フラット スニーカー",        size: "23.5", price: 1980,  likes: 9,  tint: "#f8e9f0", rot: 4,   cond: "美品", ship: false },
+    { e: "👟", name: "厚底ダッドスニーカー 2024モデル 箱付き",      size: "26.5", price: 12900, likes: 63, tint: "#e6eef0", rot: -6,  cond: "新品", ship: true,  tag: "NEW" },
+    { e: "🥾", name: "ワークブーツ イエローヌバック 7ホール",       size: "28.5", price: 15800, likes: 52, tint: "#f6efdc", rot: 8,   cond: "美品", ship: true,  sold: true },
+    { e: "👟", name: "スポーツ ジョギング 軽量メッシュ ブルー",     size: "25.5", price: 4300,  likes: 18, tint: "#e4ecfa", rot: -14, cond: "中古", ship: true },
+  ];
+
+  const state = { size: "all", onlyOnSale: false, cond: new Set(), freeShip: false, min: null, max: null, sort: 0 };
+  const sorts = ["おすすめ順", "価格の安い順", "価格の高い順", "いいね！順"];
+  const liked = new Set();
+
+  const $ = (s) => document.querySelector(s);
+  const grid = $("#grid");
+  const yen = (n) => n.toLocaleString("ja-JP");
+
+  const heart = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg>';
+
+  function render() {
+    let list = items.map((it, i) => ({ ...it, i })).filter((it) =>
+      (state.size === "all" || it.size === state.size) &&
+      (!state.onlyOnSale || !it.sold) &&
+      (state.cond.size === 0 || state.cond.has(it.cond)) &&
+      (!state.freeShip || it.ship) &&
+      (state.min == null || it.price >= state.min) &&
+      (state.max == null || it.price <= state.max)
+    );
+    if (state.sort === 1) list.sort((a, b) => a.price - b.price);
+    if (state.sort === 2) list.sort((a, b) => b.price - a.price);
+    if (state.sort === 3) list.sort((a, b) => b.likes - a.likes);
+
+    grid.innerHTML = list.map((it, n) => {
+      const tag = it.tag === "NEW" ? '<span class="tag new">NEW</span>'
+                : it.tag ? `<span class="tag ship">${it.tag}</span>` : "";
+      const isLiked = liked.has(it.i);
+      return `
+      <a href="#" class="item${it.sold ? " sold" : ""}" style="animation-delay:${n * 40}ms" aria-label="${it.name} ${yen(it.price)}円${it.sold ? " 売り切れ" : ""}">
+        <div class="thumb" style="--tint:${it.tint};--rot:${it.rot}deg">
+          <span class="emoji" aria-hidden="true">${it.e}</span>
+          ${it.sold ? '<span class="sold-band"><span>SOLD</span></span>' : tag}
+          <button class="like" type="button" data-i="${it.i}" aria-pressed="${isLiked}" aria-label="いいね">${heart}</button>
+          <span class="price"><small>¥</small>${yen(it.price)}</span>
+        </div>
+        <div class="info">
+          <p class="name">${it.name}</p>
+          <p class="sub"><span class="size-pill">${it.size}cm</span><span>♡ ${it.likes + (isLiked ? 1 : 0)}</span></p>
+        </div>
+      </a>`;
+    }).join("");
+
+    $("#empty").style.display = list.length ? "none" : "block";
+    const total = state.size === "all" && !state.onlyOnSale && activeFilters() === 0
+      ? 12486 : Math.max(list.length, Math.round(12486 / (state.size === "all" ? 2 : 7) / (activeFilters() + 1) / (state.onlyOnSale ? 1.6 : 1)));
+    $("#count").innerHTML = `<b>${yen(total)}</b> 件`;
+  }
+
+  function activeFilters() {
+    return state.cond.size + (state.freeShip ? 1 : 0) + (state.min != null || state.max != null ? 1 : 0);
+  }
+
+  let toastTimer;
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 1600);
+  }
+
+  // size chips
+  $("#sizeChips").addEventListener("click", (e) => {
+    const chip = e.target.closest(".chip"); if (!chip) return;
+    state.size = chip.dataset.size;
+    document.querySelectorAll("#sizeChips .chip").forEach((c) => c.setAttribute("aria-pressed", c === chip));
+    chip.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" });
+    render();
+  });
+
+  // likes & item clicks
+  grid.addEventListener("click", (e) => {
+    const like = e.target.closest(".like");
+    e.preventDefault();
+    if (like) {
+      const i = +like.dataset.i;
+      liked.has(i) ? liked.delete(i) : liked.add(i);
+      const on = liked.has(i);
+      like.setAttribute("aria-pressed", on);
+      like.classList.remove("pop"); void like.offsetWidth; like.classList.add("pop");
+      const cnt = like.closest(".item").querySelector(".sub span:last-child");
+      cnt.textContent = "♡ " + (items[i].likes + (on ? 1 : 0));
+      toast(on ? "いいね！しました" : "いいね！を取り消しました");
+      return;
+    }
+    if (e.target.closest(".item")) toast("商品ページはデモでは開けません");
+  });
+
+  $("#toggleSold").addEventListener("click", (e) => {
+    state.onlyOnSale = !state.onlyOnSale;
+    e.currentTarget.setAttribute("aria-pressed", state.onlyOnSale);
+    render();
+  });
+
+  $("#sortBtn").addEventListener("click", () => {
+    state.sort = (state.sort + 1) % sorts.length;
+    $("#sortLabel").textContent = sorts[state.sort];
+    render();
+  });
+
+  $("#saveSearch").addEventListener("click", (e) => {
+    const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+    e.currentTarget.setAttribute("aria-pressed", on);
+    e.currentTarget.classList.toggle("on", on);
+    e.currentTarget.querySelector("path").setAttribute("fill", on ? "currentColor" : "none");
+    toast(on ? "この検索条件を保存しました" : "保存を解除しました");
+  });
+
+  $("#clearQ").addEventListener("click", () => { $("#q").value = ""; $("#q").focus(); });
+  $("#moreBtn").addEventListener("click", () => toast("デモのため表示は9件までです"));
+  $("#sellBtn").addEventListener("click", () => toast("出品画面はデモでは開けません"));
+
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((x) => x.setAttribute("aria-selected", x === t));
+  }));
+
+  // filter sheet
+  const phone = $("#phone");
+  const openSheet = () => { phone.classList.add("sheet-open"); $("#applyFilter").focus({ preventScroll: true }); };
+  const closeSheet = () => { phone.classList.remove("sheet-open"); $("#openFilter").focus({ preventScroll: true }); };
+  $("#openFilter").addEventListener("click", openSheet);
+  $("#scrim").addEventListener("click", closeSheet);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && phone.classList.contains("sheet-open")) closeSheet(); });
+
+  $("#sheet").addEventListener("click", (e) => {
+    const chip = e.target.closest(".opts .chip"); if (!chip) return;
+    chip.setAttribute("aria-pressed", chip.getAttribute("aria-pressed") !== "true");
+  });
+
+  $("#resetFilter").addEventListener("click", () => {
+    document.querySelectorAll("#sheet .chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+    $("#minP").value = ""; $("#maxP").value = "";
+  });
+
+  $("#applyFilter").addEventListener("click", () => {
+    state.cond = new Set([...document.querySelectorAll('[data-group="cond"] .chip[aria-pressed="true"]')].map((c) => c.dataset.v));
+    state.freeShip = !!document.querySelector('[data-group="ship"] .chip[aria-pressed="true"]');
+    const num = (v) => { const n = parseInt(String(v).replace(/[^\d]/g, ""), 10); return Number.isFinite(n) ? n : null; };
+    state.min = num($("#minP").value); state.max = num($("#maxP").value);
+    const n = activeFilters();
+    const badge = $("#filterCount");
+    badge.hidden = n === 0; badge.textContent = n;
+    closeSheet();
+    render();
+  });
+
+  render();
+</script>
+</body>
+</html>

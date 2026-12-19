@@ -1,6 +1,6 @@
 # Demo prompts
 
-These prompts describe the sample screens in `design-md/*/preview/`. To make a fair before-and-after comparison, run each prompt twice in a fresh agent session: once with no DESIGN.md in the project, once with the brand's DESIGN.md and the matching `typography/` file in the project root. Keep the agent, model and viewport (390 x 844) the same.
+The Toss, Mercari and momo prompts were run this way for `docs/comparison.png`: six fresh agents, three without any DESIGN.md and three with the brand file and its typography file, each limited to its own folder. These prompts also describe the sample screens in `design-md/*/preview/`. To make a fair before-and-after comparison, run each prompt twice in a fresh agent session: once with no DESIGN.md in the project, once with the brand's DESIGN.md and the matching `typography/` file in the project root. Keep the agent, model and viewport (390 x 844) the same.
 
 ## LINE (Traditional Chinese)
 

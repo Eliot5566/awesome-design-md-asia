@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#ffffff">
+<title>송금 · 금액 입력</title>
+<style>
+  :root{
+    --bg:#ffffff;
+    --ink:#191f28;
+    --ink-2:#4e5968;
+    --ink-3:#8b95a1;
+    --ink-4:#b0b8c1;
+    --line:#f2f4f6;
+    --chip:#f2f4f6;
+    --blue:#3182f6;
+    --blue-press:#1b64da;
+    --blue-soft:#e8f3ff;
+    --red:#f04452;
+    --ease:cubic-bezier(.2,.8,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%;background:#e9ecef}
+  body{
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    display:flex;justify-content:center;align-items:center;
+    font-feature-settings:"tnum";
+  }
+  .phone{
+    width:390px;height:844px;max-width:100vw;max-height:100vh;
+    background:var(--bg);position:relative;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  @media (min-width:430px){ .phone{border-radius:44px;box-shadow:0 30px 80px rgba(25,31,40,.18)} }
+
+  /* status bar */
+  .status{height:47px;flex:none;display:flex;align-items:flex-end;justify-content:space-between;padding:0 28px 6px 34px;font-size:16px;font-weight:600;letter-spacing:-.2px}
+  .status .icons{display:flex;gap:6px;align-items:center}
+
+  /* nav */
+  .nav{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 8px}
+  .icon-btn{width:44px;height:44px;border:0;background:none;border-radius:12px;display:grid;place-items:center;color:var(--ink);cursor:pointer}
+  .icon-btn:active{background:var(--line)}
+
+  /* content */
+  .content{flex:1;padding:12px 24px 0;display:flex;flex-direction:column;min-height:0}
+  .recipient{display:flex;align-items:center;gap:12px}
+  .avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(140deg,#ffb4a2,#f6799a);color:#fff;font-weight:700;font-size:16px;display:grid;place-items:center;flex:none}
+  .to-name{font-size:22px;font-weight:700;letter-spacing:-.5px;line-height:1.35}
+  .to-acct{font-size:14px;color:var(--ink-3);margin-top:2px;letter-spacing:-.2px}
+
+  .amount-wrap{margin-top:40px;min-height:116px}
+  .amount{
+    font-size:34px;font-weight:700;letter-spacing:-1px;line-height:1.25;
+    display:flex;align-items:baseline;gap:2px;white-space:nowrap;
+    transition:font-size .2s var(--ease), color .2s;
+  }
+  .amount.placeholder{color:var(--ink-4)}
+  .amount.over{color:var(--red)}
+  .amount .caret{width:2px;height:34px;background:var(--blue);border-radius:1px;align-self:center;margin-left:3px;animation:blink 1.05s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .amount.shake{animation:shake .38s var(--ease)}
+  @keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+
+  .sub{margin-top:8px;font-size:15px;color:var(--ink-3);letter-spacing:-.2px;min-height:22px;transition:color .2s}
+  .sub.err{color:var(--red)}
+
+  .source{
+    margin-top:auto;margin-bottom:12px;
+    display:flex;align-items:center;gap:10px;
+    padding:14px 16px;border-radius:16px;background:#f9fafb;border:0;width:100%;text-align:left;cursor:pointer;font:inherit;color:inherit
+  }
+  .source:active{background:var(--line)}
+  .bank{width:32px;height:32px;border-radius:10px;background:var(--blue);display:grid;place-items:center;flex:none}
+  .source .t1{font-size:14px;font-weight:600;letter-spacing:-.2px}
+  .source .t2{font-size:13px;color:var(--ink-3);margin-top:1px}
+  .source .grow{flex:1;min-width:0}
+
+  .chips{display:flex;gap:8px;padding:0 24px 12px;flex:none;overflow-x:auto;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;height:36px;padding:0 14px;border-radius:10px;border:0;background:var(--chip);color:var(--ink-2);font:inherit;font-size:14px;font-weight:600;letter-spacing:-.2px;cursor:pointer;transition:transform .12s var(--ease),background .12s}
+  .chip:active{transform:scale(.96);background:#e5e8eb}
+
+  /* keypad */
+  .keypad{flex:none;display:grid;grid-template-columns:repeat(3,1fr);padding:0 12px}
+  .key{
+    height:60px;border:0;background:none;font:inherit;font-size:26px;font-weight:500;color:var(--ink);
+    border-radius:16px;cursor:pointer;display:grid;place-items:center;position:relative;
+    transition:background .1s, transform .1s var(--ease);
+    user-select:none;-webkit-user-select:none;
+  }
+  .key:active,.key.pressed{background:var(--line);transform:scale(.94)}
+  .key.small{font-size:20px}
+
+  /* cta */
+  .cta-wrap{flex:none;padding:10px 20px 34px}
+  .cta{
+    width:100%;height:56px;border:0;border-radius:16px;background:var(--blue);color:#fff;
+    font:inherit;font-size:17px;font-weight:600;letter-spacing:-.3px;cursor:pointer;
+    transition:background .15s, opacity .2s, transform .12s var(--ease);
+  }
+  .cta:active:not(:disabled){background:var(--blue-press);transform:scale(.98)}
+  .cta:disabled{opacity:.35;cursor:default}
+
+  .home-ind{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:var(--ink)}
+
+  /* sheet */
+  .scrim{position:absolute;inset:0;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .25s}
+  .sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:24px 24px 0 0;padding:28px 24px 34px;transform:translateY(100%);transition:transform .32s var(--ease)}
+  .open .scrim{opacity:1;pointer-events:auto}
+  .open .sheet{transform:none}
+  .sheet h2{font-size:22px;font-weight:700;letter-spacing:-.5px;line-height:1.4}
+  .sheet h2 em{font-style:normal;color:var(--blue)}
+  .rows{margin:22px 0 26px;display:grid;gap:12px}
+  .row{display:flex;justify-content:space-between;font-size:15px;letter-spacing:-.2px}
+  .row span:first-child{color:var(--ink-3)}
+  .row span:last-child{font-weight:500}
+  .btns{display:flex;gap:8px}
+  .btns .cta.secondary{background:var(--chip);color:var(--ink-2);flex:0 0 35%}
+  .btns .cta.secondary:active{background:#e5e8eb}
+
+  .toast{position:absolute;left:50%;bottom:110px;transform:translate(-50%,12px);background:rgba(25,31,40,.92);color:#fff;font-size:14px;padding:12px 18px;border-radius:14px;opacity:0;transition:.25s var(--ease);pointer-events:none;white-space:nowrap}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<main class="phone" id="phone">
+  <div class="status" aria-hidden="true">
+    <span>9:41</span>
+    <span class="icons">
+      <svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#191f28"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="#191f28"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#191f28"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#191f28"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.5c2.3 0 4.4.9 6 2.4l1.2-1.3A10.4 10.4 0 0 0 8 .7C5.2.7 2.7 1.8.8 3.6L2 4.9a8.6 8.6 0 0 1 6-2.4Zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.3-1.3A6.6 6.6 0 0 0 8 4.3c-1.8 0-3.4.7-4.7 1.8l1.3 1.3c.9-.8 2.1-1.3 3.4-1.3Zm0 3.5c-.5 0-1 .2-1.3.6L8 11.5l1.3-1.3c-.3-.4-.8-.6-1.3-.6Z" fill="#191f28"/></svg>
+      <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" stroke="#191f28" opacity=".4" fill="none"/><rect x="2" y="2" width="19" height="9" rx="2" fill="#191f28"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" fill="#191f28" opacity=".4"/></svg>
+    </span>
+  </div>
+
+  <nav class="nav">
+    <button class="icon-btn" aria-label="뒤로가기">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="닫기">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <section class="content">
+    <div class="recipient">
+      <div class="avatar" aria-hidden="true">하</div>
+      <div>
+        <div class="to-name">김하늘님에게</div>
+        <div class="to-acct">한빛은행 302-8841-2207-11</div>
+      </div>
+    </div>
+
+    <div class="amount-wrap" aria-live="polite">
+      <div class="amount placeholder" id="amount"><span id="amountText">얼마나 보낼까요?</span></div>
+      <div class="sub" id="sub">수수료 없이 바로 보내요</div>
+    </div>
+
+    <button class="source" type="button" aria-label="출금 계좌 변경">
+      <span class="bank" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="grow">
+        <div class="t1">내 페이머니 통장에서</div>
+        <div class="t2">잔액 1,284,500원</div>
+      </span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m9 6 6 6-6 6" stroke="#b0b8c1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </section>
+
+  <div class="chips" role="group" aria-label="빠른 금액">
+    <button class="chip" data-add="10000">+1만</button>
+    <button class="chip" data-add="50000">+5만</button>
+    <button class="chip" data-add="100000">+10만</button>
+    <button class="chip" data-add="1000000">+100만</button>
+    <button class="chip" data-all>전액</button>
+  </div>
+
+  <div class="keypad" id="keypad">
+    <button class="key" data-k="1">1</button>
+    <button class="key" data-k="2">2</button>
+    <button class="key" data-k="3">3</button>
+    <button class="key" data-k="4">4</button>
+    <button class="key" data-k="5">5</button>
+    <button class="key" data-k="6">6</button>
+    <button class="key" data-k="7">7</button>
+    <button class="key" data-k="8">8</button>
+    <button class="key" data-k="9">9</button>
+    <button class="key small" data-k="00">00</button>
+    <button class="key" data-k="0">0</button>
+    <button class="key" data-k="del" aria-label="지우기">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7 6-7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m12 9.5 5 5m0-5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <div class="cta-wrap">
+    <button class="cta" id="next" disabled>다음</button>
+  </div>
+  <div class="home-ind" aria-hidden="true"></div>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="scrim" id="scrim"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h2 id="sheetTitle">김하늘님에게<br><em id="sheetAmt">0원</em>을 보낼까요?</h2>
+    <div class="rows">
+      <div class="row"><span>받는 계좌</span><span>한빛은행 302-8841-2207-11</span></div>
+      <div class="row"><span>출금 계좌</span><span>페이머니 통장</span></div>
+      <div class="row"><span>수수료</span><span>무료</span></div>
+    </div>
+    <div class="btns">
+      <button class="cta secondary" id="cancel">취소</button>
+      <button class="cta" id="send">보내기</button>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const BALANCE = 1284500;
+  const MAX_DIGITS = 10;
+  let value = '';
+
+  const amountEl = document.getElementById('amount');
+  const amountText = document.getElementById('amountText');
+  const sub = document.getElementById('sub');
+  const next = document.getElementById('next');
+  const phone = document.getElementById('phone');
+  const toast = document.getElementById('toast');
+
+  const fmt = n => n.toLocaleString('ko-KR');
+
+  function hangul(n){
+    if(!n) return '';
+    const units = [['조',1e12],['억',1e8],['만',1e4]];
+    let out = [], rest = n;
+    for(const [u,v] of units){
+      const q = Math.floor(rest / v);
+      if(q){ out.push(fmt(q) + u); rest -= q * v; }
+    }
+    if(rest) out.push(fmt(rest));
+    return out.join(' ') + '원';
+  }
+
+  function render(shake){
+    const n = Number(value || 0);
+    const over = n > BALANCE;
+    if(!n){
+      amountEl.className = 'amount placeholder';
+      amountText.textContent = '얼마나 보낼까요?';
+      amountEl.querySelector('.caret')?.remove();
+      sub.className = 'sub';
+      sub.textContent = '수수료 없이 바로 보내요';
+    } else {
+      amountEl.className = 'amount' + (over ? ' over' : '');
+      amountText.textContent = fmt(n) + '원';
+      if(!amountEl.querySelector('.caret')){
+        const c = document.createElement('span'); c.className = 'caret'; amountEl.appendChild(c);
+      }
+      const len = fmt(n).length;
+      amountEl.style.fontSize = len > 11 ? '28px' : len > 9 ? '31px' : '';
+      if(over){
+        sub.className = 'sub err';
+        sub.textContent = '잔액 ' + fmt(BALANCE) + '원까지 보낼 수 있어요';
+      } else {
+        sub.className = 'sub';
+        sub.textContent = hangul(n);
+      }
+    }
+    next.disabled = !n || over;
+    if(shake){
+      amountEl.classList.remove('shake'); void amountEl.offsetWidth; amountEl.classList.add('shake');
+      if(navigator.vibrate) navigator.vibrate(30);
+    }
+  }
+
+  function press(k){
+    const before = Number(value || 0);
+    if(k === 'del'){ value = value.slice(0, -1); }
+    else {
+      if(!value && (k === '0' || k === '00')) return;
+      const nv = (value + k).slice(0, MAX_DIGITS + 1);
+      if(nv.length > MAX_DIGITS){ render(true); return; }
+      value = nv;
+    }
+    const after = Number(value || 0);
+    render(after > BALANCE && before <= BALANCE);
+  }
+
+  document.getElementById('keypad').addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if(b) press(b.dataset.k);
+  });
+
+  // long-press delete clears
+  let holdT;
+  const delKey = document.querySelector('[data-k="del"]');
+  delKey.addEventListener('pointerdown', () => { holdT = setTimeout(() => { value = ''; render(); }, 550); });
+  ['pointerup','pointerleave','pointercancel'].forEach(ev => delKey.addEventListener(ev, () => clearTimeout(holdT)));
+
+  document.querySelector('.chips').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if(!b) return;
+    const before = Number(value || 0);
+    const n = b.hasAttribute('data-all') ? BALANCE : before + Number(b.dataset.add);
+    value = String(Math.min(n, 10 ** MAX_DIGITS - 1));
+    render(n > BALANCE && before <= BALANCE);
+  });
+
+  // physical keyboard
+  document.addEventListener('keydown', e => {
+    if(phone.classList.contains('open')){ if(e.key === 'Escape') close(); return; }
+    let k = null;
+    if(/^[0-9]$/.test(e.key)) k = e.key;
+    else if(e.key === 'Backspace') k = 'del';
+    else if(e.key === 'Enter' && !next.disabled){ open(); return; }
+    if(k === null) return;
+    const btn = document.querySelector(`[data-k="${k}"]`);
+    btn && btn.classList.add('pressed');
+    setTimeout(() => btn && btn.classList.remove('pressed'), 110);
+    press(k);
+  });
+
+  function showToast(msg){
+    toast.textContent = msg; toast.classList.add('show');
+    clearTimeout(showToast.t); showToast.t = setTimeout(() => toast.classList.remove('show'), 1800);
+  }
+  function open(){
+    document.getElementById('sheetAmt').textContent = fmt(Number(value)) + '원';
+    phone.classList.add('open');
+  }
+  function close(){ phone.classList.remove('open'); }
+
+  next.addEventListener('click', open);
+  document.getElementById('scrim').addEventListener('click', close);
+  document.getElementById('cancel').addEventListener('click', close);
+  document.getElementById('send').addEventListener('click', () => {
+    close(); showToast('김하늘님에게 ' + fmt(Number(value)) + '원을 보냈어요');
+    value = ''; render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

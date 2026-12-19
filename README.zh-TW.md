@@ -18,6 +18,12 @@
 
 ![依照同樣二十五份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
+## 有沒有 DESIGN.md 的差別
+
+![同一句提示，分別交給沒有和有 DESIGN.md 的全新代理：Toss、Mercari、momo](docs/comparison.png)
+
+同一句提示，每次都用全新的代理、沒有其他上下文（[提示詞](prompts/demo.md)、[HTML](docs/comparison/)）。沒有這份檔案時，代理已經做得出對的畫面類型，但品牌細節是用猜的：momo 變成橘紅色而不是桃紅色，Toss 轉帳畫面出現淺藍按鈕和彩色頭像，Mercari 的搜尋頁用了自己的分頁和標籤樣式。有了檔案，顏色、字級和元件形狀都照著實測數值。
+
 ## 為什麼做這個
 
 [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) 收集了很多知名品牌的 DESIGN.md，但幾乎都是歐美網站。亞洲消費型 App 的樣子不一樣：列表更密、只用一個強烈的品牌色、底部分頁列、價格標在商品照片上、促銷標籤，文字的斷行、標點、間距也各有規則。只學過歐美做法的代理很容易做錯。

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#E8381E">
+<title>嗨購 HiGo｜首頁</title>
+<style>
+  :root{
+    --brand:#E8381E;          /* 朱紅 */
+    --brand-deep:#B8220F;
+    --brand-soft:#FFEDE7;
+    --gold:#F6B73C;
+    --ink:#1D1A18;
+    --ink-2:#5C5652;
+    --ink-3:#9A938E;
+    --line:#EFEAE6;
+    --bg:#F6F3F0;
+    --card:#FFFFFF;
+    --radius:14px;
+    --font: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#2a2523}
+  body{font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased;
+    display:flex;justify-content:center;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  .num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+  /* ===== phone frame ===== */
+  .app{width:390px;height:844px;max-width:100vw;max-height:100vh;background:var(--bg);
+    position:relative;overflow:hidden;display:flex;flex-direction:column}
+  @media (min-width:430px){ body{align-items:center} .app{border-radius:44px;box-shadow:0 30px 80px rgba(0,0,0,.45)} }
+
+  /* ===== top area ===== */
+  .top{background:linear-gradient(170deg,#F04A22 0%,var(--brand) 45%,#D42B16 100%);color:#fff;
+    padding:0 16px 0;position:relative;z-index:2;flex:none}
+  .top::after{ /* subtle pattern */
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.10;
+    background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 1.4px);background-size:14px 14px}
+  .status{height:47px;display:flex;align-items:center;justify-content:space-between;
+    font-size:15px;font-weight:600;padding:0 14px 0 20px;position:relative;z-index:1}
+  .status .icons{display:flex;gap:6px;align-items:center}
+  .status svg{display:block}
+
+  .brandbar{display:flex;align-items:center;gap:10px;height:40px;position:relative;z-index:1}
+  .logo{display:flex;align-items:baseline;gap:6px;font-weight:900;letter-spacing:.02em}
+  .logo b{font-size:22px}
+  .logo i{font-style:normal;font-size:12px;font-weight:800;background:#fff;color:var(--brand);
+    padding:1px 6px;border-radius:6px;transform:translateY(-3px) rotate(-4deg);display:inline-block}
+  .brandbar .spacer{flex:1}
+  .ibtn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;position:relative}
+  .ibtn:active{background:rgba(255,255,255,.15)}
+  .badge{position:absolute;top:3px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;
+    background:var(--gold);color:#4a2a00;font-size:10.5px;font-weight:800;display:grid;place-items:center;
+    border:1.5px solid var(--brand)}
+
+  /* search */
+  .search{margin-top:6px;height:42px;background:#fff;border-radius:21px;display:flex;align-items:center;
+    padding:0 6px 0 14px;gap:8px;position:relative;z-index:1;box-shadow:0 4px 14px rgba(120,20,0,.25)}
+  .search .glass{flex:none;color:var(--ink-3)}
+  .search .hot{flex:none;font-size:11px;font-weight:800;color:#fff;background:linear-gradient(90deg,#FF6A3D,var(--brand));
+    padding:2px 6px;border-radius:5px;letter-spacing:.04em}
+  .kw-wrap{flex:1;height:20px;overflow:hidden;position:relative}
+  .kw-list{list-style:none;animation:roll 12s infinite}
+  .kw-list li{height:20px;line-height:20px;font-size:14.5px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @keyframes roll{
+    0%,22%{transform:translateY(0)} 25%,47%{transform:translateY(-20px)}
+    50%,72%{transform:translateY(-40px)} 75%,97%{transform:translateY(-60px)} 100%{transform:translateY(-80px)}
+  }
+  @media (prefers-reduced-motion:reduce){.kw-list{animation:none}}
+  .search .cam{flex:none;color:var(--ink-2);width:30px;height:30px;display:grid;place-items:center}
+  .search .go{flex:none;height:32px;padding:0 14px;border-radius:16px;background:var(--brand);color:#fff;font-size:14px;font-weight:700}
+
+  /* channel tabs */
+  .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:8px -16px 0;padding:0 10px;position:relative;z-index:1}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;padding:9px 10px 12px;font-size:15px;color:rgba(255,255,255,.82);position:relative;white-space:nowrap}
+  .tab.on{color:#fff;font-weight:800;font-size:16.5px}
+  .tab.on::after{content:"";position:absolute;left:50%;bottom:5px;width:18px;height:3.5px;border-radius:2px;background:#fff;transform:translateX(-50%)}
+  .tab .new{font-size:9px;font-weight:800;background:var(--gold);color:#4a2a00;border-radius:4px;padding:0 3px;
+    position:absolute;top:2px;right:-4px}
+
+  /* ===== scroll body ===== */
+  .scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;position:relative}
+  .scroll::-webkit-scrollbar{display:none}
+  .curve{height:26px;background:linear-gradient(180deg,#D42B16,#D42B16 0);border-radius:0 0 50% 50% / 0 0 100% 100%;margin-bottom:-18px}
+
+  .section{padding:0 12px;position:relative}
+
+  /* promo tiles */
+  .promos{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:184px}
+  .promo{border-radius:var(--radius);overflow:hidden;position:relative;padding:12px;color:#fff;display:flex;flex-direction:column}
+  .promo .tag{font-size:10.5px;font-weight:800;letter-spacing:.08em;opacity:.9}
+  .promo h3{font-size:17px;font-weight:900;line-height:1.2;margin-top:3px}
+  .promo p{font-size:11.5px;opacity:.92;margin-top:3px}
+  .promo .art{position:absolute;pointer-events:none;line-height:1}
+  .p1{grid-row:1/3;background:
+      radial-gradient(120% 70% at 100% 100%,#FFD36B 0%,transparent 55%),
+      linear-gradient(155deg,#7A1F12 0%,#B8220F 55%,#E8381E 100%)}
+  .p1 .big{margin-top:10px;display:flex;align-items:flex-end;gap:2px;color:#FFE3A1}
+  .p1 .big .n{font-size:46px;font-weight:900;line-height:.85;letter-spacing:-.02em}
+  .p1 .big .u{font-size:14px;font-weight:800;padding-bottom:2px}
+  .p1 .cta{margin-top:auto;align-self:flex-start;background:#FFE3A1;color:#7A1F12;font-size:12px;font-weight:800;
+    padding:5px 11px;border-radius:14px;position:relative;z-index:1}
+  .p1 .art{right:-6px;bottom:22px;font-size:62px;transform:rotate(12deg);filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+  .p1 .art2{right:52px;bottom:6px;font-size:30px;transform:rotate(-14deg)}
+
+  .p2{background:linear-gradient(135deg,#1F2A44 0%,#33456F 100%)}
+  .p2 .cd{display:flex;gap:3px;align-items:center;margin-top:6px}
+  .p2 .cd span{background:#fff;color:#1F2A44;font-weight:800;font-size:12px;border-radius:4px;min-width:22px;text-align:center;padding:1px 0}
+  .p2 .cd em{font-style:normal;font-weight:800;font-size:12px}
+  .p2 .art{right:8px;bottom:6px;font-size:36px}
+  .p3{background:linear-gradient(135deg,#0E8C6E 0%,#20B486 100%)}
+  .p3 .art{right:6px;bottom:4px;font-size:38px}
+  .p2 h3,.p3 h3{font-size:15.5px}
+
+  /* round shortcuts */
+  .cats{margin-top:12px;background:var(--card);border-radius:var(--radius);padding:14px 6px 6px;
+    display:grid;grid-template-columns:repeat(5,1fr);row-gap:10px}
+  .cat{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);padding-bottom:6px}
+  .cat .ring{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:25px;position:relative}
+  .cat .flag{position:absolute;top:-6px;right:-10px;background:var(--brand);color:#fff;font-size:9px;font-weight:800;
+    border-radius:8px 8px 8px 2px;padding:1px 5px;white-space:nowrap;border:1.5px solid #fff}
+  .c1{background:#FFEDE7}.c2{background:#FFF4D6}.c3{background:#FDE7F0}.c4{background:#E5F4EE}.c5{background:#E8EEFC}
+  .c6{background:#F1EBFB}.c7{background:#FFF0E0}.c8{background:#E6F5FA}.c9{background:#F3F1EE}.c10{background:#FFECEC}
+
+  /* deals */
+  .deals{margin-top:12px}
+  .deals-hd{display:flex;align-items:center;gap:8px;padding:4px 2px 10px}
+  .deals-hd h2{font-size:18px;font-weight:900;display:flex;align-items:center;gap:4px}
+  .deals-hd h2 .bolt{color:var(--brand)}
+  .deals-hd .timer{display:flex;align-items:center;gap:3px;font-size:12px;font-weight:800}
+  .deals-hd .timer span{background:var(--ink);color:#fff;border-radius:4px;padding:1px 4px;min-width:22px;text-align:center}
+  .deals-hd .more{margin-left:auto;font-size:12.5px;color:var(--ink-3);display:flex;align-items:center}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .card{background:var(--card);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .thumb{aspect-ratio:5/4;display:grid;place-items:center;font-size:72px;position:relative}
+  .thumb .emo{filter:drop-shadow(0 10px 12px rgba(0,0,0,.14))}
+  .t1{background:radial-gradient(80% 80% at 50% 40%,#FFFFFF 0%,#F3EEE9 100%)}
+  .t2{background:radial-gradient(80% 80% at 50% 40%,#FFFFFF 0%,#EDF1F6 100%)}
+  .off{position:absolute;top:0;left:0;background:var(--brand);color:#fff;font-weight:900;font-size:12px;
+    padding:4px 8px 4px 9px;border-radius:0 0 12px 0;line-height:1.1;text-align:center}
+  .off small{display:block;font-size:9px;font-weight:700;opacity:.9}
+  .ship{position:absolute;left:8px;bottom:8px;font-size:10.5px;font-weight:800;color:#0E7A60;background:rgba(255,255,255,.92);
+    border:1px solid #BFE6D8;border-radius:5px;padding:1px 5px}
+  .info{padding:9px 10px 11px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .title{font-size:13.5px;line-height:1.38;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:37px}
+  .title .mall{font-size:10px;font-weight:800;color:var(--brand);border:1px solid var(--brand);border-radius:3px;padding:0 3px;margin-right:4px;vertical-align:1px}
+  .chips{display:flex;gap:4px}
+  .chip{font-size:10.5px;color:var(--brand-deep);background:var(--brand-soft);border-radius:3px;padding:1px 5px}
+  .price{display:flex;align-items:baseline;gap:6px;margin-top:auto}
+  .sale{color:var(--brand);font-weight:900;font-size:20px;letter-spacing:-.01em}
+  .sale .cur{font-size:12px;font-weight:800;margin-right:1px}
+  .orig{color:var(--ink-3);font-size:12px;text-decoration:line-through}
+  .foot{display:flex;align-items:center;justify-content:space-between}
+  .bar{flex:1;height:14px;border-radius:7px;background:#FFE1D8;position:relative;overflow:hidden;margin-right:8px}
+  .bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#FF7A4D,var(--brand));border-radius:7px}
+  .bar b{position:absolute;inset:0;font-size:9.5px;font-weight:800;color:#fff;display:flex;align-items:center;padding-left:7px;letter-spacing:.02em}
+  .add{width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;flex:none;
+    box-shadow:0 3px 8px rgba(232,56,30,.35)}
+
+  .endnote{text-align:center;font-size:11.5px;color:var(--ink-3);padding:16px 0 24px}
+
+  /* ===== bottom nav ===== */
+  .nav{flex:none;height:84px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:7px 4px 0}
+  .nav a{text-decoration:none;color:var(--ink-3);display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;position:relative}
+  .nav a.on{color:var(--brand)}
+  .nav svg{width:25px;height:25px}
+  .nav .live{width:44px;height:44px;margin-top:-18px;border-radius:50%;display:grid;place-items:center;color:#fff;
+    background:linear-gradient(140deg,#FF6A3D,var(--brand));box-shadow:0 6px 14px rgba(232,56,30,.4);border:3px solid #fff}
+  .nav .live svg{width:22px;height:22px}
+  .nav .dot{position:absolute;top:-2px;left:calc(50% + 6px);background:var(--brand);color:#fff;font-size:9.5px;font-weight:800;
+    min-width:16px;height:16px;border-radius:8px;display:grid;place-items:center;padding:0 4px;border:1.5px solid #fff}
+  .homebar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#1D1A18}
+</style>
+</head>
+<body>
+<main class="app" aria-label="嗨購購物 App 首頁">
+
+  <header class="top">
+    <div class="status num" aria-hidden="true">
+      <span>9:41</span>
+      <span class="icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="#fff"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.2-1.3A10.4 10.4 0 0 0 8 .4 10.4 10.4 0 0 0 .8 3.3L2 4.6a8.6 8.6 0 0 1 6-2.4Zm0 3.5c1.3 0 2.5.5 3.5 1.3l1.2-1.3A7 7 0 0 0 8 3.9a7 7 0 0 0-4.7 1.8L4.5 7A5.2 5.2 0 0 1 8 5.7Zm0 3.4c-.6 0-1.1.2-1.5.6L8 11.4l1.5-1.7c-.4-.4-.9-.6-1.5-.6Z"/></svg>
+        <svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="18" height="9" rx="2" fill="#fff"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" fill="#fff" opacity=".5"/></svg>
+      </span>
+    </div>
+
+    <div class="brandbar">
+      <div class="logo"><b>嗨購</b><i>HiGo</i></div>
+      <div class="spacer"></div>
+      <button class="ibtn" aria-label="訊息，3 則未讀">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z"/><path d="M9 12.5h.01M12.5 12.5h.01M16 12.5h.01"/></svg>
+        <span class="badge num">3</span>
+      </button>
+      <button class="ibtn" aria-label="購物車，2 件商品">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.1"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>
+        <span class="badge num">2</span>
+      </button>
+    </div>
+
+    <form class="search" role="search" onsubmit="return false">
+      <svg class="glass" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <span class="hot">熱搜</span>
+      <div class="kw-wrap" aria-label="熱門搜尋：日本年貨零食禮盒">
+        <ul class="kw-list" aria-hidden="true">
+          <li>日本年貨零食禮盒</li>
+          <li>戴森吹風機 限量色</li>
+          <li>冬季發熱衣 買一送一</li>
+          <li>iPhone 18 保護殼</li>
+          <li>日本年貨零食禮盒</li>
+        </ul>
+      </div>
+      <button class="cam" type="button" aria-label="以圖搜尋">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.5-2h6l1.5 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9Z"/><circle cx="12" cy="13" r="3.3"/></svg>
+      </button>
+      <button class="go" type="submit">搜尋</button>
+    </form>
+
+    <nav class="tabs" aria-label="頻道">
+      <button class="tab on" aria-current="page">推薦</button>
+      <button class="tab">年貨大街<span class="new">NEW</span></button>
+      <button class="tab">3C家電</button>
+      <button class="tab">美妝保養</button>
+      <button class="tab">生鮮美食</button>
+      <button class="tab">居家生活</button>
+      <button class="tab">服飾鞋包</button>
+      <button class="tab">母嬰</button>
+    </nav>
+  </header>
+
+  <div class="scroll">
+    <div class="curve" aria-hidden="true"></div>
+
+    <!-- promo tiles -->
+    <section class="section" aria-label="活動">
+      <div class="promos">
+        <a class="promo p1" href="#">
+          <span class="tag">年終狂歡祭・12/20 – 12/31</span>
+          <h3>全館滿千<br>現折百</h3>
+          <div class="big num"><span class="n">88</span><span class="u">折<br>起</span></div>
+          <span class="cta">立即領券 ›</span>
+          <span class="art" aria-hidden="true">🧧</span>
+          <span class="art art2" aria-hidden="true">🎁</span>
+        </a>
+        <a class="promo p2" href="#">
+          <span class="tag">LIMITED</span>
+          <h3>限時秒殺</h3>
+          <div class="cd num" aria-label="倒數 2 小時 18 分 45 秒">
+            <span data-h>02</span><em>:</em><span data-m>18</span><em>:</em><span data-s>45</span>
+          </div>
+          <span class="art" aria-hidden="true">⚡</span>
+        </a>
+        <a class="promo p3" href="#">
+          <span class="tag">FREE SHIPPING</span>
+          <h3>超商取貨<br>$0 免運</h3>
+          <span class="art" aria-hidden="true">🚚</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- round shortcuts -->
+    <section class="section" aria-label="快速分類">
+      <div class="cats">
+        <a class="cat" href="#"><span class="ring c1">📅<span class="flag">+10點</span></span>每日簽到</a>
+        <a class="cat" href="#"><span class="ring c2">🎟️</span>領折價券</a>
+        <a class="cat" href="#"><span class="ring c3">💄</span>美妝保養</a>
+        <a class="cat" href="#"><span class="ring c4">🥬</span>生鮮蔬果</a>
+        <a class="cat" href="#"><span class="ring c5">📱</span>手機平板</a>
+        <a class="cat" href="#"><span class="ring c6">🎮</span>電玩遊戲</a>
+        <a class="cat" href="#"><span class="ring c7">🍜</span>美食團購</a>
+        <a class="cat" href="#"><span class="ring c8">🧴</span>日用百貨</a>
+        <a class="cat" href="#"><span class="ring c9">🛋️</span>家具寢飾</a>
+        <a class="cat" href="#"><span class="ring c10">🌏</span>日韓直送</a>
+      </div>
+    </section>
+
+    <!-- product cards -->
+    <section class="section deals" aria-labelledby="deals-title">
+      <div class="deals-hd">
+        <h2 id="deals-title"><span class="bolt">⚡</span>今日搶購</h2>
+        <div class="timer num" aria-hidden="true"><span data-h>02</span>:<span data-m>18</span>:<span data-s>45</span></div>
+        <a class="more" href="#">更多
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="thumb t1">
+            <span class="emo" aria-hidden="true">🎧</span>
+            <span class="off num">34%<small>OFF</small></span>
+            <span class="ship">⚡ 24h 到貨</span>
+          </div>
+          <div class="info">
+            <h3 class="title"><span class="mall">品牌館</span>SoundWave Pro 主動降噪真無線藍牙耳機 霧黑</h3>
+            <div class="chips"><span class="chip">滿千折百</span><span class="chip">6期0利率</span></div>
+            <div class="price num">
+              <span class="sale"><span class="cur">NT$</span>2,990</span>
+              <span class="orig">NT$4,490</span>
+            </div>
+            <div class="foot">
+              <div class="bar" aria-label="已搶 82%"><i style="width:82%"></i><b>已搶 82%</b></div>
+              <button class="add" aria-label="加入購物車">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb t2">
+            <span class="emo" aria-hidden="true">🍵</span>
+            <span class="off num">40%<small>OFF</small></span>
+            <span class="ship">⚡ 24h 到貨</span>
+          </div>
+          <div class="info">
+            <h3 class="title"><span class="mall">在地好物</span>阿里山高山烏龍茶 冬片 150g×4 入 年節禮盒</h3>
+            <div class="chips"><span class="chip">買二送一</span><span class="chip">免運</span></div>
+            <div class="price num">
+              <span class="sale"><span class="cur">NT$</span>1,188</span>
+              <span class="orig">NT$1,980</span>
+            </div>
+            <div class="foot">
+              <div class="bar" aria-label="已搶 57%"><i style="width:57%"></i><b>已搶 57%</b></div>
+              <button class="add" aria-label="加入購物車">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="endnote">— 更多好物持續上架中 —</p>
+    </section>
+  </div>
+
+  <nav class="nav" aria-label="主選單">
+    <a class="on" href="#" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.3 3.3a1 1 0 0 1 1.4 0l7.8 7.4c.6.6.2 1.6-.7 1.6H19v6.7c0 .6-.4 1-1 1h-3.5v-5h-5v5H6c-.6 0-1-.4-1-1v-6.7h-.8c-.9 0-1.3-1-.7-1.6l7.8-7.4Z"/></svg>首頁</a>
+    <a href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="3.25"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>分類</a>
+    <a href="#">
+      <span class="live"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a.8.8 0 0 0 1.2.7l10-6.5a.8.8 0 0 0 0-1.4l-10-6.5A.8.8 0 0 0 8 5.5Z"/></svg></span>直播</a>
+    <a href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L20.5 8H6.1"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>
+      <span class="dot num">2</span>購物車</a>
+    <a href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>我的</a>
+  </nav>
+  <span class="homebar" aria-hidden="true"></span>
+</main>
+
+<script>
+  // Countdown for the flash-sale tiles
+  (function(){
+    let left = 2*3600 + 18*60 + 45;
+    const pad = n => String(n).padStart(2,'0');
+    const H = document.querySelectorAll('[data-h]'), M = document.querySelectorAll('[data-m]'), S = document.querySelectorAll('[data-s]');
+    setInterval(function(){
+      left = left > 0 ? left - 1 : 3*3600;
+      const h = Math.floor(left/3600), m = Math.floor(left%3600/60), s = left%60;
+      H.forEach(e=>e.textContent=pad(h)); M.forEach(e=>e.textContent=pad(m)); S.forEach(e=>e.textContent=pad(s));
+    },1000);
+  })();
+  // Channel tab switching (visual only)
+  document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(x=>{x.classList.remove('on');x.removeAttribute('aria-current')});
+    t.classList.add('on');t.setAttribute('aria-current','page');
+  }));
+</script>
+</body>
+</html>

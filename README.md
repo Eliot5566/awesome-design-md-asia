@@ -18,6 +18,12 @@ Every brand also has a desktop web version (1280 px). The same DESIGN.md covers 
 
 ![Desktop pages built from the same twenty-five DESIGN.md files](docs/hero-desktop.png)
 
+## With vs without DESIGN.md
+
+![The same prompt run by fresh agents without and with DESIGN.md, for Toss, Mercari and momo](docs/comparison.png)
+
+Same prompt, a fresh agent each time, no other context ([prompts](prompts/demo.md), [HTML](docs/comparison/)). Without the file the agent already gets the kind of screen right, but it guesses the brand: momo comes out orange-red instead of magenta, the Toss transfer screen gets a pale blue button and a colored avatar, and the Mercari search page uses its own tab and chip styles. With the file, colors, type sizes and component shapes follow the measured values.
+
 ## Why this exists
 
 [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) collects DESIGN.md files for well-known brands, but almost all of them are Western web products. Asian consumer apps look different: denser lists, one strong brand color, bottom tab bars, prices printed on photos, promo ribbons, and text in scripts with their own rules for line breaking, punctuation and spacing. An agent that only knows Western patterns gets those wrong.

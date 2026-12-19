@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>송금 금액 입력</title>
+<style>
+  :root {
+    --primary: #3182F6;
+    --primary-pressed: #2272EB;
+    --on-primary: #FFFFFF;
+    --ink: #1E1F21;
+    --body: #36383A;
+    --sub: #525355;
+    --muted: #757779;
+    --placeholder: #939597;
+    --disabled: #BBBDBF;
+    --hairline: #E9EBED;
+    --surface: #F2F4F6;
+    --surface-soft: #F6F7F9;
+    --canvas: #FFFFFF;
+    --danger: #EF3341;
+    --font: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    --margin: 24px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: var(--font);
+    background: var(--canvas);
+    color: var(--ink);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+  .app {
+    max-width: 480px;
+    min-height: 100%;
+    height: 100dvh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Top bar */
+  .topbar {
+    height: 56px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+  }
+  .icon-btn {
+    width: 44px; height: 44px;
+    display: grid; place-items: center;
+    border-radius: 12px;
+    color: var(--ink);
+  }
+  .icon-btn:active { background: var(--surface); }
+
+  /* Content */
+  .content {
+    flex: 1;
+    padding: 16px var(--margin) 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .recipient {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .recipient-account {
+    margin-top: 4px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--muted);
+  }
+
+  .amount {
+    margin-top: 32px;
+    min-height: 39px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    font-feature-settings: "tnum";
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    display: flex;
+    align-items: baseline;
+  }
+  .amount.is-empty { color: var(--placeholder); }
+  .amount.is-over { color: var(--danger); }
+  .caret {
+    display: inline-block;
+    width: 2px; height: 32px;
+    margin-left: 2px;
+    align-self: center;
+    background: var(--primary);
+    animation: blink 1s steps(1) infinite;
+  }
+  .amount.is-empty .caret { margin-left: 0; margin-right: 2px; order: -1; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .helper {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--sub);
+    min-height: 18px;
+  }
+  .helper.is-error { color: var(--danger); }
+
+  .from {
+    margin-top: auto;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: var(--surface-soft);
+  }
+  .bank-dot {
+    width: 36px; height: 36px; flex: none;
+    border-radius: 50%;
+    background: var(--surface);
+    display: grid; place-items: center;
+    color: var(--sub);
+    font-size: 14px; font-weight: 600; letter-spacing: -0.02em;
+  }
+  .from-text { flex: 1; min-width: 0; }
+  .from-title { font-size: 15px; font-weight: 500; line-height: 1.6; color: var(--body); }
+  .from-sub {
+    font-size: 13px; font-weight: 400; line-height: 1.4; color: var(--muted);
+    font-feature-settings: "tnum"; font-variant-numeric: tabular-nums;
+  }
+
+  /* Primary button, above the keypad */
+  .cta-wrap { flex: none; padding: 0 var(--margin) 8px; }
+  .cta {
+    width: 100%;
+    height: 56px;
+    border-radius: 16px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: background-color 120ms ease-out, transform 120ms ease-out;
+  }
+  .cta:active:not(:disabled) { background: var(--primary-pressed); transform: scale(0.98); }
+  .cta:disabled { background: var(--surface); color: var(--disabled); cursor: default; }
+
+  /* Keypad */
+  .keypad {
+    flex: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 0 8px calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+  .key {
+    height: 60px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    font-feature-settings: "tnum";
+    display: grid; place-items: center;
+    transition: background-color 80ms ease-out;
+  }
+  .key:active { background: var(--surface); }
+  .key-sm { font-size: 20px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .caret { animation: none; }
+    .cta, .key { transition: none; }
+    .cta:active:not(:disabled) { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <button class="icon-btn" type="button" aria-label="뒤로 가기">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <section class="content">
+    <h1 class="recipient">김하늘님에게</h1>
+    <p class="recipient-account">하늘은행 302-****-5521</p>
+
+    <div class="amount is-empty" id="amount" role="status" aria-live="polite">
+      <span id="amountText">얼마를 보낼까요?</span><span class="caret" aria-hidden="true"></span>
+    </div>
+    <p class="helper" id="helper">잔액 1,284,000원까지 보낼 수 있어요</p>
+
+    <div class="from">
+      <div class="bank-dot" aria-hidden="true">내</div>
+      <div class="from-text">
+        <p class="from-title">내 입출금통장에서</p>
+        <p class="from-sub">잔액 1,284,000원</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-wrap">
+    <button class="cta" id="cta" type="button" disabled>다음</button>
+  </div>
+
+  <div class="keypad" role="group" aria-label="숫자 키패드">
+    <button class="key" type="button" data-k="1">1</button>
+    <button class="key" type="button" data-k="2">2</button>
+    <button class="key" type="button" data-k="3">3</button>
+    <button class="key" type="button" data-k="4">4</button>
+    <button class="key" type="button" data-k="5">5</button>
+    <button class="key" type="button" data-k="6">6</button>
+    <button class="key" type="button" data-k="7">7</button>
+    <button class="key" type="button" data-k="8">8</button>
+    <button class="key" type="button" data-k="9">9</button>
+    <button class="key key-sm" type="button" data-k="00">00</button>
+    <button class="key" type="button" data-k="0">0</button>
+    <button class="key" type="button" data-k="del" aria-label="지우기">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M9 5h10a2 2 0 012 2v10a2 2 0 01-2 2H9l-6-7 6-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M11.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</main>
+
+<script>
+  (function () {
+    var BALANCE = 1284000;
+    var MAX_DIGITS = 10;
+    var value = "";
+
+    var amountEl = document.getElementById("amount");
+    var amountText = document.getElementById("amountText");
+    var helper = document.getElementById("helper");
+    var cta = document.getElementById("cta");
+
+    function fmt(n) { return n.toLocaleString("ko-KR"); }
+
+    // 12345 -> "1만 2,345원", 30000 -> "3만 원"
+    function toKorean(n) {
+      var eok = Math.floor(n / 100000000);
+      var man = Math.floor((n % 100000000) / 10000);
+      var rest = n % 10000;
+      var parts = [];
+      if (eok) parts.push(fmt(eok) + "억");
+      if (man) parts.push(fmt(man) + "만");
+      if (rest) parts.push(fmt(rest) + "원");
+      else parts[parts.length - 1] += " 원";
+      return parts.join(" ");
+    }
+
+    function render() {
+      var n = value ? parseInt(value, 10) : 0;
+      if (!n) {
+        amountEl.className = "amount is-empty";
+        amountText.textContent = "얼마를 보낼까요?";
+        helper.className = "helper";
+        helper.textContent = "잔액 " + fmt(BALANCE) + "원까지 보낼 수 있어요";
+        cta.disabled = true;
+        return;
+      }
+      var over = n > BALANCE;
+      amountEl.className = "amount" + (over ? " is-over" : "");
+      amountText.textContent = fmt(n) + "원";
+      helper.className = "helper" + (over ? " is-error" : "");
+      helper.textContent = over
+        ? "잔액이 부족해요. " + fmt(BALANCE) + "원까지 보낼 수 있어요"
+        : toKorean(n);
+      cta.disabled = over;
+    }
+
+    function press(k) {
+      if (k === "del") { value = value.slice(0, -1); }
+      else {
+        var next = (value + k).replace(/^0+/, "");
+        if (next.length <= MAX_DIGITS) value = next;
+      }
+      render();
+    }
+
+    document.querySelector(".keypad").addEventListener("click", function (e) {
+      var btn = e.target.closest(".key");
+      if (btn) press(btn.dataset.k);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (/^[0-9]$/.test(e.key)) press(e.key);
+      else if (e.key === "Backspace") press("del");
+    });
+
+    render();
+  })();
+</script>
+</body>
+</html>

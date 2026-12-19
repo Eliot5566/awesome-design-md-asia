@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Tokopedia-inspired desktop home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, sellers and products are fictional; gradients stand in for photos. -->
+<style>
+  :root{--g:#00AA5B;--ink:#080808;--ti:#212121;--body:#4D4D4D;--sub:#6D7588;--meta:#525867;--price:#D70C4B;--disc:#F94D63;--fold:#B31D40;--ptint:#FFF5F6;--pbd:#FFB2C2;--sav:#FF7F17;--savbd:#FFD9A8;--surf:#F2F4F7;--bd:#E6E9F0;
+    --font:"Open Sauce One","Nunito Sans",-apple-system,"Segoe UI",Roboto,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .btn{height:32px;padding:0 14px;border-radius:8px;font-weight:800;display:inline-flex;align-items:center;border:1px solid var(--g)}
+  .btn.f{background:var(--g);color:#fff}.btn.o{color:var(--g);background:#fff}
+  .pc{position:relative}
+  .ph{aspect-ratio:1;position:relative}
+  .rb{position:absolute;top:8px;left:-4px;background:var(--disc);color:#fff;font-size:10px;font-weight:800;padding:4px 7px;border-radius:0 12px 12px 0}
+  .rb:after{content:"";position:absolute;left:0;bottom:-5px;border-top:5px solid var(--fold);border-left:4px solid transparent}
+  .tt{font-size:12px;line-height:18px;color:var(--ti);height:36px;overflow:hidden;margin-top:6px}
+  .pr{font-size:14px;font-weight:800;color:var(--price);margin-top:2px}.pr small{font-size:10px}
+  .sv{display:inline-block;font-size:10px;color:var(--sav);border:1px solid var(--savbd);border-radius:4px;padding:0 4px;margin-top:3px;line-height:16px}
+  .mt{font-size:12px;color:var(--sub);line-height:16px;margin-top:3px}.mt b{color:#FFC400}
+  body{font-family:var(--font);color:var(--body);background:#fff;width:1280px;height:800px;overflow:hidden}
+  .strip{height:31px;background:var(--surf);display:flex;align-items:center;justify-content:space-between;padding:0 44px;font-size:12px;color:var(--ink)}.strip span{color:#656C7B;margin-left:34px}
+  header{display:flex;align-items:center;gap:22px;padding:10px 32px 0}
+  .lg{font-size:26px;font-weight:800;color:var(--g);width:150px}
+  .search{width:608px;height:36px;border:1px solid var(--bd);border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:14px;color:#8D96AA}
+  .btn{font-size:12px}
+  .loc{text-align:right;font-size:12px;color:var(--ink);padding:6px 34px 0}
+  .wrap{padding:0 29px}
+  .banner{height:120px;border-radius:12px;background:linear-gradient(110deg,#00AA5B,#5ED08F 60%,#C9F2D9);margin-top:10px;color:#fff;padding:22px 40px;font-size:28px;font-weight:800;line-height:34px}
+  .banner small{display:block;font-size:14px;font-weight:400;margin-top:8px}
+  .tabs{display:flex;gap:28px;padding:22px 0 12px;font-size:14px;color:var(--ink);border-bottom:1px solid var(--bd);margin-bottom:12px}.tabs .on{color:var(--g);font-weight:800}
+  .grid{display:grid;grid-template-columns:repeat(6,188px);gap:20px 16px}
+  .ph{border-radius:4px!important}
+  .pp{display:inline-flex;align-items:center;gap:4px;background:var(--ptint);border:1px solid var(--pbd);border-radius:4px;padding:1px 5px;font-size:12px;font-weight:800;color:var(--disc);margin-top:2px}
+</style>
+</head>
+<body>
+  <div class="strip"><b>📱 Gratis Ongkir + Banyak Promo belanja di aplikasi</b><div><span>Tentang Pasarku</span><span>Mulai Berjualan</span><span>Promo</span><span>Pusat Bantuan</span></div></div>
+  <header><span class="lg">pasarku</span><span style="font-size:14px;color:var(--ink)">Kategori</span><div class="search">🔍 Cari di Pasarku</div><span>🛒</span><span class="btn o">Masuk</span><span class="btn f">Daftar</span></header>
+  <div class="loc">📍 Dikirim ke <b>Jakarta Pusat</b></div>
+  <div class="wrap">
+    <div class="banner">Belanja Hemat Akhir Tahun<small>Diskon s.d 70% dan gratis ongkir ke seluruh Indonesia</small></div>
+    <div class="tabs"><span class="on">Untukmu</span><span>Elektronik</span><span>Handphone &amp; Gadget</span><span>Fashion</span><span>Otomotif</span><span>Kebutuhan Harian</span><span>Rumah Tangga</span><span>Olahraga</span></div>
+    <div class="grid"><div class="pc"><div class="ph" style="background:linear-gradient(135deg,#F3E3D3,#C9A27E);border-radius:6px 6px 0 0"><span class="rb">45%</span></div><div class="tt">Karpet Lantai Bulu Lembut 160x210 Motif Minimalis</div><div class="pr"><small>Rp</small>189.500</div><span class="sv">Hemat s.d 8% Pakai Bonus</span><div class="mt"><b>★</b> 4.9 • 3rb+ terjual</div><div class="mt">Kab. Bogor</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#DCE7F3,#7E9CC0);border-radius:6px 6px 0 0"></div><div class="tt">Botol Minum Stainless 1 Liter Tahan Panas Dingin</div><div class="pr"><small>Rp</small>67.000</div><div class="mt"><b>★</b> 5.0 • 10rb+ terjual</div><div class="mt">Jakarta Barat</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#E3F1E6,#7FB38D);border-radius:6px 6px 0 0"><span class="rb">20%</span></div><div class="tt">Rak Sepatu Susun 5 Tingkat Bahan Besi Anti Karat</div><div class="pr"><small>Rp</small>119.900</div><span class="sv">Hemat s.d 5% Pakai Bonus</span><div class="mt"><b>★</b> 4.8 • 750+ terjual</div><div class="mt">Kota Bekasi</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#EFE2F2,#A983B5);border-radius:6px 6px 0 0"></div><div class="tt">Lampu Tidur LED Sensor Gerak Isi Ulang USB</div><div class="pr"><small>Rp</small>42.500</div><div class="mt"><b>★</b> 4.7 • 2rb+ terjual</div><div class="mt">Kab. Tangerang</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#FFF0D6,#E5B467)"><span class="rb">30%</span></div><div class="tt">Panci Presto 8 Liter Anti Lengket Garansi 1 Tahun</div><span class="pp">Rp279.000</span><div class="mt"><b>★</b> 4.9 • 1rb+ terjual</div><div class="mt">Kota Surabaya</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#E1E4EA,#8790A3)"></div><div class="tt">Charger GaN 65W 3 Port USB-C Fast Charging</div><div class="pr"><small>Rp</small>215.000</div><div class="mt"><b>★</b> 5.0 • 600+ terjual</div><div class="mt">Jakarta Utara</div></div><div class="pc"><div class="ph" style="background:linear-gradient(135deg,#F3E3D3,#C9A27E);border-radius:6px 6px 0 0"><span class="rb">45%</span></div><div class="tt">Sprei Katun Jepang 180x200 Set Lengkap</div><div class="pr"><small>Rp</small>189.500</div><span class="sv">Hemat s.d 8% Pakai Bonus</span><div class="mt"><b>★</b> 4.9 • 3rb+ terjual</div><div class="mt">Kab. Bogor</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#DCE7F3,#7E9CC0);border-radius:6px 6px 0 0"></div><div class="tt">Tas Ransel Laptop 15 Inch Anti Air</div><div class="pr"><small>Rp</small>67.000</div><div class="mt"><b>★</b> 5.0 • 10rb+ terjual</div><div class="mt">Jakarta Barat</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#E3F1E6,#7FB38D);border-radius:6px 6px 0 0"><span class="rb">20%</span></div><div class="tt">Sepatu Lari Pria Ringan Sol Empuk</div><div class="pr"><small>Rp</small>119.900</div><span class="sv">Hemat s.d 5% Pakai Bonus</span><div class="mt"><b>★</b> 4.8 • 750+ terjual</div><div class="mt">Kota Bekasi</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#EFE2F2,#A983B5);border-radius:6px 6px 0 0"></div><div class="tt">Kopi Bubuk Arabika Gayo 250 gram</div><div class="pr"><small>Rp</small>42.500</div><div class="mt"><b>★</b> 4.7 • 2rb+ terjual</div><div class="mt">Kab. Tangerang</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#FFF0D6,#E5B467)"><span class="rb">30%</span></div><div class="tt">Blender Kaca 2 Liter 6 Mata Pisau</div><span class="pp">Rp279.000</span><div class="mt"><b>★</b> 4.9 • 1rb+ terjual</div><div class="mt">Kota Surabaya</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#E1E4EA,#8790A3)"></div><div class="tt">Mouse Wireless Silent Click 2.4GHz</div><div class="pr"><small>Rp</small>215.000</div><div class="mt"><b>★</b> 5.0 • 600+ terjual</div><div class="mt">Jakarta Utara</div></div></div>
+  </div>
+</body>
+</html>

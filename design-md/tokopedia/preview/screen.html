@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Tokopedia-inspired feed (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, sellers and products are fictional; gradients stand in for photos. -->
+<style>
+  :root{--g:#00AA5B;--ink:#080808;--ti:#212121;--body:#4D4D4D;--sub:#6D7588;--meta:#525867;--price:#D70C4B;--disc:#F94D63;--fold:#B31D40;--ptint:#FFF5F6;--pbd:#FFB2C2;--sav:#FF7F17;--savbd:#FFD9A8;--surf:#F2F4F7;--bd:#E6E9F0;
+    --font:"Open Sauce One","Nunito Sans",-apple-system,"Segoe UI",Roboto,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .btn{height:32px;padding:0 14px;border-radius:8px;font-weight:800;display:inline-flex;align-items:center;border:1px solid var(--g)}
+  .btn.f{background:var(--g);color:#fff}.btn.o{color:var(--g);background:#fff}
+  .pc{position:relative}
+  .ph{aspect-ratio:1;position:relative}
+  .rb{position:absolute;top:8px;left:-4px;background:var(--disc);color:#fff;font-size:10px;font-weight:800;padding:4px 7px;border-radius:0 12px 12px 0}
+  .rb:after{content:"";position:absolute;left:0;bottom:-5px;border-top:5px solid var(--fold);border-left:4px solid transparent}
+  .tt{font-size:12px;line-height:18px;color:var(--ti);height:36px;overflow:hidden;margin-top:6px}
+  .pr{font-size:14px;font-weight:800;color:var(--price);margin-top:2px}.pr small{font-size:10px}
+  .sv{display:inline-block;font-size:10px;color:var(--sav);border:1px solid var(--savbd);border-radius:4px;padding:0 4px;margin-top:3px;line-height:16px}
+  .mt{font-size:12px;color:var(--sub);line-height:16px;margin-top:3px}.mt b{color:#FFC400}
+  body{font-family:var(--font);color:var(--body);background:#fff;width:390px;height:844px;overflow:hidden;position:relative}
+  .top{display:flex;align-items:center;gap:10px;padding:10px 12px}
+  .search{flex:1;height:36px;border:1px solid #363942;border-radius:6px;display:flex;align-items:center;gap:8px;padding:0 10px;font-size:14px;color:#8D96AA}
+  .cari{font-size:16px;font-weight:800;color:var(--ink)}
+  .greet{display:flex;align-items:center;gap:10px;padding:6px 12px 10px}
+  .av{width:36px;height:36px;border-radius:50%;background:var(--surf)}
+  .greet div{flex:1}.greet b{font-size:12px;font-weight:800;color:var(--ink);display:block}.greet span{font-size:10px;color:#656C7B}
+  .greet .btn{font-size:14px;width:100px;justify-content:center}
+  .sc{display:flex;gap:4px;padding:6px 12px;overflow:hidden}.sc div{width:58px;flex:none;text-align:center;font-size:10px;line-height:14px;color:var(--ink)}.sc i{display:block;width:40px;height:40px;margin:0 auto 4px;border-radius:12px;background:var(--surf);font-style:normal;line-height:40px;font-size:20px}
+  .tabs{display:flex;gap:20px;padding:12px 12px 10px;font-size:14px;color:var(--ink);border-bottom:1px solid var(--bd);white-space:nowrap}.tabs .on{color:var(--g);font-weight:800}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;padding:12px}
+  nav{position:absolute;bottom:0;left:0;right:0;height:58px;background:#fff;border-top:1px solid var(--bd);display:flex;justify-content:space-around;align-items:center;font-size:10px;color:var(--meta);text-align:center}
+  nav i{display:block;font-style:normal;font-size:18px;line-height:22px}nav .on{color:var(--g);font-weight:800}
+</style>
+</head>
+<body>
+  <div class="top"><div class="search">🔍 Cari di Pasarku</div><span class="cari">Cari</span><span>🛒</span></div>
+  <div class="greet"><span class="av"></span><div><b>Hai, Pembeli!</b><span>Masuk untuk lihat promo spesial</span></div><span class="btn f">Masuk</span></div>
+  <div class="sc"><div><i>📱</i>Top-Up &amp; Tagihan</div><div><i>🏬</i>Mall</div><div><i>🧺</i>Beli Lokal</div><div><i>👕</i>Fashion</div><div><i>💄</i>Beauty</div><div><i>🏷</i>Promo Hari Ini</div></div>
+  <div class="tabs"><span class="on">Untukmu</span><span>Elektronik</span><span>Rumah Tangga</span><span>Fashion</span></div>
+  <div class="grid"><div class="pc"><div class="ph" style="background:linear-gradient(135deg,#F3E3D3,#C9A27E);border-radius:6px 6px 0 0"><span class="rb">45%</span></div><div class="tt">Karpet Lantai Bulu Lembut 160x210 Motif Minimalis</div><div class="pr"><small>Rp</small>189.500</div><span class="sv">Hemat s.d 8% Pakai Bonus</span><div class="mt"><b>★</b> 4.9 • 3rb+ terjual</div><div class="mt">Kab. Bogor</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#DCE7F3,#7E9CC0);border-radius:6px 6px 0 0"></div><div class="tt">Botol Minum Stainless 1 Liter Tahan Panas Dingin</div><div class="pr"><small>Rp</small>67.000</div><div class="mt"><b>★</b> 5.0 • 10rb+ terjual</div><div class="mt">Jakarta Barat</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#E3F1E6,#7FB38D);border-radius:6px 6px 0 0"><span class="rb">20%</span></div><div class="tt">Rak Sepatu Susun 5 Tingkat Bahan Besi Anti Karat</div><div class="pr"><small>Rp</small>119.900</div><span class="sv">Hemat s.d 5% Pakai Bonus</span><div class="mt"><b>★</b> 4.8 • 750+ terjual</div><div class="mt">Kota Bekasi</div></div>
+<div class="pc"><div class="ph" style="background:linear-gradient(135deg,#EFE2F2,#A983B5);border-radius:6px 6px 0 0"></div><div class="tt">Lampu Tidur LED Sensor Gerak Isi Ulang USB</div><div class="pr"><small>Rp</small>42.500</div><div class="mt"><b>★</b> 4.7 • 2rb+ terjual</div><div class="mt">Kab. Tangerang</div></div></div>
+  <nav><div class="on"><i>⌂</i>Home</div><div><i>▶</i>Feed</div><div><i>🛍</i>Mall</div><div><i>🧾</i>Transaksi</div><div><i>◯</i>Akun</div></nav>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Preview: Cookpad-inspired desktop recipe collection (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App, recipes and authors are fictional; emoji stand in for photos. -->
+<style>
+  :root{--primary:#FF9933;--cream:#FFF3D8;--gold:#E9B83F;--ink:#000;--chip:#4A4A4A;--sub:#767676;--icon:#939290;--gray5:#CECECD;--hair:#ECEBE9;--page:#F8F6F2;
+    --font:"Noto Sans JP","Noto Sans CJK JP",system-ui,-apple-system,"Hiragino Sans",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden;line-break:strict;letter-spacing:-0.2px;position:relative}
+  aside{position:absolute;left:8px;top:0;width:250px;height:800px;padding:20px 20px}
+  .mk{font-size:22px;font-weight:800;display:flex;align-items:center;gap:8px;margin-bottom:28px}
+  .mk i{width:26px;height:26px;border-radius:50%;background:var(--primary);display:inline-block}
+  aside a{display:flex;align-items:center;gap:12px;font-size:18px;line-height:28px;color:var(--sub);margin-bottom:18px}
+  aside a.on{color:var(--ink);font-weight:700}
+  aside p{font-size:14px;color:var(--sub);line-height:20px}
+  .top{position:absolute;left:282px;right:40px;top:16px;display:flex;align-items:center;gap:12px}
+  .s{width:360px;height:40px;border:1px solid var(--hair);border-radius:9999px;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:16px;color:#4A4A4A}
+  .top .sp{flex:1}
+  .lg{height:40px;padding:0 16px;border:1px solid var(--gray5);border-radius:8px;font-size:14px;display:flex;align-items:center}
+  .w{height:48px;padding:0 18px;border-radius:8px;background:var(--primary);color:#FCFCFB;font-size:16px;font-weight:500;display:flex;align-items:center}
+  main{position:absolute;left:290px;top:88px;width:636px}
+  h1{font-size:28px;font-weight:700;line-height:36px}
+  h2{font-size:22px;font-weight:700;line-height:30px;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+  h2 i{font-style:normal;color:var(--gold)}
+  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .tile{background:#fff;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.1);overflow:hidden}
+  .tile span{height:88px;background:#F3E9DA;display:flex;align-items:center;justify-content:center;font-size:42px}
+  .tile b{display:block;font-size:12px;font-weight:700;line-height:18px;padding:12px 8px}
+  .list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{display:flex;background:#fff;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.1);overflow:hidden;height:140px}
+  .tx{flex:1;padding:12px}
+  .ti{font-size:16px;font-weight:700;line-height:22px}
+  .ing{font-size:12px;color:var(--sub);line-height:15px;margin-top:6px}
+  .ing i{font-style:normal;color:var(--gray5);margin:0 3px}
+  .ph{width:105px;flex:none;background:#F3E9DA;display:flex;align-items:center;justify-content:center;font-size:44px}
+  .right{position:absolute;left:950px;top:72px;width:268px}
+  .panel{background:#fff;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.1);padding:16px}
+  .panel b{display:flex;justify-content:space-between;font-size:16px}
+  .panel b small{font-size:14px;font-weight:400;color:var(--gray5)}
+  .tf{height:48px;background:var(--page);border-radius:8px;margin:12px 0;display:flex;align-items:center;padding:0 12px;font-size:14px;color:var(--gray5)}
+  .prem{background:var(--cream);border-radius:8px;padding:16px;margin-top:14px}
+  .prem b{font-size:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chips span{height:29px;padding:0 12px;border-radius:16px;background:#fff;color:var(--chip);font-size:14px;font-weight:500;display:flex;align-items:center}
+  .chips span.on{background:var(--chip);color:#fff}
+  .bar{position:absolute;left:0;right:0;bottom:0;height:64px;background:var(--cream);display:flex;align-items:center;padding:0 40px;gap:20px;font-size:14px}
+  .bar b{display:block;font-size:15px}
+  .bar span.btn{margin-left:auto;height:40px;padding:0 20px;border-radius:8px;background:var(--gold);font-weight:500;display:flex;align-items:center}
+</style>
+</head>
+<body>
+  <aside><div class="mk"><i></i>kondate</div><a class="on">🔍 さがす</a><a>⭐ プレミアムサービス</a><a>🏆 レシピコンテスト</a><a>🌏 国または地域</a><a>🔖 きろく</a><p>レシピの保存・作成をおこなうには<u>ログイン</u>してください</p></aside>
+  <div class="top"><div class="s">🔍 から揚げ</div><span class="sp"></span><span class="lg">ログイン</span><span class="w">＋ レシピを書く</span></div>
+  <main>
+    <h1>何度もつくりたくなる「から揚げ」のレシピ集</h1>
+    <h2>から揚げの食べ方 5選</h2>
+    <div class="tiles"><div class="tile"><span>🍗</span><b>にんにく醤油</b></div><div class="tile"><span>🍋</span><b>レモン唐揚げ</b></div><div class="tile"><span>🧂</span><b>塩から揚げ</b></div><div class="tile"><span>🌶️</span><b>ヤンニョム風</b></div><div class="tile"><span>🍱</span><b>お弁当用</b></div></div>
+    <h2><i>★</i>人気の「から揚げ」レシピ</h2>
+    <div class="list">
+      <div class="card"><div class="tx"><div class="ti">にんにく醤油の基本から揚げ</div><div class="ing">鶏もも肉<i>•</i>醤油<i>•</i>にんにく<i>•</i>生姜<i>•</i>片栗粉</div></div><div class="ph">🍗</div></div>
+      <div class="card"><div class="tx"><div class="ti">塩麹でやわらか★鶏むね唐揚げ</div><div class="ing">鶏むね肉<i>•</i>塩麹<i>•</i>酒<i>•</i>米粉</div></div><div class="ph">🍱</div></div>
+    </div>
+  </main>
+  <div class="right">
+    <div class="panel"><b>絞り込み検索 <small>リセットする</small></b><div class="tf">含まないキーワードを入力</div><b style="font-size:14px">つくれぽ数</b><div class="chips"><span class="on">すべて</span><span style="background:var(--page)">1+</span><span style="background:var(--page)">10+</span><span style="background:var(--page)">100+</span></div></div>
+    <div class="prem"><b>★ 人気順で探すなら</b><div style="font-size:14px;color:var(--sub);margin-top:6px">プレミアムサービスで人気順検索が使えます。</div></div>
+  </div>
+  <div class="bar"><div><b>プレミアムサービス</b>人気順検索や殿堂入りレシピなど、失敗知らずの人気レシピが見放題！</div><span class="btn">プレミアムサービスをはじめる</span></div>
+</body>
+</html>

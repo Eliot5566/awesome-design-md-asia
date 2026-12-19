@@ -61,3 +61,15 @@ These prompts describe the sample screens in `design-md/*/preview/`. To make a f
 ## Desktop versions
 
 Each brand's `preview/desktop.html` was made from the same DESIGN.md. To compare desktop output, reuse the brand's prompt above and replace "Build a single mobile HTML page" with "Build a single desktop web page, 1280px wide, following the Desktop Layout section of DESIGN.md". Keep the viewport at 1280 x 800.
+
+## Klook (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional travel activities app in Traditional Chinese: an app-download strip, header, an orange-outlined search pill, a row of category icons, a "想去哪裡玩？" row of destination photo cards and a "超人氣精選活動" row of two activity cards with tags, rating chip, participant count and price in NT$ with 起. Use gradients and emoji for photos. Follow DESIGN.md.
+
+## Cookpad (Japanese)
+
+> Build a single mobile HTML page for a fictional recipe-sharing app in Japanese: a header with a "レシピを書く" button and a search field, a page title, filter chips for つくれぽ数, and three ranked recipe cards with title, ingredients separated by dots, author and a photo on the right. Use emoji for photos. Follow DESIGN.md.
+
+## Carousell (English, Singapore)
+
+> Build a single mobile HTML page for a fictional secondhand marketplace in Singapore: a header with register and login, a gray search field, four category tiles, trending chips, a two-column grid of four listings with seller, square photo, title, price in S$ and condition, and a floating Sell button. Use emoji for photos. Follow DESIGN.md.

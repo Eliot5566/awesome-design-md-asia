@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Klook-inspired activities home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, activities and prices are fictional; gradients and emoji stand in for photos. -->
+<style>
+  :root{--primary:#FF5B00;--violet:#6056D6;--violet-tint:#F1EEFA;--violet-deep:#4D40CC;--rank-t:#845500;--rank-f:#FCF3DE;--ink:#212121;--sub:#757575;--muted:#8A8A8A;--faint:#A8A8A8;--border:#E0E0E0;--surface:#F5F5F5;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:390px;height:844px;overflow:hidden;line-break:strict}
+  .app{height:56px;background:var(--violet-deep);color:#fff;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:13px}
+  .app i{width:32px;height:32px;border-radius:8px;background:#fff;font-style:normal;display:flex;align-items:center;justify-content:center}
+  .app b{flex:1;font-weight:600}
+  .app span{height:26px;padding:0 14px;border-radius:9999px;background:var(--primary);font-size:12px;font-weight:500;display:flex;align-items:center}
+  .hd{height:52px;display:flex;align-items:center;gap:14px;padding:0 16px;font-size:20px}
+  .mk{flex:1;font-weight:700;font-size:20px;color:var(--ink)}
+  .mk em{font-style:normal;color:var(--primary)}
+  .search{margin:0 20px;height:36px;border:1px solid var(--primary);border-radius:9999px;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:14px;color:var(--faint)}
+  .cats{display:flex;justify-content:space-between;padding:16px 20px 4px}
+  .cats div{width:58px;text-align:center;font-size:12px;font-weight:500}
+  .cats i{display:flex;width:40px;height:40px;margin:0 auto 4px;font-style:normal;font-size:26px;align-items:center;justify-content:center}
+  h2{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;font-weight:600;line-height:24px;padding:18px 20px 12px}
+  h2 a{font-size:14px;font-weight:400;color:var(--ink)}
+  .row{display:flex;gap:12px;padding:0 20px;overflow:hidden}
+  .city{flex:none;width:134px;height:179px;border-radius:16px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;position:relative;overflow:hidden}
+  .city::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+  .city b,.city small{position:relative;z-index:1}
+  .city b{font-size:16px;font-weight:600}
+  .city small{font-size:12px}
+  .card{flex:none;width:164px;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  .ph{height:100px;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:46px;position:relative}
+  .tg{position:absolute;left:8px;top:8px;background:var(--primary);color:#fff;font-size:12px;line-height:20px;padding:0 6px;border-radius:2px}
+  .bd{padding:10px 12px 12px}
+  .loc{font-size:12px;color:var(--sub)}
+  .ti{font-size:14px;font-weight:600;line-height:18px;margin-top:4px;height:36px;overflow:hidden}
+  .info{display:inline-block;margin-top:6px;background:var(--surface);color:var(--sub);font-size:12px;line-height:20px;padding:0 6px;border-radius:2px}
+  .rt{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:var(--sub)}
+  .rt span{background:var(--violet-tint);color:var(--violet);border-radius:8px 3px;padding:2px 6px}
+  .rt span b{font-weight:600}
+  .pr{margin-top:6px;font-size:14px;font-weight:600}
+  .pr small{font-size:12px;font-weight:400;color:var(--muted)}
+  .pr s{display:block;font-size:12px;font-weight:400;color:var(--faint)}
+</style>
+</head>
+<body>
+  <div class="app"><i>🧭</i><b>旅遊必備 App</b><span>下載</span></div>
+  <div class="hd"><span class="mk">tabi<em>go</em></span><span>🔍</span><span>🛒</span><span>👤</span></div>
+  <div class="search">🔍 東京、首爾、曼谷都在這裡</div>
+  <div class="cats"><div><i>🎡</i>行程&amp;體驗</div><div><i>🎟️</i>景點門票</div><div><i>🏨</i>飯店</div><div><i>🚆</i>交通</div><div><i>🚗</i>租車</div></div>
+  <h2>想去哪裡玩？<a>查看更多</a></h2>
+  <div class="row">
+    <div class="city" style="background:linear-gradient(160deg,#9CC3E8,#3A6EA5)"><b>大阪</b><small>512個活動</small></div>
+    <div class="city" style="background:linear-gradient(160deg,#F2C48D,#B4602E)"><b>曼谷</b><small>734個活動</small></div>
+    <div class="city" style="background:linear-gradient(160deg,#BFD9B5,#4F8A55)"><b>首爾</b><small>468個活動</small></div>
+  </div>
+  <h2>超人氣精選活動<a>查看更多</a></h2>
+  <div class="row">
+    <div class="card"><div class="ph">🎢<span class="tg">年末優惠</span></div><div class="bd"><div class="loc">大阪</div><div class="ti">主題樂園一日門票 電子票直接入園</div><span class="info">立即確認</span><div class="rt"><span><b>4.8</b> / 5</span>50K+ 人參加過</div><div class="pr">NT$ 1,980 <small>起</small><s>零售價：NT$ 2,150</s></div></div></div>
+    <div class="card"><div class="ph">🚤</div><div class="bd"><div class="loc">曼谷</div><div class="ti">湄南河夜遊晚餐郵輪 含接送</div><span class="info">現在預訂，明日使用</span><div class="rt"><span><b>4.6</b> / 5</span>8K+ 人參加過</div><div class="pr">NT$ 1,120 <small>起</small></div></div></div>
+  </div>
+</body>
+</html>

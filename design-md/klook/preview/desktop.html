@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Preview: Klook-inspired desktop activities home (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App, activities and prices are fictional; gradients and emoji stand in for photos. -->
+<style>
+  :root{--primary:#FF5B00;--violet:#6056D6;--violet-tint:#F1EEFA;--ink:#212121;--sub:#757575;--muted:#8A8A8A;--faint:#A8A8A8;--border:#E0E0E0;--surface:#F5F5F5;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:1280px;height:800px;overflow:hidden;line-break:strict}
+  header{height:60px;display:flex;align-items:center;gap:22px;padding:0 60px;font-size:12px;color:var(--ink)}
+  .mk{font-size:24px;font-weight:700;margin-right:auto}
+  .mk em{font-style:normal;color:var(--primary)}
+  .login{height:36px;padding:0 16px;border-radius:120px;background:var(--primary);color:#fff;font-weight:600;display:flex;align-items:center}
+  .hero{height:320px;background:linear-gradient(110deg,#F3A65C,#C5672A 45%,#5B3A2A);padding:72px 60px 0;color:#fff;position:relative}
+  .hero h1{font-size:60px;font-weight:600;line-height:1.32}
+  .hero p{font-size:16px;margin-top:4px}
+  .sb{margin-top:22px;width:800px;height:56px;background:#fff;border-radius:12px;border:1px solid rgba(0,0,0,.08);display:flex;align-items:center;padding:0 4px 0 18px;color:var(--faint);font-size:14px}
+  .sb span{flex:1}
+  .sb b{width:112px;height:48px;border-radius:8px;background:var(--primary);color:#fff;font-size:16px;font-weight:500;display:flex;align-items:center;justify-content:center}
+  .wrap{width:1160px;margin:0 auto}
+  .tiles{display:grid;grid-template-columns:repeat(6,152px);justify-content:space-between;margin:28px 0 8px}
+  .tiles div{height:94px;border:1px solid #E6E6E6;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:12px;font-weight:500}
+  .tiles i{font-style:normal;font-size:28px}
+  h2{font-size:28px;font-weight:600;line-height:1.29;margin:24px 0 16px}
+  .row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  .ph{height:150px;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:60px;position:relative}
+  .tg{position:absolute;left:10px;top:10px;background:var(--primary);color:#fff;font-size:12px;line-height:20px;padding:0 6px;border-radius:2px}
+  .bd{padding:12px 14px 14px}
+  .loc{font-size:12px;color:var(--sub)}
+  .ti{font-size:14px;font-weight:600;line-height:18px;margin-top:4px}
+  .rt{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12px;color:var(--sub)}
+  .rt span{background:var(--violet-tint);color:var(--violet);border-radius:8px 3px;padding:2px 6px}
+  .rt span b{font-weight:600}
+  .pr{margin-top:8px;font-size:14px;font-weight:600}
+  .pr small{font-size:12px;font-weight:400;color:var(--muted)}
+</style>
+</head>
+<body>
+  <header><span class="mk">tabi<em>go</em></span><span>中文 | TWD</span><span>App</span><span>客服中心</span><span>最近瀏覽</span><span>註冊</span><span class="login">登入</span></header>
+  <div class="hero"><h1>探索你的玩樂世界</h1><p>訂飯店、找行程，一站搞定！下一趟旅行從這裡開始</p><div class="sb"><span>🔍 搜尋目的地或活動，例如「大阪」</span><b>搜尋</b></div></div>
+  <div class="wrap">
+    <div class="tiles"><div><i>🎡</i>行程&amp;體驗</div><div><i>🎟️</i>景點門票</div><div><i>🏨</i>飯店</div><div><i>🚆</i>交通</div><div><i>🚗</i>租車</div><div><i>🧭</i>全部分類</div></div>
+    <h2>超人氣精選活動</h2>
+    <div class="row">
+      <div class="card"><div class="ph">🎢<span class="tg">年末優惠</span></div><div class="bd"><div class="loc">大阪</div><div class="ti">主題樂園一日門票 電子票直接入園</div><div class="rt"><span><b>4.8</b> / 5</span>50K+ 人參加過</div><div class="pr">NT$ 1,980 <small>起</small></div></div></div>
+      <div class="card"><div class="ph">🚤</div><div class="bd"><div class="loc">曼谷</div><div class="ti">湄南河夜遊晚餐郵輪 含接送</div><div class="rt"><span><b>4.6</b> / 5</span>8K+ 人參加過</div><div class="pr">NT$ 1,120 <small>起</small></div></div></div>
+      <div class="card"><div class="ph">🗻<span class="tg">國旅卡適用</span></div><div class="bd"><div class="loc">東京</div><div class="ti">富士山一日遊 河口湖 含午餐</div><div class="rt"><span><b>4.7</b> / 5</span>30K+ 人參加過</div><div class="pr">NT$ 1,650 <small>起</small></div></div></div>
+      <div class="card"><div class="ph">🚆</div><div class="bd"><div class="loc">首爾</div><div class="ti">機場快線單程票 電子票</div><div class="rt"><span><b>4.9</b> / 5</span>100K+ 人參加過</div><div class="pr">NT$ 230 <small>起</small></div></div></div>
+    </div>
+  </div>
+</body>
+</html>

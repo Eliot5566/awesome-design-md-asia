@@ -2,17 +2,21 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
+[![Brands](https://img.shields.io/badge/DESIGN.md-17_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+
 一組給 AI 程式代理看的 DESIGN.md，讓它知道亞洲熱門 App 長什麼樣子，從東京、台北到雅加達都有。也包括大多數設計檔都略過的部分：中文、日文、韓文、泰文、越南文該怎麼排版。
 
 把檔案放進專案，請代理照著做，它做出來的畫面就會像台灣的購物 App、韓國的金融流程或東南亞的外送 App，而不是一套歐美 SaaS 後台。
 
-![依照十四份 DESIGN.md 做出的範例畫面](docs/hero.png)
+**[瀏覽網站圖庫 →](https://eliot5566.github.io/awesome-design-md-asia/)** 所有品牌一頁看完，色票可以直接點擊複製，也有手機版和電腦版範例。
+
+![依照十七份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *依照每份 DESIGN.md 做出的手機畫面（390 px）。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
 每個品牌也都有電腦版網頁範例（1280 px）。同一份 DESIGN.md 同時適用手機和網頁：每份檔案都有從品牌電腦版網站量測的「Desktop Layout」段落，以及中間尺寸的響應式規則。
 
-![依照同樣十四份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
+![依照同樣十七份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
 ## 為什麼做這個
 
@@ -42,6 +46,9 @@
 | [樂天市場](design-md/rakuten/) | 日本 | 網路商城 | 密集的 12px 文字、4px 圓角、價格和主要動作用同一個深紅色 |
 | [Agoda](design-md/agoda/) | 亞洲 | 訂房、旅遊 | 藍色膠囊搜尋鈕、浮起的白色卡片、紅色價格、綠色優惠標籤 |
 | [Gojek](design-md/gojek/) | 印尼 | 超級 App | 鮮綠色、深藍區塊、每條服務線一組配色 |
+| [Klook](design-md/klook/) | 亞洲 | 旅遊體驗、景點門票 | 搜尋和優惠只用一個橘色、帶細框的照片卡、紫色評分標籤 |
+| [Cookpad](design-md/cookpad/) | 日本 | 食譜社群 | 溫暖的米色、白色食譜卡、粗體標題配灰色食材行 |
+| [Carousell](design-md/carousell/) | 東南亞 | 二手市集 | 炭灰與淺灰、正方形商品照、藍綠色搜尋、唯一的紅色「出售」按鈕 |
 
 接下來：蝦皮、Naver、Coupang、Pinkoi。這次因為登入牆或機器人驗證，量不到它們的公開頁面。[投票或提出想要的品牌](../../issues)。
 
@@ -59,6 +66,14 @@
 | [typography/id.md](typography/id.md) | 印尼文、馬來文 |
 
 ## 使用方式
+
+一行指令，不用安裝：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/main/design-md/toss/DESIGN.md -o DESIGN.md
+```
+
+把 `toss` 換成 `design-md/` 裡任一個資料夾名稱即可。也可以照下面的步驟：
 
 1. 把 `design-md/<品牌>/DESIGN.md` 複製到專案根目錄。
 2. 告訴代理：「所有介面都照 DESIGN.md 做。」

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Cookpad-inspired recipe list (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, recipes and authors are fictional; emoji stand in for photos. -->
+<style>
+  :root{--primary:#FF9933;--cream:#FFF3D8;--gold:#E9B83F;--ink:#000;--chip:#4A4A4A;--sub:#767676;--gray5:#CECECD;--hair:#ECEBE9;--page:#F8F6F2;
+    --font:"Noto Sans JP","Noto Sans CJK JP",system-ui,-apple-system,"Hiragino Sans",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--ink);width:390px;height:844px;overflow:hidden;line-break:strict;letter-spacing:-0.2px}
+  header{background:#fff;box-shadow:0 4px 4px rgba(0,0,0,.04);padding:10px 16px 12px}
+  .t{display:flex;align-items:center;gap:10px}
+  .mk{flex:1;font-size:20px;font-weight:800;display:flex;align-items:center;gap:6px}
+  .mk i{width:24px;height:24px;border-radius:50%;background:var(--primary);display:inline-block}
+  .w{height:36px;padding:0 12px;border-radius:8px;background:var(--primary);color:#FCFCFB;font-size:14px;font-weight:500;display:flex;align-items:center}
+  .s{margin-top:10px;height:40px;border:1px solid var(--hair);border-radius:9999px;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:16px;color:#4A4A4A}
+  h1{font-size:22px;font-weight:700;line-height:30px;padding:16px 16px 10px}
+  .chips{display:flex;gap:8px;padding:0 16px 14px;align-items:center;font-size:14px;color:var(--sub)}
+  .chips span.c{height:29px;padding:0 12px;border-radius:16px;background:var(--page);color:var(--chip);font-weight:500;display:flex;align-items:center}
+  .chips span.on{background:var(--chip);color:#fff}
+  .list{padding:0 16px}
+  .card{display:flex;background:#fff;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.1);margin-bottom:12px;overflow:hidden;height:161px}
+  .tx{flex:1;padding:14px 12px 12px 16px;display:flex;flex-direction:column}
+  .rk{width:22px;height:22px;border-radius:4px;background:#000;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+  .ti{font-size:18px;font-weight:700;line-height:24px}
+  .ing{font-size:12px;color:var(--sub);line-height:15px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ing i{font-style:normal;color:var(--gray5);margin:0 3px}
+  .au{margin-top:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub)}
+  .au b{width:20px;height:20px;border-radius:50%;background:var(--page);display:inline-block}
+  .ph{width:120px;flex:none;background:#F3E9DA;display:flex;flex-direction:column}
+  .ph span{flex:1;display:flex;align-items:center;justify-content:center;font-size:54px}
+  .ph em{font-style:normal;background:var(--cream);color:var(--primary);font-size:12px;font-weight:500;text-align:center;padding:4px 0;border-radius:0 0 8px 8px}
+</style>
+</head>
+<body>
+  <header><div class="t"><span class="mk"><i></i>kondate</span><span class="w">＋ レシピを書く</span></div><div class="s">🔍 から揚げ</div></header>
+  <h1>何度もつくりたくなる<br>「から揚げ」のレシピ</h1>
+  <div class="chips">つくれぽ数 <span class="c on">すべて</span><span class="c">10+</span><span class="c">100+</span></div>
+  <div class="list">
+    <div class="card"><div class="tx"><span class="rk">1</span><div class="ti">にんにく醤油の基本から揚げ</div><div class="ing">鶏もも肉<i>•</i>醤油<i>•</i>にんにく<i>•</i>生姜<i>•</i>片栗粉<i>•</i>サラダ油</div><div class="au"><b></b>はるの台所</div></div><div class="ph"><span>🍗</span><em>人気レシピ</em></div></div>
+    <div class="card"><div class="tx"><span class="rk">2</span><div class="ti">塩麹でやわらか★鶏むね唐揚げ</div><div class="ing">鶏むね肉<i>•</i>塩麹<i>•</i>酒<i>•</i>片栗粉<i>•</i>米粉</div><div class="au"><b></b>ゆいママ</div></div><div class="ph"><span>🍱</span></div></div>
+    <div class="card"><div class="tx"><span class="rk">3</span><div class="ti">冷めてもおいしい🍋レモン唐揚げ</div><div class="ing">鶏もも肉<i>•</i>レモン汁<i>•</i>はちみつ<i>•</i>醤油<i>•</i>片栗粉</div><div class="au"><b></b>こうたろう</div></div><div class="ph"><span>🍋</span></div></div>
+  </div>
+</body>
+</html>

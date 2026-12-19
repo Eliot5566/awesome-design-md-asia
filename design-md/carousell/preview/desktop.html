@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preview: Carousell-inspired desktop marketplace home (fictional app)</title>
+<!-- Desktop sample built by following ../DESIGN.md (Desktop Layout). App, listings and prices are fictional; gradients and emoji stand in for photos. -->
+<style>
+  :root{--primary:#008F79;--deep:#026958;--tint:#CCE9E4;--sell:#FF2636;--ink:#2C2C2D;--body:#57585A;--border:#C5C5C6;--surface:#F0F1F1;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--body);width:1280px;height:800px;overflow:hidden}
+  .strip{height:40px;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--ink)}
+  header{border-bottom:1px solid var(--surface);padding:0 64px}
+  .r1{height:56px;display:flex;align-items:center;gap:22px;font-size:14px;color:var(--ink)}
+  .mk{font-size:22px;font-weight:700;display:flex;align-items:center;gap:8px;margin-right:8px}
+  .mk i{width:24px;height:24px;border-radius:7px;background:var(--sell);display:inline-block}
+  .r1 .sp{flex:1}
+  .r1 b{font-weight:600}
+  .sell{height:32px;padding:0 14px;border-radius:4px;background:var(--sell);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center}
+  .r2{display:flex;gap:0;padding-bottom:14px;align-items:center}
+  .f{height:48px;background:var(--surface);display:flex;align-items:center;padding:0 14px;font-size:14px;gap:8px}
+  .f.q{width:709px;border-radius:4px 0 0 4px}
+  .f.l{flex:1;border-left:1px solid #fff}
+  .go{margin-left:8px;width:64px;height:40px;border-radius:4px;background:var(--primary);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center}
+  main{padding:0 64px}
+  .ban{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  .ban div{height:170px;border-radius:8px;color:#fff;padding:22px;font-size:26px;font-weight:700;line-height:1.2}
+  .ban small{display:block;font-size:14px;font-weight:400;margin-top:8px}
+  h2{font-size:24px;font-weight:600;line-height:32px;color:var(--ink);margin:26px 0 14px;display:flex;justify-content:space-between;align-items:baseline}
+  h2 a{font-size:14px;font-weight:400;color:var(--primary)}
+  .cats{display:grid;grid-template-columns:repeat(9,1fr);gap:24px}
+  .cats div{height:120px;background:var(--surface);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:14px;text-align:center}
+  .cats i{font-style:normal;font-size:36px}
+  .chips{display:flex;gap:8px;margin-top:4px}
+  .chips span{height:42px;padding:0 18px;border:1px solid var(--border);border-radius:20px;font-size:14px;color:var(--ink);display:flex;align-items:center}
+  .chips span.on{background:var(--tint);border-color:var(--deep)}
+</style>
+</head>
+<body>
+  <div class="strip">🛡️ Buyer Protection: shop with peace of mind ›</div>
+  <header>
+    <div class="r1"><span class="mk"><i></i>Swapsy</span><span>Electronics</span><span>Fashion</span><span>Home &amp; Living</span><span>Cars</span><span>Property</span><span>All categories</span><span class="sp"></span><b>Register</b><b>Login</b><span class="sell">Sell</span></div>
+    <div class="r2"><div class="f q">🔍 Search for an item</div><div class="f l">📍 Singapore</div><span class="go">Search</span></div>
+  </header>
+  <main>
+    <div class="ban"><div style="background:linear-gradient(120deg,#2B2D6E,#6A3FB5)">Year-end clear-out<small>List your first item in 30 seconds</small></div><div style="background:linear-gradient(120deg,#7A2A1F,#D0573A)">Weekend live auction<small>Bags, watches and collectibles, Sat 8pm</small></div></div>
+    <h2>What would you like to find? <a>See all categories</a></h2>
+    <div class="cats"><div><i>📱</i>Mobile Phones</div><div><i>🧸</i>Toys &amp; Collectibles</div><div><i>🛋️</i>Home &amp; Services</div><div><i>🏠</i>Property</div><div><i>🚗</i>Cars</div><div><i>💻</i>Computers</div><div><i>👗</i>Women's Fashion</div><div><i>👕</i>Men's Fashion</div><div><i>💍</i>Luxury</div></div>
+    <h2>Trending now <a>See more</a></h2>
+    <div class="chips"><span class="on">Bicycle</span><span>Coffee table</span><span>Lego</span><span>Monitor</span><span>Air fryer</span><span>Rice cooker</span></div>
+  </main>
+</body>
+</html>

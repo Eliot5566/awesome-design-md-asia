@@ -2,17 +2,21 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
+[![Brands](https://img.shields.io/badge/DESIGN.md-17_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+
 東京から台北、ジャカルタまで、アジアの人気アプリの見た目を AI コーディングエージェントに伝えるための DESIGN.md 集です。多くのデザインファイルが触れていない、日本語・中国語・韓国語・タイ語・ベトナム語の組版ルールも含めています。
 
 プロジェクトに置いてエージェントに従うよう指示すれば、欧米の SaaS 管理画面のような汎用的な画面ではなく、台湾の EC アプリ、韓国のフィンテック、東南アジアのフードデリバリーのような画面を作れるようになります。
 
-![14 の DESIGN.md から作ったサンプル画面](docs/hero.png)
+**[ギャラリーサイトを見る →](https://eliot5566.github.io/awesome-design-md-asia/)** 全ブランドを 1 ページで比較でき、カラーはクリックでコピー、スマホ版と PC 版のサンプルもあります。
+
+![17 の DESIGN.md から作ったサンプル画面](docs/hero.png)
 
 *各 DESIGN.md に従って作ったスマホ画面（390 px）です。アプリ名・商品・価格は架空のもので、ブランドのイラストや素材は使っていません。*
 
 各ブランドには PC 向け Web ページ（1280 px）のサンプルもあります。1 つの DESIGN.md でスマホと Web の両方をカバーします。各ファイルには、ブランドの PC サイトから計測した「Desktop Layout」セクションと、中間サイズのレスポンシブルールがあります。
 
-![同じ 14 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
+![同じ 17 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
 
 ## なぜ作ったか
 
@@ -42,6 +46,9 @@
 | [楽天市場](design-md/rakuten/) | 日本 | ネット通販モール | 12px の高密度な文字、角丸 4px、価格とアクションは同じ深い赤 |
 | [Agoda](design-md/agoda/) | アジア | ホテル・旅行予約 | 青いピル型の検索ボタン、浮いた白いカード、赤い価格、緑のお得タグ |
 | [Gojek](design-md/gojek/) | インドネシア | スーパーアプリ | 鮮やかな緑、紺色のセクション、サービスごとに 1 組の配色 |
+| [Klook](design-md/klook/) | アジア | 旅行・体験予約 | 検索とお得タグだけオレンジ、細い枠の写真カード、紫の評価チップ |
+| [Cookpad](design-md/cookpad/) | 日本 | レシピコミュニティ | 温かみのあるベージュ、白いレシピカード、太字タイトルとグレーの材料 |
+| [Carousell](design-md/carousell/) | 東南アジア | フリマ | チャコールとグレー、正方形の商品写真、青緑の検索、赤い「出品」ボタン 1 つ |
 
 次の候補: Shopee、Naver、Coupang、Pinkoi。今回はログイン画面やボット対策のため公開ページを計測できませんでした。[投票・リクエストはこちら](../../issues)。
 
@@ -59,6 +66,14 @@
 | [typography/id.md](typography/id.md) | インドネシア語・マレー語 |
 
 ## 使い方
+
+インストール不要、1 行で取得できます：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/main/design-md/toss/DESIGN.md -o DESIGN.md
+```
+
+`toss` を `design-md/` 内の任意のフォルダ名に置き換えてください。手順で行う場合：
 
 1. `design-md/<ブランド>/DESIGN.md` をプロジェクトのルートにコピーします。
 2. エージェントに「UI はすべて DESIGN.md に従って」と伝えます。

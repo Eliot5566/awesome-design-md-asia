@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Carousell-inspired marketplace home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, listings and prices are fictional; emoji stand in for photos. -->
+<style>
+  :root{--primary:#008F79;--deep:#026958;--tint:#CCE9E4;--sell:#FF2636;--ink:#2C2C2D;--body:#57585A;--border:#C5C5C6;--surface:#F0F1F1;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang TC","Noto Sans","Noto Sans CJK TC",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--font);background:#fff;color:var(--body);width:390px;height:844px;overflow:hidden;position:relative}
+  .hd{height:48px;display:flex;align-items:center;padding:0 16px;gap:16px;font-size:14px;font-weight:600;color:var(--ink)}
+  .mk{margin-right:auto;font-size:20px;font-weight:700;display:flex;align-items:center;gap:6px}
+  .mk i{width:22px;height:22px;border-radius:6px;background:var(--sell);display:inline-block}
+  .s{margin:4px 16px 0;height:48px;background:var(--surface);border-radius:4px;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:14px}
+  h2{font-size:18px;font-weight:600;line-height:26px;color:var(--ink);padding:18px 16px 10px}
+  .cats{display:flex;gap:8px;padding:0 16px}
+  .cats div{flex:1;height:96px;background:var(--surface);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;text-align:center}
+  .cats i{font-style:normal;font-size:30px}
+  .chips{display:flex;gap:8px;padding:0 16px;overflow:hidden}
+  .chips span{flex:none;height:36px;padding:0 14px;border:1px solid var(--border);border-radius:20px;font-size:14px;color:var(--ink);display:flex;align-items:center}
+  .chips span.on{background:var(--tint);border-color:var(--deep)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 8px;padding:14px 16px 0}
+  .sel{display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:6px}
+  .sel b{width:20px;height:20px;border-radius:50%;background:var(--surface);display:inline-block}
+  .ph{aspect-ratio:1;background:#F4F1EC;display:flex;align-items:center;justify-content:center;font-size:64px}
+  .ti{font-size:14px;font-weight:600;line-height:22px;margin-top:6px;height:44px;overflow:hidden}
+  .pr{font-size:16px;font-weight:600;color:var(--ink);line-height:24px}
+  .cd{font-size:14px}
+  .fab{position:absolute;right:16px;bottom:48px;height:48px;padding:0 24px;border-radius:44px;background:var(--sell);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;gap:6px;box-shadow:0 8px 12px rgba(44,44,45,.27),0 0 0 1px rgba(44,44,45,.07)}
+</style>
+</head>
+<body>
+  <div class="hd"><span class="mk"><i></i>Swapsy</span><span>Register</span><span>Login</span></div>
+  <div class="s">🔍 Search for an item</div>
+  <h2>What would you like to find?</h2>
+  <div class="cats"><div><i>📱</i>Phones</div><div><i>🧸</i>Toys</div><div><i>🛋️</i>Home</div><div><i>👗</i>Fashion</div></div>
+  <h2>Trending now</h2>
+  <div class="chips"><span class="on">Bicycle</span><span>Coffee table</span><span>Lego</span><span>Monitor</span></div>
+  <div class="grid">
+    <div><div class="sel"><b></b>joanne_sg</div><div class="ph">🚲</div><div class="ti">Foldable bicycle 20 inch, lightly used</div><div class="pr">S$180</div><div class="cd">Lightly used</div></div>
+    <div><div class="sel"><b></b>kai.deals</div><div class="ph">🪑</div><div class="ti">Solid wood dining chair, set of 2</div><div class="pr">S$60</div><div class="cd">Well used</div></div>
+    <div><div class="sel"><b></b>mei.closet</div><div class="ph">👜</div><div class="ti">Canvas tote bag, beige</div><div class="pr">S$15</div><div class="cd">Brand new</div></div>
+    <div><div class="sel"><b></b>techtrade88</div><div class="ph">🎧</div><div class="ti">Wireless headphones with case</div><div class="pr">S$45</div><div class="cd">Like new</div></div>
+  </div>
+  <span class="fab">📷 Sell</span>
+</body>
+</html>

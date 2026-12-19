@@ -2,17 +2,21 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
+[![Brands](https://img.shields.io/badge/DESIGN.md-17_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+
 DESIGN.md files that teach AI coding agents what popular Asian apps look like, from Tokyo to Taipei to Jakarta, including the part most design files skip: how to set Chinese, Japanese, Korean, Thai and Vietnamese text properly.
 
 Drop one into your project, tell your agent to follow it, and the screens it builds will look like a Taiwanese shopping app, a Korean fintech flow or a Southeast Asian food delivery app instead of a generic Western SaaS dashboard.
 
-![Sample screens built from fourteen DESIGN.md files](docs/hero.png)
+**[Browse the gallery →](https://eliot5566.github.io/awesome-design-md-asia/)** Every brand on one page, with color swatches you can copy and phone and desktop samples.
+
+![Sample screens built from seventeen DESIGN.md files](docs/hero.png)
 
 *Phone screens (390 px) built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
 Every brand also has a desktop web version (1280 px). The same DESIGN.md covers both: each file has a Desktop Layout section measured from the brand's desktop site, plus responsive rules for the sizes in between.
 
-![Desktop pages built from the same fourteen DESIGN.md files](docs/hero-desktop.png)
+![Desktop pages built from the same seventeen DESIGN.md files](docs/hero-desktop.png)
 
 ## Why this exists
 
@@ -42,6 +46,9 @@ Every file here is:
 | [Rakuten Ichiba](design-md/rakuten/) | Japan | Online mall | Dense 12px text, 4px corners, one crimson for prices and actions |
 | [Agoda](design-md/agoda/) | Asia | Hotel and travel booking | Blue search pill, floating white cards, red prices, green deal tags |
 | [Gojek](design-md/gojek/) | Indonesia | Super app | Bold green, navy sections, one color pair per service line |
+| [Klook](design-md/klook/) | Asia | Activities and travel experiences | One orange for search and deals, bordered photo cards, violet rating chips |
+| [Cookpad](design-md/cookpad/) | Japan | Recipe community | Warm beige, white recipe cards, bold titles over gray ingredients |
+| [Carousell](design-md/carousell/) | Southeast Asia | Secondhand marketplace | Charcoal and gray, square listing photos, teal search, one red Sell button |
 
 Next up: Shopee, Naver, Coupang, Pinkoi. Their public pages could not be measured this round (sign-in walls or bot checks). [Vote or request a brand](../../issues).
 
@@ -59,6 +66,14 @@ Shared rules that every brand file points to: font stacks, line height, letter s
 | [typography/id.md](typography/id.md) | Indonesian and Malay |
 
 ## How to use
+
+One line, no install:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/main/design-md/toss/DESIGN.md -o DESIGN.md
+```
+
+Replace `toss` with any folder name in `design-md/`. Or step by step:
 
 1. Copy `design-md/<brand>/DESIGN.md` into the root of your project.
 2. Tell your agent: "Follow DESIGN.md for all UI work."

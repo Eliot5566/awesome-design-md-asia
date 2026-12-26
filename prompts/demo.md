@@ -105,3 +105,23 @@ Each brand's `preview/desktop.html` was made from the same DESIGN.md. To compare
 ## Wongnai (Thai)
 
 > Build a single mobile HTML page for a fictional Thai food guide: a white header with search and an avatar button, a campaign banner, a row of colored category icons with labels, and a white "แนะนำสำหรับคุณ" section with tabs (active tab in blue with an underline) and a two-column grid of restaurant cards with photo, red rating badge, name, category and review count. Use gradients for photos. Follow DESIGN.md.
+
+## PChome 24h (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional Taiwanese online mall: an app banner, a red header with a menu icon, wordmark, white search field and cart, white category tabs on the red with the active one underlined, a campaign banner beside a one-day deal card, four round red shortcuts, and a white "熱門推薦" panel with a two-column product grid (square photo, coral discount pill, two-line name, red price, struck original price). Use emoji for products. Follow DESIGN.md.
+
+## 104 Job Bank (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional Taiwanese job site showing results for "設計師": an app banner, a header, a gray search field, three text tabs with the active one in orange, outlined filter pills, a result count, and job rows with a blue title (keyword in red), company and industry, place, experience and education, monthly pay, benefit tags and a green note about when the employer last handled applications. Follow DESIGN.md.
+
+## Tabelog (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese restaurant guide to Tokyo: a thin orange line above a white header, a gray area field, filter chips, a "ランキング TOP3" row of photo cards with rank ribbons and red scores, and a listing with name, station distance and cuisine, three photos edge to edge, a two-line description, stars with a two-decimal score, dinner and lunch budgets, and a seven-day seat calendar. Use gradients for photos. Follow DESIGN.md.
+
+## Yahoo! JAPAN (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese portal: a header with login and icons, a search bar with a blue button, a weather strip, a row of service icons, filled tabs with the active one in coral, and a list of one-line bold headlines with square thumbnails, comment counts and times. Use gradients for photos and invent every headline. Follow DESIGN.md.
+
+## Kurly (Korean)
+
+> Build a single mobile HTML page for a fictional Korean grocery store: a deep purple header with an app bar and a two-way store switch, text tabs, a seasonal banner with a counter pill, a row of shortcut tiles, and a "지금 가장 많이 담는 특가" row of product cards with tall photos, an outlined "담기" button, name, struck price, orange discount rate, bold price and review count, plus a four-icon tab bar. Use emoji for products. Follow DESIGN.md.

@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-25_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 一組給 AI 程式代理看的 DESIGN.md，讓它知道亞洲熱門 App 長什麼樣子，從東京、台北到雅加達都有。也包括大多數設計檔都略過的部分：中文、日文、韓文、泰文、越南文該怎麼排版。
 
@@ -10,13 +10,13 @@
 
 **[瀏覽網站圖庫 →](https://eliot5566.github.io/awesome-design-md-asia/)** 所有品牌一頁看完，色票可以直接點擊複製，也有手機版和電腦版範例。
 
-![依照二十五份 DESIGN.md 做出的範例畫面](docs/hero.png)
+![依照三十份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *依照每份 DESIGN.md 做出的手機畫面（390 px）。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
 每個品牌也都有電腦版網頁範例（1280 px）。同一份 DESIGN.md 同時適用手機和網頁：每份檔案都有從品牌電腦版網站量測的「Desktop Layout」段落，以及中間尺寸的響應式規則。
 
-![依照同樣二十五份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
+![依照同樣三十份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
 ## 有沒有 DESIGN.md 的差別
 
@@ -63,6 +63,11 @@
 | [Olive Young](design-md/oliveyoung/) | 韓國 | 美妝保養零售 | 無框商品卡、黑色排名方塊、珊瑚色售價、萊姆綠 BEST 標籤 |
 | [Tiki](design-md/tiki/) | 越南 | 電商平台 | 淡紫灰底白色面板、藍色操作、深藍保證列、上標的 ₫ |
 | [Wongnai](design-md/wongnai/) | 泰國 | 餐廳評論與美食指南 | 藍灰底、天藍色搜尋與分頁、紅色評分標籤 |
+| [PChome 24h](design-md/pchome/) | 台灣 | 線上購物 | 紅色頁首、灰底白色 12px 卡片、珊瑚色折扣標籤、紅色 Montserrat 價格 |
+| [104 人力銀行](design-md/job104/) | 台灣 | 求職 | 橘色搜尋與分頁、藍色職稱搭紅色關鍵字、先列地點與薪資再談描述 |
+| [食べログ](design-md/tabelog/) | 日本 | 餐廳評論與訂位 | 暖白底、沙色框線、兩位小數評分、每列都有空位日曆 |
+| [Yahoo! JAPAN](design-md/yahoo-japan/) | 日本 | 入口網站與新聞 | 密集三欄、藍框方塊、一行標題、手機版珊瑚色分頁 |
+| [Kurly](design-md/kurly/) | 韓國 | 生鮮配送 | 深紫色外框、直式食物照、每張卡片都有加入購物車、橘色只給折扣 |
 
 接下來：蝦皮、Naver、Coupang、Pinkoi、ZOZOTOWN。這次因為登入牆、機器人驗證或電腦版頁面被擋，沒辦法完整量測它們的公開頁面。[提出想要的品牌](../../issues/new?template=brand-request.yml)或[回報數值錯誤](../../issues/new?template=correction.yml)。
 

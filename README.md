@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-25_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 DESIGN.md files that teach AI coding agents what popular Asian apps look like, from Tokyo to Taipei to Jakarta, including the part most design files skip: how to set Chinese, Japanese, Korean, Thai and Vietnamese text properly.
 
@@ -10,13 +10,13 @@ Drop one into your project, tell your agent to follow it, and the screens it bui
 
 **[Browse the gallery →](https://eliot5566.github.io/awesome-design-md-asia/)** Every brand on one page, with color swatches you can copy and phone and desktop samples.
 
-![Sample screens built from twenty-five DESIGN.md files](docs/hero.png)
+![Sample screens built from thirty DESIGN.md files](docs/hero.png)
 
 *Phone screens (390 px) built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
 Every brand also has a desktop web version (1280 px). The same DESIGN.md covers both: each file has a Desktop Layout section measured from the brand's desktop site, plus responsive rules for the sizes in between.
 
-![Desktop pages built from the same twenty-five DESIGN.md files](docs/hero-desktop.png)
+![Desktop pages built from the same thirty DESIGN.md files](docs/hero-desktop.png)
 
 ## With vs without DESIGN.md
 
@@ -63,6 +63,11 @@ Every file here is:
 | [Olive Young](design-md/oliveyoung/) | Korea | Health and beauty retail | Frameless product cards, black rank squares, coral prices, lime BEST tags |
 | [Tiki](design-md/tiki/) | Vietnam | Marketplace | Lavender-gray page, white panels, blue actions, navy trust bar, raised ₫ |
 | [Wongnai](design-md/wongnai/) | Thailand | Restaurant reviews and food guide | Blue-gray page, sky blue search and tabs, red rating badges |
+| [PChome 24h](design-md/pchome/) | Taiwan | Online mall | Red header, white 12px cards on gray, coral discount pills, red Montserrat prices |
+| [104 Job Bank](design-md/job104/) | Taiwan | Job search | Orange search and tabs, blue titles with the keyword in red, pay and place before prose |
+| [Tabelog](design-md/tabelog/) | Japan | Restaurant reviews and booking | Warm off-white, sand borders, two-decimal scores, a seat calendar in every row |
+| [Yahoo! JAPAN](design-md/yahoo-japan/) | Japan | Portal and news | Three dense columns, blue-bordered boxes, one-line headlines, coral phone tabs |
+| [Kurly](design-md/kurly/) | Korea | Grocery delivery | Deep purple frame, tall food photos, a cart button on every card, orange only for discounts |
 
 Next up: Shopee, Naver, Coupang, Pinkoi, ZOZOTOWN. Their public pages could not be fully measured this round (sign-in walls, bot checks or blocked desktop pages). [Request a brand](../../issues/new?template=brand-request.yml) or [report a wrong value](../../issues/new?template=correction.yml).
 

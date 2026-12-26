@@ -5,7 +5,7 @@ description: Style UI after a popular Asian app (Taiwan, Japan, Korea, Southeast
 
 # Asia DESIGN.md
 
-This skill gives you 25 DESIGN.md files measured from the public websites of popular Asian apps, plus typography rules for Asian scripts. Each file covers phone screens and desktop web pages.
+This skill gives you 30 DESIGN.md files measured from the public websites of popular Asian apps, plus typography rules for Asian scripts. Each file covers phone screens and desktop web pages.
 
 ## Steps
 
@@ -51,5 +51,10 @@ curl -fsSL https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/ma
 | `oliveyoung` | Olive Young | Korea | Health and beauty retail | Frameless product cards, black rank squares, coral prices, lime BEST tags | - |
 | `tiki` | Tiki | Vietnam | Marketplace | Lavender-gray page, white panels, blue actions, navy trust bar, raised ₫ | `vi` |
 | `wongnai` | Wongnai | Thailand | Restaurant reviews and food guide | Blue-gray page, sky blue search and tabs, red rating badges | `th` |
+| `pchome` | PChome 24h | Taiwan | Online mall | Red header, white 12px cards on gray, coral discount pills, red Montserrat prices | `zh-tw` |
+| `job104` | 104 Job Bank | Taiwan | Job search | Orange search and tabs, blue titles with the keyword in red, pay and place before prose | `zh-tw` |
+| `tabelog` | Tabelog | Japan | Restaurant reviews and booking | Warm off-white, sand borders, two-decimal scores, a seat calendar in every row | `ja` |
+| `yahoo-japan` | Yahoo! JAPAN | Japan | Portal and news | Three dense columns, blue-bordered boxes, one-line headlines, coral phone tabs | `ja` |
+| `kurly` | Kurly | Korea | Grocery delivery | Deep purple frame, tall food photos, a cart button on every card, orange only for discounts | `ko` |
 
 Gallery with phone and desktop samples: https://eliot5566.github.io/awesome-design-md-asia/

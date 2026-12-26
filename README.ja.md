@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-25_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 東京から台北、ジャカルタまで、アジアの人気アプリの見た目を AI コーディングエージェントに伝えるための DESIGN.md 集です。多くのデザインファイルが触れていない、日本語・中国語・韓国語・タイ語・ベトナム語の組版ルールも含めています。
 
@@ -10,13 +10,13 @@
 
 **[ギャラリーサイトを見る →](https://eliot5566.github.io/awesome-design-md-asia/)** 全ブランドを 1 ページで比較でき、カラーはクリックでコピー、スマホ版と PC 版のサンプルもあります。
 
-![25 の DESIGN.md から作ったサンプル画面](docs/hero.png)
+![30 の DESIGN.md から作ったサンプル画面](docs/hero.png)
 
 *各 DESIGN.md に従って作ったスマホ画面（390 px）です。アプリ名・商品・価格は架空のもので、ブランドのイラストや素材は使っていません。*
 
 各ブランドには PC 向け Web ページ（1280 px）のサンプルもあります。1 つの DESIGN.md でスマホと Web の両方をカバーします。各ファイルには、ブランドの PC サイトから計測した「Desktop Layout」セクションと、中間サイズのレスポンシブルールがあります。
 
-![同じ 25 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
+![同じ 30 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
 
 ## DESIGN.md のあり・なし
 
@@ -63,6 +63,11 @@
 | [Olive Young](design-md/oliveyoung/) | 韓国 | ヘルス＆ビューティー | 枠のない商品カード、黒い順位マス、コーラルの価格、ライムの BEST タグ |
 | [Tiki](design-md/tiki/) | ベトナム | マーケットプレイス | ラベンダーグレーの背景に白いパネル、青い操作、紺の安心バー、上付きの ₫ |
 | [Wongnai](design-md/wongnai/) | タイ | レストランレビュー・グルメガイド | 青みのグレー背景、スカイブルーの検索とタブ、赤い評価バッジ |
+| [PChome 24h](design-md/pchome/) | 台湾 | オンラインモール | 赤いヘッダー、グレー地に白い 12px カード、コーラルの割引ピル、赤い Montserrat の価格 |
+| [104 Job Bank](design-md/job104/) | 台湾 | 求人検索 | オレンジの検索とタブ、青い職種名に赤いキーワード、勤務地と給与を先に表示 |
+| [食べログ](design-md/tabelog/) | 日本 | レストランレビュー・予約 | 温かみのあるオフホワイト、砂色の罫線、小数点 2 桁の点数、各行に空席カレンダー |
+| [Yahoo! JAPAN](design-md/yahoo-japan/) | 日本 | ポータル・ニュース | 情報量の多い 3 カラム、青い罫線のボックス、1 行見出し、スマホはコーラルのタブ |
+| [Kurly](design-md/kurly/) | 韓国 | 生鮮食品の配送 | 深い紫の枠、縦長の食品写真、全カードにカートボタン、オレンジは割引だけ |
 
 次の候補: Shopee、Naver、Coupang、Pinkoi、ZOZOTOWN。今回はログイン画面、ボット対策、PC 版ページのブロックのため公開ページを十分に計測できませんでした。[ブランドをリクエスト](../../issues/new?template=brand-request.yml)、[値の誤りを報告](../../issues/new?template=correction.yml)。
 

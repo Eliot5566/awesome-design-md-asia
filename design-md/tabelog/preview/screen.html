@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: Tabelog-inspired restaurant guide (fictional site)</title>
+<!-- Sample screen built by following ../DESIGN.md. Names, numbers and text are fictional; gradients and emoji stand in for photos and icons. -->
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}i,em{font-style:normal}
+  :root{--o:#FFAA00;--oa:#FF9600;--ot:#A85D00;--l:#0066CC;--ink:#13131E;--b:#595960;--br:#463F2D;--red:#E10000;--gr:#82AD24;--sand:#EEECE4;--pg:#FAF8F5;--bd:#E0DCCC;--bs:#D6CEB4}
+  body{font-family:"Noto Sans JP","Hiragino Sans",Meiryo,sans-serif;color:var(--b);background:var(--pg);font-size:13px}
+  .st{color:var(--o);letter-spacing:-1px}.st s{color:#DDD8CC;text-decoration:none}
+  .cal{display:flex;border:1px solid #E9E9E9;background:#fff;text-align:center;font-size:10px;color:var(--ink)}.cal div{flex:1;border-left:1px solid #E9E9E9}.cal div:first-child{flex:0 0 36px;border:0;background:#F7F7F7;display:flex;align-items:center;justify-content:center;line-height:13px}
+  .cal b{display:block;font-weight:400;border-bottom:1px solid #E9E9E9;line-height:18px}.cal u{display:block;text-decoration:none;font-size:12px;margin-top:5px;line-height:14px}.cal em{display:block;color:var(--ot);font-weight:700;font-size:13px;line-height:18px}.cal .sa{color:var(--l)}.cal .su{color:#E64C30}.cal .no{color:#B4B4B4;font-weight:400}
+  .pt{display:inline-block;border:1px solid var(--bs);color:#797152;background:#fff;font-size:10px;font-weight:700;padding:2px 6px}
+  .rb{position:absolute;color:#fff;text-align:center;font-weight:600;clip-path:polygon(0 0,100% 0,100% 100%,50% 84%,0 100%)}
+  header{height:51px;border-top:3px solid var(--o);background:#fff;text-align:center;line-height:48px;font-size:19px;font-weight:700;color:var(--ink);position:relative;border-bottom:1px solid var(--sand)}header span{position:absolute;right:14px;top:0;font-size:10px;line-height:48px}
+  .se{background:#fff;padding:14px 16px 12px;border-bottom:1px solid var(--bd)}.f{height:45px;border-radius:4px;background:#F4F4F4;display:flex;align-items:center;padding:0 12px;color:var(--ink);font-size:14px;gap:10px}.f a{margin-left:auto;color:var(--l);font-weight:700;font-size:13px}
+  .ch{display:flex;gap:8px;margin-top:12px;align-items:center}.ch span{height:35px;border:1px solid #E1E1E1;border-radius:35px;padding:0 14px;line-height:33px;color:var(--ink)}.ch a{color:var(--l);font-weight:600}
+  h2{font-size:14px;color:var(--ink);padding:16px 16px 0;line-height:16px}.tb{display:flex;gap:4px;padding:2px 16px 0;color:var(--ink);font-size:14px}.tb span{padding:10px 9px;line-height:16px}.tb .on{color:var(--ot);font-weight:700;border-bottom:2px solid var(--oa)}
+  .rk{display:flex;gap:8px;padding:12px 16px 14px;width:520px;border-bottom:1px solid var(--sand)}.rc{width:152px;height:145px;border:1px solid var(--sand);border-radius:6px;background:#fff;overflow:hidden;flex:none}.ph{height:94px;position:relative}.rb{left:8px;top:0;width:20px;height:31px;font-size:12px;line-height:26px}.rc h3{position:absolute;left:8px;bottom:6px;color:#fff;font-size:13px}.rc p{font-size:11px;padding:6px 8px;line-height:19px}.rc p b{font-size:16px;color:var(--red)}
+  .ct{padding:10px 16px;color:var(--ink);font-weight:700;font-size:14px;display:flex;justify-content:space-between}.ct i{font-size:10px;font-weight:400;color:var(--b)}
+  .rw{background:#fff;border-top:1px solid var(--sand);padding:12px 16px}.rw h4{font-size:16px;color:var(--ink);line-height:21px;display:flex;justify-content:space-between}.rw h4 i{color:#C8C3B0;font-weight:400}.mt{font-size:12px;line-height:17px;margin-top:4px}
+  .p3{display:flex;gap:1px;margin:9px -16px 10px}.p3 div{flex:1;height:108px}.ds{line-height:17px}.sc{margin:8px 0 6px;font-size:14px;line-height:18px}.sc b{font-size:17px;color:var(--ink)}.bg{font-size:13px;margin-bottom:8px}
+  body{width:390px;height:844px;overflow:hidden}
+</style>
+</head>
+<body>
+<header>おいし帖<span>🔒 ログイン</span></header>
+<div class="se"><div class="f">🔍 東京<a>変更</a></div><div class="ch"><span>☰</span><span>空席あり</span><span>予算 ▾</span><a>他の検索条件</a></div></div>
+<h2>東京ランキング TOP3</h2><div class="tb"><span class="on">レストラン</span><span>ランチ</span><span>居酒屋</span><span>焼肉</span></div>
+<div class="rk"><div class="rc"><div class="ph" style="background:linear-gradient(135deg,#1F3A46,#C98A5B)"><span class="rb" style="background:#AE9436;color:#13131E">1</span><h3>鮨 みなと川</h3></div><p>築地 / 寿司<br><span class="st">★★★★★</span> <b>4.52</b></p></div><div class="rc"><div class="ph" style="background:linear-gradient(135deg,#4B2A22,#D9A05B)"><span class="rb" style="background:#6B6F7D;color:#fff">2</span><h3>ビストロ灯</h3></div><p>神楽坂 / フレンチ<br><span class="st">★★★★★</span> <b>4.48</b></p></div><div class="rc"><div class="ph" style="background:linear-gradient(135deg,#2B1D16,#B4552D)"><span class="rb" style="background:#9A6C46;color:#fff">3</span><h3>炭火 とりよし</h3></div><p>恵比寿 / 焼鳥<br><span class="st">★★★★★</span> <b>4.41</b></p></div></div>
+<div class="ct">東京のお店<i>12,480件</i></div>
+<div class="rw"><h4>炉ばた しおさい<i>🔖</i></h4><div class="mt">新宿西口駅 180m / 居酒屋、海鮮、日本酒バー</div>
+<div class="p3"><div style="background:linear-gradient(135deg,#2C5364,#D8A66B)"></div><div style="background:linear-gradient(135deg,#5A3A22,#D98B4A)"></div><div style="background:linear-gradient(135deg,#C8501E,#F2C14E)"></div></div>
+<div class="ds">【駅から3分】港直送の刺身と炭火の炉ばた焼き。席の間隔が広く、少人数でも落ち着けます。</div>
+<div class="sc"><span class="st">★★★<s>★★</s></span> <b>3.42</b>　💬 214人　🔖 5,870人</div><div class="bg">🌙 ￥4,000～￥4,999　☀️ ￥1,000～￥1,999</div><div class="cal"><div>空席<br>情報</div><div><b class="sa">土</b><u class="sa">26</u><em class="no">×</em></div><div><b class="su">日</b><u class="su">27</u><em class="">○</em></div><div><b class="">月</b><u class="">28</u><em class="">○</em></div><div><b class="">火</b><u class="">29</u><em class="">△</em></div><div><b class="">水</b><u class="">30</u><em class="">○</em></div><div><b class="">木</b><u class="">31</u><em class="no">×</em></div><div><b class="su">金</b><u class="su">1/1</u><em class="no">休</em></div></div></div><div class="rw" style="margin-top:10px"><h4>麺処 つむぎ<i>🔖</i></h4></div>
+</body>
+</html>

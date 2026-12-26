@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview: PChome 24h-inspired home (fictional app)</title>
+<!-- Sample screen built by following ../DESIGN.md. App, products and prices are fictional. -->
+<style>
+  :root{--red:#EA1717;--deep:#AA0000;--coral:#FD7777;--ink:#2B2B2B;--body:#414141;--muted:#969696;--page:#F2F2F2;--hl:#E5E5E5;
+    --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",Roboto,Helvetica,Arial,sans-serif;--num:Montserrat,"Noto Sans TC",Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .card{background:#fff;border-radius:12px;box-shadow:0 2px 0 rgba(43,43,43,.1)}
+  .pc .ph{aspect-ratio:1;border-radius:8px;box-shadow:0 0 0 1px #F2F2F2;display:flex;align-items:center;justify-content:center;font-size:52px}
+  .tg{display:flex;align-items:center;gap:6px;margin-top:8px}.tg b{background:var(--coral);color:#fff;font-size:12px;font-weight:700;border-radius:12px;padding:1px 8px;line-height:18px}.tg span{font-size:12px;font-weight:500;color:var(--coral)}
+  .nm{font-size:14px;line-height:21px;height:42px;overflow:hidden;margin-top:4px}
+  .pr{font-family:var(--num);font-size:16px;font-weight:600;color:var(--red);line-height:21px;margin-top:4px}
+  .op{font-family:var(--num);font-size:12px;font-weight:500;color:var(--muted);text-decoration:line-through}
+  h2{font-size:16px;font-weight:700;line-height:24px}
+  .sc div{text-align:center;font-size:13px;color:var(--ink)}.sc i{display:flex;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-size:24px;align-items:center;justify-content:center;margin:0 auto 6px}
+  body{font-family:var(--font);color:var(--ink);background:var(--page);width:390px;height:844px;overflow:hidden;position:relative;line-break:strict}
+  .ab{height:52px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 16px}.ab i{width:36px;height:36px;border-radius:8px;background:var(--red);flex:none}.ab div{flex:1;font-size:12px;line-height:18px}.ab b{font-weight:500}.ab span{color:var(--body)}
+  .ab a{height:24px;padding:0 8px;border-radius:8px;box-shadow:0 0 0 1px var(--red);color:var(--red);font-size:12px;font-weight:500;display:flex;align-items:center}
+  .hd{background:var(--red);padding:8px 16px 0}
+  .r1{display:flex;align-items:center;gap:10px;color:#fff;font-size:20px}.lg{font-weight:800;font-style:italic;font-size:20px}
+  .s{flex:1;height:32px;background:#fff;border-radius:8px;box-shadow:0 4px 8px rgba(43,43,43,.1);display:flex;align-items:center;padding:0 10px;font-size:12px;color:var(--muted)}
+  .tabs{display:flex;gap:24px;padding:10px 0 10px;color:#fff;font-size:16px;white-space:nowrap}.tabs .on{font-weight:700;border-bottom:2px solid #fff}
+  .ban{display:flex;gap:8px;padding:12px}.ban>div{border-radius:12px;height:200px}
+  .sc{display:flex;justify-content:space-between;padding:4px 20px 14px}
+  .sec{margin:0 12px;padding:16px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+  nav{position:absolute;bottom:0;left:0;right:0;height:62px;background:#fff;border-top:1px solid var(--hl);display:flex;justify-content:space-around;align-items:center;font-size:12px;font-weight:500;color:var(--muted);text-align:center}nav i{display:block;font-style:normal;font-size:18px}
+</style>
+</head>
+<body>
+  <div class="ab"><i></i><div><b>快購網 App</b><br><span>用 App 享受更好的購物體驗</span></div><a>立即體驗</a></div>
+  <div class="hd"><div class="r1"><span>☰</span><span class="lg">快購網</span><div class="s">吸塵器</div><span>🛒</span></div>
+  <div class="tabs"><span class="on">精選</span><span>3C</span><span>周邊</span><span>筆電</span><span>家電</span><span>日用</span></div></div>
+  <div class="ban"><div style="flex:1.1;background:linear-gradient(160deg,#C9302A,#7A1712);color:#fff;padding:18px;font-size:24px;font-weight:800;line-height:32px">年末<br>感謝祭<br><span style="font-size:14px;font-weight:500">滿額抽 P 幣</span></div><div style="flex:1;background:#fff;box-shadow:inset 0 0 0 2px var(--red);padding:12px;font-size:13px"><b style="color:var(--red)">一日限定</b><div style="font-size:40px;text-align:center;margin-top:24px">🔌</div><div style="text-align:center">延長線 送5%P幣</div></div></div>
+  <div class="sc"><div><i>☕</i>咖啡5折</div><div><i>🎁</i>回饋32%</div><div><i>⚡</i>最高18%</div><div><i>%</i>結帳88折</div></div>
+  <div class="card sec"><h2>熱門推薦</h2><div class="grid"><div class="pc"><div class="ph" style="background:#FBF6EE">🧹</div><div class="tg"><b>7折</b><span>加碼5%P回饋</span></div><div class="nm">無線手持吸塵器 輕量款 附壁掛架</div><div class="pr">$3,490</div><div class="op">$4,990</div></div><div class="pc"><div class="ph" style="background:#EEF4FB">🎧</div><div class="tg"><b>85折</b><span>送3%P幣</span></div><div class="nm">藍牙降噪耳機 長效續航 30 小時</div><div class="pr">$2,380</div><div class="op">$2,800</div></div></div></div>
+  <nav><div class="on"><i>⌂</i>首頁</div><div><i>▦</i>分類</div><div><i>🔔</i>通知</div><div><i>🛒</i>購物車</div><div><i>◯</i>顧客中心</div></nav>
+</body>
+</html>

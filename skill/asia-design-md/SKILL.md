@@ -5,7 +5,7 @@ description: Style UI after a popular Asian app (Taiwan, Japan, Korea, Southeast
 
 # Asia DESIGN.md
 
-This skill gives you 30 DESIGN.md files measured from the public websites of popular Asian apps, plus typography rules for Asian scripts. Each file covers phone screens and desktop web pages.
+This skill gives you 40 DESIGN.md files measured from the public websites of popular Asian apps, plus typography rules for Asian scripts. Each file covers phone screens and desktop web pages.
 
 ## Steps
 
@@ -56,5 +56,15 @@ curl -fsSL https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/ma
 | `tabelog` | Tabelog | Japan | Restaurant reviews and booking | Warm off-white, sand borders, two-decimal scores, a seat calendar in every row | `ja` |
 | `yahoo-japan` | Yahoo! JAPAN | Japan | Portal and news | Three dense columns, blue-bordered boxes, one-line headlines, coral phone tabs | `ja` |
 | `kurly` | Kurly | Korea | Grocery delivery | Deep purple frame, tall food photos, a cart button on every card, orange only for discounts | `ko` |
+| `books-tw` | Books.com.tw | Taiwan | Online bookstore | Leaf green bars, one colored frame per promotion, whole covers, red price with an outlined discount tag | `zh-tw` |
+| `cake` | Cake | Taiwan | Jobs and talent | Light gray page, white 4px panels, one green for titles and buttons, job facts with line icons | `zh-tw` |
+| `qiita` | Qiita | Japan | Developer community | Flat white cards on pale gray, two strengths of black, deep green buttons, square gray tags | `ja` |
+| `zenn` | Zenn | Japan | Technical publishing | Pale blue page, one emoji per article in a white tile, sky blue pills, navy dark theme | `ja` |
+| `suumo` | SUUMO | Japan | Housing portal | Fresh greens, white 12px cards on pale blue, a clickable map and raised buttons on desktop | `ja` |
+| `ohouse` | Ohouse | Korea | Home interior community and shop | Large photos of real homes, one sky blue, gray shortcut tiles, coral countdowns | `ko` |
+| `openrice` | OpenRice | Hong Kong | Restaurant guide and booking | Bold yellow header, smile and cry counts instead of stars, green time slots with reward points | `zh-tw` |
+| `pantip` | Pantip | Thailand | Discussion forum | Dark by default: layered violet, lavender text, gold headings, corner ribbons | `th` |
+| `tuoitre` | Tuổi Trẻ | Vietnam | Newspaper | Solid red header, uppercase section links, bold Roboto headlines, dashed lines | `vi` |
+| `kompas` | Kompas.com | Indonesia | News | Black header, one steady blue, rounded photo cards, info tickers, a real dark theme | `id` |
 
 Gallery with phone and desktop samples: https://eliot5566.github.io/awesome-design-md-asia/

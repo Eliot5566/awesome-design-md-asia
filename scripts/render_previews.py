@@ -9,7 +9,7 @@ Usage:
 --font-dir points at a node_modules folder that contains the free fonts used by
 the previews (npm i pretendard @fontsource/line-seed-tw @fontsource/line-seed-jp @fontsource/inter @fontsource/plus-jakarta-sans
 @fontsource/figtree @fontsource/source-serif-4 @fontsource/open-sauce-one
-@fontsource/noto-sans-thai @fontsource/montserrat).
+@fontsource/noto-sans-thai @fontsource/montserrat @fontsource/lato @fontsource/roboto).
 Without it, the system fonts are used.
 """
 
@@ -48,6 +48,8 @@ def font_css(font_dir: Path) -> str:
         ("Inter", "inter", "latin"),
         ("Plus Jakarta Sans", "plus-jakarta-sans", "latin"),
         ("Montserrat", "montserrat", "latin"),
+        ("Lato", "lato", "latin"),
+        ("Roboto", "roboto", "latin"),
         ("Figtree", "figtree", "latin"),
         ("Source Serif 4", "source-serif-4", "latin"),
         ("Open Sauce One", "open-sauce-one", "latin"),
@@ -57,13 +59,14 @@ def font_css(font_dir: Path) -> str:
         for weight in (400, 500, 600, 700, 800):
             f = font_dir / f"@fontsource/{pkg}/files/{pkg}-{subset}-{weight}-normal.woff2"
             if f.exists():
-                rng = f";unicode-range:{LATIN_RANGE}" if family == "Inter" else ""
+                rng = f";unicode-range:{LATIN_RANGE}" if family in ("Inter", "Roboto") else ""
                 rules.append(f"@font-face{{font-family:'{family}';font-weight:{weight};src:url('{f.as_uri()}'){rng}}}")
-    # Vietnamese letters for Inter, so Vietnamese previews keep one typeface.
-    for weight in (400, 500, 600, 700, 800):
-        f = font_dir / f"@fontsource/inter/files/inter-vietnamese-{weight}-normal.woff2"
-        if f.exists():
-            rules.append(f"@font-face{{font-family:'Inter';font-weight:{weight};src:url('{f.as_uri()}');unicode-range:{VIETNAMESE_RANGE}}}")
+    # Vietnamese letters for Inter and Roboto, so Vietnamese previews keep one typeface.
+    for family, pkg in (("Inter", "inter"), ("Roboto", "roboto")):
+        for weight in (400, 500, 600, 700, 800):
+            f = font_dir / f"@fontsource/{pkg}/files/{pkg}-vietnamese-{weight}-normal.woff2"
+            if f.exists():
+                rules.append(f"@font-face{{font-family:'{family}';font-weight:{weight};src:url('{f.as_uri()}');unicode-range:{VIETNAMESE_RANGE}}}")
     return "\n".join(rules)
 
 

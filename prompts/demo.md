@@ -125,3 +125,43 @@ Each brand's `preview/desktop.html` was made from the same DESIGN.md. To compare
 ## Kurly (Korean)
 
 > Build a single mobile HTML page for a fictional Korean grocery store: a deep purple header with an app bar and a two-way store switch, text tabs, a seasonal banner with a counter pill, a row of shortcut tiles, and a "지금 가장 많이 담는 특가" row of product cards with tall photos, an outlined "담기" button, name, struck price, orange discount rate, bold price and review count, plus a four-icon tab bar. Use emoji for products. Follow DESIGN.md.
+
+## Books.com.tw (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional Taiwanese bookstore: an app banner, a header with a green-outlined search field, bold text tabs with the active one in green, a rounded campaign banner, eight round shortcuts, a deal block in a thick orange frame with two book cards (title strip, whole cover, title, red price, outlined discount tag), and a green tab bar with rounded top corners. Draw covers as gradients with invented titles. Follow DESIGN.md.
+
+## Cake (Traditional Chinese)
+
+> Build a single mobile HTML page for a fictional Taiwanese job platform: an app banner, a header with login and a filled sign-up button, a search panel with a green-outlined field, category links, a switch and gray filter menus two across, and a job card with a logo box, green title, company, two-line description, outlined tags, facts with line icons, employer activity and three buttons. Follow DESIGN.md.
+
+## Qiita (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese developer community: a white header with an outlined login and a filled green sign-up button, text tabs with a green underline, a filter pill, and three flat white article cards with avatar, writer, date, a bold title, square gray tags and a like count. Invent every title. Follow DESIGN.md.
+
+## Zenn (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese technical writing platform: a white header with a theme switch and a blue login pill, two text tabs, an event row, a large "Tech" section title with a pill strip, and five articles, each with one emoji in a white rounded tile, a bold title, writer, publication, time and likes, on a pale blue page. Follow DESIGN.md.
+
+## SUUMO (Japanese)
+
+> Build a single mobile HTML page for a fictional Japanese housing portal: a thin green strip, a green hero with a short invitation, a pale blue sheet with two notice rows, and the groups "借りる", "買う" and "建てる", each with a green section bar and white cards that have a bold title, a second line and a round photo, plus a round area search button. Use gradients for photos. Follow DESIGN.md.
+
+## Ohouse (Korean)
+
+> Build a single mobile HTML page for a fictional Korean home interior app: a header with a centered wordmark, bold text tabs with the active one in blue, a banner with a counter, ten gray shortcut tiles, a "이런 방 찾고 있나요?" row of tall home photos with writer names, and a daily deal with a countdown badge, brand, product name, red discount rate, price and delivery note. Use gradients for photos. Follow DESIGN.md.
+
+## OpenRice (Traditional Chinese, Hong Kong)
+
+> Build a single mobile HTML page for a fictional Hong Kong restaurant guide in Hong Kong Chinese: a header with the region and a gray search pill, two rows of service icons, a yellow campaign banner, a "去邊度食" section with district tabs and place cards, and two review cards with a tall photo, a green booking tag, the name and counts with a smile face. Use gradients and emoji for photos. Follow DESIGN.md.
+
+## Pantip (Thai)
+
+> Build a single mobile HTML page for a fictional Thai discussion forum, dark violet by default: a top bar, navigation chips with a lavender ring on the active one, a path bar, an announcements panel with gold heading and corner ribbons, a room grid with line icons, a list of topics with writer, date and comment count, and a bottom icon bar. Invent every topic. Follow DESIGN.md.
+
+## Tuổi Trẻ (Vietnamese)
+
+> Build a single mobile HTML page for a fictional Vietnamese newspaper: a solid red header with a white wordmark, uppercase section links, a date and weather line, a lead story with a bold headline, photo and gray summary, two more stories separated by dashed lines with red comment counts, and a soft gray topic panel. Use gradients for photos and invent every headline. Follow DESIGN.md.
+
+## Kompas.com (Indonesian)
+
+> Build a single mobile HTML page for a fictional Indonesian news site: a black header, a dark strip of section links, a blue "Info Hari Ini" bar with ticker cards for gold price and weather, a trending line, a rounded lead card with a "Headline" label, two small story cards and a numbered "Terpopuler" list. Use gradients for photos and invent every headline. Follow DESIGN.md.

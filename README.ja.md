@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-40_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 東京から台北、ジャカルタまで、アジアの人気アプリの見た目を AI コーディングエージェントに伝えるための DESIGN.md 集です。多くのデザインファイルが触れていない、日本語・中国語・韓国語・タイ語・ベトナム語の組版ルールも含めています。
 
@@ -10,13 +10,13 @@
 
 **[ギャラリーサイトを見る →](https://eliot5566.github.io/awesome-design-md-asia/)** 全ブランドを 1 ページで比較でき、カラーはクリックでコピー、スマホ版と PC 版のサンプルもあります。
 
-![30 の DESIGN.md から作ったサンプル画面](docs/hero.png)
+![40 の DESIGN.md から作ったサンプル画面](docs/hero.png)
 
 *各 DESIGN.md に従って作ったスマホ画面（390 px）です。アプリ名・商品・価格は架空のもので、ブランドのイラストや素材は使っていません。*
 
 各ブランドには PC 向け Web ページ（1280 px）のサンプルもあります。1 つの DESIGN.md でスマホと Web の両方をカバーします。各ファイルには、ブランドの PC サイトから計測した「Desktop Layout」セクションと、中間サイズのレスポンシブルールがあります。
 
-![同じ 30 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
+![同じ 40 の DESIGN.md から作った PC 向けページ](docs/hero-desktop.png)
 
 ## DESIGN.md のあり・なし
 
@@ -68,6 +68,16 @@
 | [食べログ](design-md/tabelog/) | 日本 | レストランレビュー・予約 | 温かみのあるオフホワイト、砂色の罫線、小数点 2 桁の点数、各行に空席カレンダー |
 | [Yahoo! JAPAN](design-md/yahoo-japan/) | 日本 | ポータル・ニュース | 情報量の多い 3 カラム、青い罫線のボックス、1 行見出し、スマホはコーラルのタブ |
 | [Kurly](design-md/kurly/) | 韓国 | 生鮮食品の配送 | 深い紫の枠、縦長の食品写真、全カードにカートボタン、オレンジは割引だけ |
+| [博客来](design-md/books-tw/) | 台湾 | オンライン書店 | 葉の緑のバー、企画ごとの色枠、表紙は全体を表示、赤い価格と枠付きの割引タグ |
+| [Cake](design-md/cake/) | 台湾 | 求人・人材 | 薄いグレー地に白い 4px パネル、職種名とボタンは同じ緑、線アイコンで条件を表示 |
+| [Qiita](design-md/qiita/) | 日本 | エンジニアコミュニティ | 薄いグレー地に平らな白カード、濃さ 2 段階の黒、深い緑のボタン、四角いグレーのタグ |
+| [Zenn](design-md/zenn/) | 日本 | 技術記事の投稿 | 淡い青の背景、記事ごとに絵文字 1 つの白タイル、空色のピル、紺のダークテーマ |
+| [SUUMO](design-md/suumo/) | 日本 | 不動産ポータル | さわやかな緑、淡い青地に白い 12px カード、PC は地図と立体ボタン |
+| [Ohouse (오늘의집)](design-md/ohouse/) | 韓国 | インテリアのコミュニティ・通販 | 実際の家の大きな写真、空色 1 色、グレーのショートカット、コーラルのカウントダウン |
+| [OpenRice](design-md/openrice/) | 香港 | レストランガイド・予約 | 鮮やかな黄色のヘッダー、星の代わりに笑顔と泣き顔の数、ポイント付きの緑の予約枠 |
+| [Pantip](design-md/pantip/) | タイ | 掲示板 | 標準でダーク：重なる紫、ラベンダーの文字、金色の見出し、角のリボン |
+| [Tuổi Trẻ](design-md/tuoitre/) | ベトナム | 新聞 | 赤一色のヘッダー、大文字のセクションリンク、太い Roboto の見出し、破線の区切り |
+| [Kompas.com](design-md/kompas/) | インドネシア | ニュース | 黒いヘッダー、落ち着いた青 1 色、角丸の写真カード、情報ティッカー、ダークテーマ |
 
 次の候補: Shopee、Naver、Coupang、Pinkoi、ZOZOTOWN。今回はログイン画面、ボット対策、PC 版ページのブロックのため公開ページを十分に計測できませんでした。[ブランドをリクエスト](../../issues/new?template=brand-request.yml)、[値の誤りを報告](../../issues/new?template=correction.yml)。
 
@@ -88,7 +98,7 @@
 
 - `DESIGN.md`：YAML のトークン（色、文字、角丸、余白、コンポーネント）のあとに、概要、色、文字（CJK や各文字の組版ルール付き）、レイアウト（PC 版レイアウトを含む）、影、形、モーション、トーン、コンポーネント、Do's and Don'ts、レスポンシブ、そのまま使えるプロンプト集（Agent Prompt Guide）、出典と計測方法、未計測の項目が続きます。
 - `preview/screen.html` と `preview/desktop.html`：ファイルどおりに作ったスマホ画面（390 px）と PC 向けページ（1280 px）。PNG 付き。
-- `preview/screen-dark.html`：サイト自体にダークテーマがある 5 ブランド（Toss、メルカリ、note、Karrot、Carousell）は、実測したダーク用の値でスマホ画面も作りました。ほかのブランドは Web にダークテーマがないため、作っていません。
+- `preview/screen-dark.html`：サイト自体にダークテーマがある 7 ブランド（Toss、メルカリ、note、Karrot、Carousell、Zenn、Kompas.com）は、実測したダーク用の値でスマホ画面も作りました。ほかのブランドは Web にダークテーマがないため、作っていません。
 - `preview/tokens.html`：色、文字スタイル、角丸、余白、コンポーネントを 1 ページにまとめたもの。YAML から生成するのでファイルとずれません。
 - `README.md`：短い説明と 2 枚のサンプル画面。
 

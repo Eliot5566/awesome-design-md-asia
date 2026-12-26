@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-40_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 DESIGN.md files that teach AI coding agents what popular Asian apps look like, from Tokyo to Taipei to Jakarta, including the part most design files skip: how to set Chinese, Japanese, Korean, Thai and Vietnamese text properly.
 
@@ -10,13 +10,13 @@ Drop one into your project, tell your agent to follow it, and the screens it bui
 
 **[Browse the gallery →](https://eliot5566.github.io/awesome-design-md-asia/)** Every brand on one page, with color swatches you can copy and phone and desktop samples.
 
-![Sample screens built from thirty DESIGN.md files](docs/hero.png)
+![Sample screens built from forty DESIGN.md files](docs/hero.png)
 
 *Phone screens (390 px) built by following each DESIGN.md. App names, products and prices are fictional; no brand artwork is used.*
 
 Every brand also has a desktop web version (1280 px). The same DESIGN.md covers both: each file has a Desktop Layout section measured from the brand's desktop site, plus responsive rules for the sizes in between.
 
-![Desktop pages built from the same thirty DESIGN.md files](docs/hero-desktop.png)
+![Desktop pages built from the same forty DESIGN.md files](docs/hero-desktop.png)
 
 ## With vs without DESIGN.md
 
@@ -68,6 +68,16 @@ Every file here is:
 | [Tabelog](design-md/tabelog/) | Japan | Restaurant reviews and booking | Warm off-white, sand borders, two-decimal scores, a seat calendar in every row |
 | [Yahoo! JAPAN](design-md/yahoo-japan/) | Japan | Portal and news | Three dense columns, blue-bordered boxes, one-line headlines, coral phone tabs |
 | [Kurly](design-md/kurly/) | Korea | Grocery delivery | Deep purple frame, tall food photos, a cart button on every card, orange only for discounts |
+| [Books.com.tw](design-md/books-tw/) | Taiwan | Online bookstore | Leaf green bars, one colored frame per promotion, whole covers, red price with an outlined discount tag |
+| [Cake](design-md/cake/) | Taiwan | Jobs and talent | Light gray page, white 4px panels, one green for titles and buttons, job facts with line icons |
+| [Qiita](design-md/qiita/) | Japan | Developer community | Flat white cards on pale gray, two strengths of black, deep green buttons, square gray tags |
+| [Zenn](design-md/zenn/) | Japan | Technical publishing | Pale blue page, one emoji per article in a white tile, sky blue pills, navy dark theme |
+| [SUUMO](design-md/suumo/) | Japan | Housing portal | Fresh greens, white 12px cards on pale blue, a clickable map and raised buttons on desktop |
+| [Ohouse](design-md/ohouse/) | Korea | Home interior community and shop | Large photos of real homes, one sky blue, gray shortcut tiles, coral countdowns |
+| [OpenRice](design-md/openrice/) | Hong Kong | Restaurant guide and booking | Bold yellow header, smile and cry counts instead of stars, green time slots with reward points |
+| [Pantip](design-md/pantip/) | Thailand | Discussion forum | Dark by default: layered violet, lavender text, gold headings, corner ribbons |
+| [Tuổi Trẻ](design-md/tuoitre/) | Vietnam | Newspaper | Solid red header, uppercase section links, bold Roboto headlines, dashed lines |
+| [Kompas.com](design-md/kompas/) | Indonesia | News | Black header, one steady blue, rounded photo cards, info tickers, a real dark theme |
 
 Next up: Shopee, Naver, Coupang, Pinkoi, ZOZOTOWN. Their public pages could not be fully measured this round (sign-in walls, bot checks or blocked desktop pages). [Request a brand](../../issues/new?template=brand-request.yml) or [report a wrong value](../../issues/new?template=correction.yml).
 
@@ -88,7 +98,7 @@ Shared rules that every brand file points to: font stacks, line height, letter s
 
 - `DESIGN.md`: YAML tokens (colors, typography, corners, spacing, components) followed by Overview, Colors, Typography (with CJK or script rules), Layout (including Desktop Layout), Elevation, Shapes, Motion, Voice, Components, Do's and Don'ts, Responsive Behavior, an Agent Prompt Guide with ready prompts, Sources & Measurement, and Known Gaps.
 - `preview/screen.html` and `preview/desktop.html`: a phone screen (390 px) and a desktop page (1280 px) built by following the file, with PNG renders.
-- `preview/screen-dark.html`: for the five brands whose websites have their own dark theme (Toss, Mercari, note, Karrot, Carousell), a dark phone screen built from measured dark tokens. Other brands have no dark theme on the web, so none is invented.
+- `preview/screen-dark.html`: for the seven brands whose websites have their own dark theme (Toss, Mercari, note, Karrot, Carousell, Zenn, Kompas.com), a dark phone screen built from measured dark tokens. Other brands have no dark theme on the web, so none is invented.
 - `preview/tokens.html`: every color, type style, corner, spacing step and component on one page, generated from the YAML so it never drifts, with a switch to see them on a dark surface.
 - `README.md`: a short summary with both sample screens.
 

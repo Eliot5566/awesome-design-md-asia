@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ROW = re.compile(r"^\| \[(?P<name>[^\]]+)\]\(design-md/(?P<slug>[^/]+)/\) \| (?P<market>[^|]+) \| (?P<category>[^|]+) \| (?P<look>[^|]+) \|$")
 RAW = "https://raw.githubusercontent.com/Eliot5566/awesome-design-md-asia/main"
-LANG = {"ja": "ja", "ko": "ko", "zh-Hant-TW": "zh-tw", "th": "th", "vi": "vi", "id": "id"}
+LANG = {"ja": "ja", "ko": "ko", "zh-Hant-TW": "zh-tw", "zh-Hant-HK": "zh-tw", "th": "th", "vi": "vi", "id": "id"}
 
 
 def main() -> None:

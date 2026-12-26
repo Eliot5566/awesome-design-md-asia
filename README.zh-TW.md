@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-[![Brands](https://img.shields.io/badge/DESIGN.md-30_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
+[![Brands](https://img.shields.io/badge/DESIGN.md-40_brands-111?style=flat-square)](#collection) [![Phone + desktop](https://img.shields.io/badge/samples-phone_%2B_desktop-111?style=flat-square)](#collection) [![lint](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml/badge.svg)](https://github.com/Eliot5566/awesome-design-md-asia/actions/workflows/lint.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE) [![Stars](https://img.shields.io/github/stars/Eliot5566/awesome-design-md-asia?style=flat-square)](https://github.com/Eliot5566/awesome-design-md-asia/stargazers)
 
 一組給 AI 程式代理看的 DESIGN.md，讓它知道亞洲熱門 App 長什麼樣子，從東京、台北到雅加達都有。也包括大多數設計檔都略過的部分：中文、日文、韓文、泰文、越南文該怎麼排版。
 
@@ -10,13 +10,13 @@
 
 **[瀏覽網站圖庫 →](https://eliot5566.github.io/awesome-design-md-asia/)** 所有品牌一頁看完，色票可以直接點擊複製，也有手機版和電腦版範例。
 
-![依照三十份 DESIGN.md 做出的範例畫面](docs/hero.png)
+![依照四十份 DESIGN.md 做出的範例畫面](docs/hero.png)
 
 *依照每份 DESIGN.md 做出的手機畫面（390 px）。App 名稱、商品和價格都是虛構的，沒有使用任何品牌圖像。*
 
 每個品牌也都有電腦版網頁範例（1280 px）。同一份 DESIGN.md 同時適用手機和網頁：每份檔案都有從品牌電腦版網站量測的「Desktop Layout」段落，以及中間尺寸的響應式規則。
 
-![依照同樣三十份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
+![依照同樣四十份 DESIGN.md 做出的電腦版網頁](docs/hero-desktop.png)
 
 ## 有沒有 DESIGN.md 的差別
 
@@ -68,6 +68,16 @@
 | [食べログ](design-md/tabelog/) | 日本 | 餐廳評論與訂位 | 暖白底、沙色框線、兩位小數評分、每列都有空位日曆 |
 | [Yahoo! JAPAN](design-md/yahoo-japan/) | 日本 | 入口網站與新聞 | 密集三欄、藍框方塊、一行標題、手機版珊瑚色分頁 |
 | [Kurly](design-md/kurly/) | 韓國 | 生鮮配送 | 深紫色外框、直式食物照、每張卡片都有加入購物車、橘色只給折扣 |
+| [博客來](design-md/books-tw/) | 台灣 | 網路書店 | 葉綠色導覽、每檔活動一種框色、書封完整呈現、紅色價格搭外框折扣標 |
+| [Cake](design-md/cake/) | 台灣 | 求職與人才 | 淺灰底、白色 4px 面板、職稱與按鈕同一種綠、線條圖示列出職缺條件 |
+| [Qiita](design-md/qiita/) | 日本 | 工程師社群 | 淺灰底白色卡片、兩種濃度的黑字、深綠按鈕、方形灰色標籤 |
+| [Zenn](design-md/zenn/) | 日本 | 技術寫作平台 | 淡藍底、每篇文章一個表情符號、天藍色膠囊按鈕、深藍夜間主題 |
+| [SUUMO](design-md/suumo/) | 日本 | 房屋資訊 | 清爽綠色、淡藍底白色 12px 卡片、電腦版有可點選的地圖與立體按鈕 |
+| [오늘의집 (Ohouse)](design-md/ohouse/) | 韓國 | 居家社群與商店 | 真實住家大照片、單一天藍色、灰色捷徑圖示、珊瑚色倒數 |
+| [OpenRice](design-md/openrice/) | 香港 | 餐廳指南與訂座 | 亮黃頁首、用笑臉哭臉數代替星等、綠色訂座時段附積分 |
+| [Pantip](design-md/pantip/) | 泰國 | 討論區 | 預設就是深色：層層紫色、薰衣草色文字、金色標題、角落緞帶 |
+| [Tuổi Trẻ](design-md/tuoitre/) | 越南 | 報紙 | 實心紅色頁首、全大寫版面連結、粗體 Roboto 標題、虛線分隔 |
+| [Kompas.com](design-md/kompas/) | 印尼 | 新聞 | 黑色頁首、單一穩重藍色、圓角圖片卡片、資訊小卡、完整深色主題 |
 
 接下來：蝦皮、Naver、Coupang、Pinkoi、ZOZOTOWN。這次因為登入牆、機器人驗證或電腦版頁面被擋，沒辦法完整量測它們的公開頁面。[提出想要的品牌](../../issues/new?template=brand-request.yml)或[回報數值錯誤](../../issues/new?template=correction.yml)。
 
@@ -88,7 +98,7 @@
 
 - `DESIGN.md`：開頭是 YAML token（顏色、字體、圓角、間距、元件），接著是概覽、顏色、字體（含中日韓或各文字的排版規則）、版面（含電腦版版面）、陰影、形狀、動態、語氣、元件、該做與不該做、響應式、可直接使用的 Agent Prompt Guide、資料來源與量測方式，以及已知缺口。
 - `preview/screen.html` 和 `preview/desktop.html`：依照檔案做出的手機畫面（390 px）和電腦版網頁（1280 px），附 PNG。
-- `preview/screen-dark.html`：官網本身有深色主題的五個品牌（Toss、Mercari、note、Karrot、Carousell）附上深色手機畫面，數值都是實際量的。其他品牌的網站沒有深色主題，所以不自己編。
+- `preview/screen-dark.html`：官網本身有深色主題的七個品牌（Toss、Mercari、note、Karrot、Carousell、Zenn、Kompas.com）附上深色手機畫面，數值都是實際量的。其他品牌的網站沒有深色主題，所以不自己編。
 - `preview/tokens.html`：把所有顏色、字級、圓角、間距和元件放在同一頁，直接從 YAML 產生，不會跟檔案對不上。
 - `README.md`：簡短說明和兩張範例畫面。
 
